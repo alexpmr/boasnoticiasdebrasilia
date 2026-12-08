@@ -1,7 +1,7 @@
 ---
 numero: 47
 titulo: "A mais bela ponte do mundo"
-categorias: [transporte]
+categorias: [urbanismo]
 publicado: 2014-04-16
 wpId: 152
 ---

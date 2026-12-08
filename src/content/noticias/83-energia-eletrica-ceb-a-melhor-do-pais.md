@@ -1,7 +1,7 @@
 ---
 numero: 83
 titulo: "Energia elétrica – CEB, a melhor do país"
-categorias: [qualidade-de-vida]
+categorias: [urbanismo]
 publicado: 2014-04-19
 wpId: 311
 ---

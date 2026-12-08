@@ -1,7 +1,7 @@
 ---
 numero: 161
 titulo: "Perfil do brasiliense"
-categorias: [qualidade-de-vida]
+categorias: [qualidade-de-vida, cidadania]
 publicado: 2014-04-20
 wpId: 479
 ---

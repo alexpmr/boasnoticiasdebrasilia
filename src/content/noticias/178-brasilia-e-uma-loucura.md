@@ -1,7 +1,7 @@
 ---
 numero: 178
 titulo: "Brasília é uma loucura"
-categorias: [qualidade-de-vida]
+categorias: [cultura]
 publicado: 2014-04-20
 wpId: 516
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 159
 titulo: "Táxi – Alta tecnologia na praça"
-categorias: [transporte]
+categorias: [urbanismo, tecnologia]
 publicado: 2014-04-20
 wpId: 475
 ---

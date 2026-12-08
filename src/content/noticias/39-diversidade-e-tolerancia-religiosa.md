@@ -1,7 +1,7 @@
 ---
 numero: 39
 titulo: "Diversidade e tolerância religiosa"
-categorias: [religiao]
+categorias: [cidadania, cultura]
 publicado: 2014-04-16
 wpId: 136
 ---

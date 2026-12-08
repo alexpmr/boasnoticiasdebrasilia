@@ -1,7 +1,7 @@
 ---
 numero: 48
 titulo: "Há um carro para cada quatro pessoas"
-categorias: [transporte]
+categorias: [urbanismo]
 publicado: 2014-04-16
 wpId: 154
 ---

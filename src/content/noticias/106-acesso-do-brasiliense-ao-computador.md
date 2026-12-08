@@ -1,7 +1,7 @@
 ---
 numero: 106
 titulo: "Acesso do brasiliense ao computador"
-categorias: [cultura]
+categorias: [tecnologia]
 publicado: 2014-04-19
 wpId: 362
 ---

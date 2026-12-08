@@ -1,7 +1,7 @@
 ---
 numero: 80
 titulo: "Organismos Internacionais"
-categorias: [cultura]
+categorias: [cidadania]
 publicado: 2014-04-19
 wpId: 305
 ---

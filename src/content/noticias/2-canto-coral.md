@@ -1,7 +1,7 @@
 ---
 numero: 2
 titulo: "Canto Coral"
-categorias: [uncategorized]
+categorias: [cultura]
 publicado: 2014-04-16
 wpId: 60
 ---

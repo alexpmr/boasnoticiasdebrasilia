@@ -1,7 +1,7 @@
 ---
 numero: 197
 titulo: "DF livre do analfabetismo"
-categorias: [uncategorized]
+categorias: [educacao]
 publicado: 2014-08-19
 wpId: 574
 ---

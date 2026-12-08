@@ -1,7 +1,7 @@
 ---
 numero: 5
-titulo: "Empregam  mais mulheres"
-categorias: [uncategorized]
+titulo: "Empregam mais mulheres"
+categorias: [economia, cidadania]
 publicado: 2014-04-16
 wpId: 66
 ---

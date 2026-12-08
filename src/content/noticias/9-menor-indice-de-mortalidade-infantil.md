@@ -1,7 +1,7 @@
 ---
 numero: 9
 titulo: "Menor índice de mortalidade infantil"
-categorias: [uncategorized]
+categorias: [saude]
 publicado: 2014-04-16
 wpId: 74
 ---

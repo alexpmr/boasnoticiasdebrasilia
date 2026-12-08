@@ -1,7 +1,7 @@
 ---
 numero: 180
 titulo: "Cidades-satélites"
-categorias: [moradia]
+categorias: [urbanismo, cidadania]
 publicado: 2014-04-20
 wpId: 520
 ---

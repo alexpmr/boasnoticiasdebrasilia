@@ -1,7 +1,7 @@
 ---
 numero: 137
 titulo: "Caesb é a melhor em saneamento"
-categorias: [qualidade-de-vida]
+categorias: [urbanismo]
 publicado: 2014-04-20
 wpId: 429
 ---

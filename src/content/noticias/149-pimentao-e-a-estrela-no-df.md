@@ -1,7 +1,7 @@
 ---
 numero: 149
 titulo: "Pimentão é a estrela no DF"
-categorias: [gastronomia]
+categorias: [agricultura]
 publicado: 2014-04-20
 wpId: 455
 ---

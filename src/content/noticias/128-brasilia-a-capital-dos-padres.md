@@ -1,7 +1,7 @@
 ---
 numero: 128
 titulo: "Brasília, a capital dos padres"
-categorias: [religiao]
+categorias: [cultura]
 publicado: 2014-04-20
 wpId: 411
 ---

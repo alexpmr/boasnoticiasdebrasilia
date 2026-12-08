@@ -1,7 +1,7 @@
 ---
 numero: 58
 titulo: "A mais alta média de telefones celulares"
-categorias: [comunicacao]
+categorias: [tecnologia]
 publicado: 2014-04-16
 wpId: 174
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 75
 titulo: "Brasiliense vive dois anos a mais"
-categorias: [saude]
+categorias: [saude, qualidade-de-vida]
 publicado: 2014-04-17
 wpId: 293
 ---

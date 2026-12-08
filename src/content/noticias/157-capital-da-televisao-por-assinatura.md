@@ -1,7 +1,7 @@
 ---
 numero: 157
 titulo: "Capital da televisão por assinatura"
-categorias: [cultura]
+categorias: [tecnologia]
 publicado: 2014-04-20
 wpId: 471
 ---

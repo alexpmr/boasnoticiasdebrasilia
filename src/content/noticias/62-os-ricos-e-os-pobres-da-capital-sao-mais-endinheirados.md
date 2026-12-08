@@ -1,7 +1,7 @@
 ---
 numero: 62
 titulo: "Os ricos e os pobres da capital são mais endinheirados"
-categorias: [economia]
+categorias: [economia, qualidade-de-vida]
 publicado: 2014-04-16
 wpId: 182
 ---

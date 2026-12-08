@@ -1,7 +1,7 @@
 ---
 numero: 13
 titulo: "Banco de leite"
-categorias: [uncategorized]
+categorias: [saude]
 publicado: 2014-04-16
 wpId: 84
 ---

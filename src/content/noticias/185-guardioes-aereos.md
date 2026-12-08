@@ -1,7 +1,7 @@
 ---
 numero: 185
 titulo: "Guardiões aéreos"
-categorias: [seguranca]
+categorias: [ecologia, seguranca]
 publicado: 2014-04-20
 wpId: 532
 ---

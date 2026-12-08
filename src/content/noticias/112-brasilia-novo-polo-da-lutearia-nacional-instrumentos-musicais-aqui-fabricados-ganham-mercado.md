@@ -1,7 +1,7 @@
 ---
 numero: 112
 titulo: "Brasília, novo pólo da lutearia nacional – Instrumentos musicais aqui fabricados ganham mercado"
-categorias: [economia]
+categorias: [cultura, economia]
 publicado: 2014-04-19
 wpId: 375
 ---

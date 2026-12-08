@@ -1,7 +1,7 @@
 ---
 numero: 74
 titulo: "Empresas de Brasília estão cada vez mais informatizadas"
-categorias: [uncategorized]
+categorias: [tecnologia, economia]
 publicado: 2014-04-17
 wpId: 291
 ---

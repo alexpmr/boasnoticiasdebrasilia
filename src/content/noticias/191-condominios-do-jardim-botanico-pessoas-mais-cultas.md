@@ -1,7 +1,7 @@
 ---
 numero: 191
 titulo: "Condomínios do Jardim Botânico – pessoas mais cultas"
-categorias: [cultura]
+categorias: [educacao]
 publicado: 2014-04-20
 wpId: 553
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 151
 titulo: "Ciclovias"
-categorias: [transporte]
+categorias: [urbanismo, esporte]
 publicado: 2014-04-20
 wpId: 459
 ---

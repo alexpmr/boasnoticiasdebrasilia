@@ -1,7 +1,7 @@
 ---
 numero: 139
 titulo: "População saudável"
-categorias: [saude]
+categorias: [saude, esporte]
 publicado: 2014-04-20
 wpId: 433
 ---

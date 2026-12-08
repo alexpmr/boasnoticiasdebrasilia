@@ -1,7 +1,7 @@
 ---
 numero: 60
 titulo: "Vertiginoso casamento entre arte e arquitetura"
-categorias: [qualidade-de-vida]
+categorias: [cultura, urbanismo]
 publicado: 2014-04-16
 wpId: 178
 ---

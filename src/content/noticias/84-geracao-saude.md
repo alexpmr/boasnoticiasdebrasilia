@@ -1,7 +1,7 @@
 ---
 numero: 84
 titulo: "Geração Saúde"
-categorias: [saude]
+categorias: [esporte, saude]
 publicado: 2014-04-19
 wpId: 313
 ---

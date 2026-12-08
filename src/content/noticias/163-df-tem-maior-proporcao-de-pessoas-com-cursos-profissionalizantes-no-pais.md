@@ -1,7 +1,7 @@
 ---
 numero: 163
-titulo: "DF têm maior proporção de pessoas com cursos profissionalizantes no país"
-categorias: [emprego]
+titulo: "DF tem maior proporção de pessoas com cursos profissionalizantes no país"
+categorias: [educacao, economia]
 publicado: 2014-04-20
 wpId: 483
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 46
 titulo: "Orgulho de viver em Brasília"
-categorias: [cidadania]
+categorias: [qualidade-de-vida]
 publicado: 2014-04-16
 wpId: 150
 ---

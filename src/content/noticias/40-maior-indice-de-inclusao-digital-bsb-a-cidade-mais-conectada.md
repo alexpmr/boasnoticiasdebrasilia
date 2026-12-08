@@ -1,7 +1,7 @@
 ---
 numero: 40
 titulo: "Maior índice de inclusão digital… BSB, a cidade mais conectada"
-categorias: [cultura, educacao]
+categorias: [tecnologia]
 publicado: 2014-04-16
 wpId: 138
 ---

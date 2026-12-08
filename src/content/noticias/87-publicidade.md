@@ -1,7 +1,7 @@
 ---
 numero: 87
 titulo: "Publicidade"
-categorias: [cultura]
+categorias: [economia, tecnologia]
 publicado: 2014-04-19
 wpId: 321
 ---

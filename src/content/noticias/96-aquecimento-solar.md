@@ -1,7 +1,7 @@
 ---
 numero: 96
 titulo: "Aquecimento solar"
-categorias: [qualidade-de-vida]
+categorias: [ecologia, urbanismo]
 publicado: 2014-04-19
 wpId: 337
 ---

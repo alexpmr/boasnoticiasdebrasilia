@@ -15,9 +15,7 @@ const porCategoria = Object.entries(categorias)
     itens: recentes.filter((n) => n.data.categorias.includes(slug)),
   }))
   .filter((c) => c.itens.length > 0)
-  .sort((a, b) =>
-    a.slug === 'uncategorized' ? 1 : b.slug === 'uncategorized' ? -1 : b.itens.length - a.itens.length,
-  );
+  .sort((a, b) => b.itens.length - a.itens.length);
 ---
 
 <Base capa>

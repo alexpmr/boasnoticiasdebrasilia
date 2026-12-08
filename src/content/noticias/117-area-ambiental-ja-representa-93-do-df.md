@@ -1,7 +1,7 @@
 ---
 numero: 117
 titulo: "Área ambiental já representa 93% do DF"
-categorias: [ecologia, qualidade-de-vida]
+categorias: [ecologia]
 publicado: 2014-04-19
 wpId: 385
 ---

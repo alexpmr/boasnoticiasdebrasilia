@@ -1,7 +1,7 @@
 ---
 numero: 179
 titulo: "DF exporta software agrícola"
-categorias: [tecnologia]
+categorias: [tecnologia, agricultura]
 publicado: 2014-04-20
 wpId: 518
 ---

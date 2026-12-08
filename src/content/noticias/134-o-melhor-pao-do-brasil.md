@@ -1,7 +1,7 @@
 ---
 numero: 134
 titulo: "O melhor pão do Brasil"
-categorias: [gastronomia]
+categorias: [gastronomia, agricultura]
 publicado: 2014-04-20
 wpId: 423
 ---

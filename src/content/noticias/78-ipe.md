@@ -1,7 +1,7 @@
 ---
 numero: 78
 titulo: "Ipê"
-categorias: [uncategorized]
+categorias: [ecologia]
 publicado: 2014-04-17
 wpId: 299
 ---

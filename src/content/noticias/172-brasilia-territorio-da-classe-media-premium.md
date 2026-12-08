@@ -1,7 +1,7 @@
 ---
 numero: 172
 titulo: "Brasília, território da classe média Premium"
-categorias: [moradia]
+categorias: [economia]
 publicado: 2014-04-20
 wpId: 503
 ---

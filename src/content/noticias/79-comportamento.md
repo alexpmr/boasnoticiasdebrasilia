@@ -1,7 +1,7 @@
 ---
 numero: 79
 titulo: "Comportamento"
-categorias: [qualidade-de-vida]
+categorias: [qualidade-de-vida, cidadania]
 publicado: 2014-04-19
 wpId: 302
 ---

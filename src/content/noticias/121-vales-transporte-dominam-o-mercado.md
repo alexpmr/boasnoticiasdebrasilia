@@ -1,7 +1,7 @@
 ---
 numero: 121
 titulo: "Vales-transporte dominam o mercado"
-categorias: [transporte, urbanismo]
+categorias: [urbanismo]
 publicado: 2014-04-20
 wpId: 395
 ---

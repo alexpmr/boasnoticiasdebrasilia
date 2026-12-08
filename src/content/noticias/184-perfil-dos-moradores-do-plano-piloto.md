@@ -1,7 +1,7 @@
 ---
 numero: 184
 titulo: "Perfil dos moradores do Plano Piloto"
-categorias: [moradia]
+categorias: [qualidade-de-vida]
 publicado: 2014-04-20
 wpId: 530
 ---

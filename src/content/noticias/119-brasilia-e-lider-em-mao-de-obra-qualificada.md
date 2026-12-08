@@ -1,7 +1,7 @@
 ---
 numero: 119
 titulo: "Brasília é líder em mão-de-obra qualificada"
-categorias: [emprego]
+categorias: [economia, educacao]
 publicado: 2014-04-20
 wpId: 391
 ---

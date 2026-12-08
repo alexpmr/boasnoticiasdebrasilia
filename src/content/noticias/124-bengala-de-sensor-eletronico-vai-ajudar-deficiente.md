@@ -1,7 +1,7 @@
 ---
 numero: 124
 titulo: "Bengala de sensor eletrônico vai ajudar deficiente"
-categorias: [cidadania]
+categorias: [cidadania, tecnologia]
 publicado: 2014-04-20
 wpId: 401
 ---

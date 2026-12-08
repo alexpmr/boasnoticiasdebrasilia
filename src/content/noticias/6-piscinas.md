@@ -1,7 +1,7 @@
 ---
 numero: 6
 titulo: "Piscinas"
-categorias: [uncategorized]
+categorias: [qualidade-de-vida, esporte]
 publicado: 2014-04-16
 wpId: 68
 ---

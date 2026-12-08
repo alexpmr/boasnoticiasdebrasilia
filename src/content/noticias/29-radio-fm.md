@@ -1,7 +1,7 @@
 ---
 numero: 29
 titulo: "Rádio FM"
-categorias: [cultura]
+categorias: [cultura, tecnologia]
 publicado: 2014-04-16
 wpId: 116
 ---

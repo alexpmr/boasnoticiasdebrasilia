@@ -1,7 +1,7 @@
 ---
 numero: 171
 titulo: "Torre de TV Digital: a nova atração turística de Brasília"
-categorias: [tecnologia]
+categorias: [cultura, tecnologia]
 publicado: 2014-04-20
 wpId: 498
 ---

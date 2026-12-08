@@ -1,7 +1,7 @@
 ---
 numero: 160
 titulo: "Lei Seca"
-categorias: [qualidade-de-vida, transporte]
+categorias: [seguranca, urbanismo]
 publicado: 2014-04-20
 wpId: 477
 ---

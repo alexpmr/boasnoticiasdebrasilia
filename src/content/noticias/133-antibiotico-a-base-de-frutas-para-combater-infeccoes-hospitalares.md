@@ -1,7 +1,7 @@
 ---
 numero: 133
 titulo: "Antibiótico à base de frutas para combater infecções hospitalares"
-categorias: [saude]
+categorias: [saude, educacao]
 publicado: 2014-04-20
 wpId: 421
 ---

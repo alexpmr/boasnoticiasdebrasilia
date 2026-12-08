@@ -1,7 +1,7 @@
 ---
 numero: 196
-titulo: "Jovem chegam mais cedo à casa própria"
-categorias: [uncategorized]
+titulo: "Jovens chegam mais cedo à casa própria"
+categorias: [economia, urbanismo]
 publicado: 2014-08-19
 wpId: 572
 ---

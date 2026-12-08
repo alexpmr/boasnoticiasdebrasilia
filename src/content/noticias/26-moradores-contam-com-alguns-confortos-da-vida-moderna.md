@@ -1,7 +1,7 @@
 ---
 numero: 26
 titulo: "Moradores contam com alguns confortos da vida moderna"
-categorias: [moradia]
+categorias: [qualidade-de-vida]
 publicado: 2014-04-16
 wpId: 110
 ---

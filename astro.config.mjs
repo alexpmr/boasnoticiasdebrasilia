@@ -9,6 +9,13 @@ export default defineConfig({
   integrations: [sitemap()],
   // Endereços do site antigo que não têm mais página própria.
   redirects: {
+    // Categorias do WordPress que foram incorporadas a outras.
+    '/category/emprego/': '/category/economia/',
+    '/category/comunicacao/': '/category/tecnologia/',
+    '/category/religiao/': '/category/cultura/',
+    '/category/transporte/': '/category/urbanismo/',
+    '/category/moradia/': '/category/urbanismo/',
+    '/category/uncategorized/': '/indice/',
     '/fotos/': '/',
     '/sobre-o-autor/': '/o-site/',
     '/introducao/': '/o-site/',

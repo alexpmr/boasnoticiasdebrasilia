@@ -1,7 +1,7 @@
 ---
 numero: 3
 titulo: "Programa habitacional"
-categorias: [uncategorized]
+categorias: [urbanismo, cidadania]
 publicado: 2014-04-16
 wpId: 62
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 101
 titulo: "Celular para surdos"
-categorias: [cidadania]
+categorias: [tecnologia, cidadania]
 publicado: 2014-04-19
 wpId: 347
 ---

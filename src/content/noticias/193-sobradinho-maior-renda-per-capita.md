@@ -1,7 +1,7 @@
 ---
 numero: 193
 titulo: "Sobradinho, maior renda per capita"
-categorias: [cultura, educacao]
+categorias: [economia]
 publicado: 2014-04-20
 wpId: 557
 ---

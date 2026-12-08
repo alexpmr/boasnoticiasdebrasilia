@@ -1,7 +1,7 @@
 ---
 numero: 188
 titulo: "Site de referências para localizar comércios nas Asas Sul e Norte"
-categorias: [economia]
+categorias: [tecnologia, economia]
 publicado: 2014-04-20
 wpId: 545
 ---

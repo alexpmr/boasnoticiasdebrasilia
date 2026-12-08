@@ -1,7 +1,7 @@
 ---
 numero: 110
 titulo: "Mais apoio para famílias de desaparecidos"
-categorias: [cidadania]
+categorias: [educacao]
 publicado: 2014-04-19
 wpId: 371
 ---

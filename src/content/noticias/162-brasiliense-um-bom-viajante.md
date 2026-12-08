@@ -1,7 +1,7 @@
 ---
 numero: 162
 titulo: "Brasiliense, um bom viajante"
-categorias: [cultura, economia]
+categorias: [economia, esporte]
 publicado: 2014-04-20
 wpId: 481
 ---

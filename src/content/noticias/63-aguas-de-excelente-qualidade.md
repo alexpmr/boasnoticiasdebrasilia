@@ -1,7 +1,7 @@
 ---
 numero: 63
 titulo: "Águas de excelente qualidade"
-categorias: [saude]
+categorias: [ecologia, urbanismo]
 publicado: 2014-04-16
 wpId: 184
 ---

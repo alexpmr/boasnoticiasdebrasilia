@@ -1,7 +1,7 @@
 ---
 numero: 176
 titulo: "Cavernas no DF"
-categorias: [cultura]
+categorias: [ecologia]
 publicado: 2014-04-20
 wpId: 512
 ---

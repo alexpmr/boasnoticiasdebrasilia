@@ -1,7 +1,7 @@
 ---
 numero: 127
 titulo: "Mulheres do DF ganham os melhores salários do País"
-categorias: [emprego]
+categorias: [economia, cidadania]
 publicado: 2014-04-20
 wpId: 409
 ---

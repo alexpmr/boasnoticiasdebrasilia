@@ -1,7 +1,7 @@
 ---
 numero: 177
 titulo: "Aplicativo Guia de Brasília"
-categorias: [cidadania, tecnologia]
+categorias: [tecnologia]
 publicado: 2014-04-20
 wpId: 514
 ---

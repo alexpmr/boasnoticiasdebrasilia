@@ -1,7 +1,7 @@
 ---
 numero: 198
-titulo: "Jóias"
-categorias: [uncategorized]
+titulo: "Joias"
+categorias: [economia]
 publicado: 2014-08-19
 wpId: 576
 ---

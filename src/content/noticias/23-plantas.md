@@ -1,7 +1,7 @@
 ---
 numero: 23
 titulo: "Plantas"
-categorias: [ecologia]
+categorias: [ecologia, economia]
 publicado: 2014-04-16
 wpId: 104
 ---

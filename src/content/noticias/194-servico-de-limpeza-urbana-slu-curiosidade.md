@@ -1,7 +1,7 @@
 ---
 numero: 194
 titulo: "Serviço de Limpeza Urbana – SLU (Curiosidade)"
-categorias: [qualidade-de-vida]
+categorias: [urbanismo, ecologia]
 publicado: 2014-04-20
 wpId: 559
 ---

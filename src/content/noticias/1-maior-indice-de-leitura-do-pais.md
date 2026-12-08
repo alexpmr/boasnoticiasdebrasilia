@@ -1,7 +1,7 @@
 ---
 numero: 1
 titulo: "Maior índice de leitura do país"
-categorias: [educacao]
+categorias: [educacao, cultura]
 publicado: 2013-11-17
 wpId: 30
 ---

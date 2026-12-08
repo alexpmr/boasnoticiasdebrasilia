@@ -1,7 +1,7 @@
 ---
 numero: 24
 titulo: "Índice de estabilidade no emprego"
-categorias: [emprego]
+categorias: [economia]
 publicado: 2014-04-16
 wpId: 106
 ---

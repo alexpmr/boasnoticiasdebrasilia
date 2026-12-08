@@ -1,7 +1,7 @@
 ---
 numero: 131
 titulo: "Brasília tem o melhor mel do país"
-categorias: [gastronomia]
+categorias: [gastronomia, agricultura]
 publicado: 2014-04-20
 wpId: 417
 ---

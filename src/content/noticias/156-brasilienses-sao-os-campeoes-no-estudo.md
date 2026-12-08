@@ -1,7 +1,7 @@
 ---
 numero: 156
 titulo: "Brasilienses são os campeões no estudo"
-categorias: [cultura]
+categorias: [educacao]
 publicado: 2014-04-20
 wpId: 469
 ---

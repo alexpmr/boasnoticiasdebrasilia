@@ -1,7 +1,7 @@
 ---
 numero: 114
 titulo: "Brasiliense tem a maior expectativa de vida"
-categorias: [qualidade-de-vida]
+categorias: [qualidade-de-vida, saude]
 publicado: 2014-04-19
 wpId: 379
 ---

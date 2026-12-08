@@ -1,7 +1,7 @@
 ---
 numero: 174
 titulo: "Lago Sul, a Europa candanga"
-categorias: [economia]
+categorias: [qualidade-de-vida, economia]
 publicado: 2014-04-20
 wpId: 508
 ---

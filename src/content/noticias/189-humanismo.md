@@ -1,7 +1,7 @@
 ---
 numero: 189
 titulo: "Humanismo"
-categorias: [transporte]
+categorias: [cidadania, urbanismo]
 publicado: 2014-04-20
 wpId: 547
 ---

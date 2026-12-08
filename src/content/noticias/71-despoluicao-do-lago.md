@@ -1,7 +1,7 @@
 ---
 numero: 71
 titulo: "Despoluição do Lago"
-categorias: [qualidade-de-vida]
+categorias: [ecologia]
 publicado: 2014-04-16
 wpId: 192
 ---

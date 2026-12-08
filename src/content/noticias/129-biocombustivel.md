@@ -1,7 +1,7 @@
 ---
 numero: 129
 titulo: "Biocombustível"
-categorias: [tecnologia]
+categorias: [tecnologia, ecologia]
 publicado: 2014-04-20
 wpId: 413
 ---

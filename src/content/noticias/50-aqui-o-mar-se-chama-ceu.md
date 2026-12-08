@@ -1,7 +1,7 @@
 ---
 numero: 50
 titulo: "Aqui, o mar se chama céu"
-categorias: [qualidade-de-vida]
+categorias: [cultura]
 publicado: 2014-04-16
 wpId: 158
 ---

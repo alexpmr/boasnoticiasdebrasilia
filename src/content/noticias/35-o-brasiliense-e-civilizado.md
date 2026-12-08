@@ -1,7 +1,7 @@
 ---
 numero: 35
 titulo: "O brasiliense é civilizado"
-categorias: [cultura]
+categorias: [cidadania, qualidade-de-vida]
 publicado: 2014-04-16
 wpId: 128
 ---

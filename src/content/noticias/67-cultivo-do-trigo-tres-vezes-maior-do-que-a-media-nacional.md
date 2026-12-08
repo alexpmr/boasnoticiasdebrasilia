@@ -1,7 +1,7 @@
 ---
 numero: 67
 titulo: "Cultivo do trigo três vezes maior do que a média nacional"
-categorias: [gastronomia]
+categorias: [agricultura]
 publicado: 2014-04-16
 wpId: 234
 ---

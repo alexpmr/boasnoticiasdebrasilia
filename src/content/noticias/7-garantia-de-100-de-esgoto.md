@@ -1,7 +1,7 @@
 ---
 numero: 7
 titulo: "Garantia de 100% de esgoto"
-categorias: [saude]
+categorias: [saude, urbanismo]
 publicado: 2014-04-16
 wpId: 70
 ---

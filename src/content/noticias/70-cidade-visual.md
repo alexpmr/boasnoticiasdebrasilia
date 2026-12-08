@@ -1,7 +1,7 @@
 ---
 numero: 70
 titulo: "Cidade Visual"
-categorias: [urbanismo]
+categorias: [urbanismo, cultura]
 publicado: 2014-04-16
 wpId: 240
 ---

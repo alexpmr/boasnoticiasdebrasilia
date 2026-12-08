@@ -1,7 +1,7 @@
 ---
 numero: 12
 titulo: "Transplantes de rins"
-categorias: [uncategorized]
+categorias: [saude]
 publicado: 2014-04-16
 wpId: 82
 ---

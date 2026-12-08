@@ -1,7 +1,7 @@
 ---
 numero: 68
 titulo: "Morangos"
-categorias: [gastronomia]
+categorias: [agricultura]
 publicado: 2014-04-16
 wpId: 236
 ---

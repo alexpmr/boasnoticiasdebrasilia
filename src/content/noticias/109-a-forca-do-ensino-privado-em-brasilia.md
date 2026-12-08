@@ -1,7 +1,7 @@
 ---
 numero: 109
 titulo: "A força do ensino privado em Brasília"
-categorias: [educacao]
+categorias: [educacao, economia]
 publicado: 2014-04-19
 wpId: 368
 ---

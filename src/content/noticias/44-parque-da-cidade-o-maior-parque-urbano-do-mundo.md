@@ -1,7 +1,7 @@
 ---
 numero: 44
 titulo: "Parque da Cidade, o maior parque urbano do mundo"
-categorias: [qualidade-de-vida]
+categorias: [esporte, ecologia]
 publicado: 2014-04-16
 wpId: 146
 ---

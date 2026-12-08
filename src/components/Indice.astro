@@ -20,7 +20,7 @@ const contagem = new Map<string, number>();
 for (const n of todas) for (const c of n.data.categorias) contagem.set(c, (contagem.get(c) ?? 0) + 1);
 const filtros = Object.entries(categorias)
   .filter(([slug]) => contagem.has(slug))
-  .sort((a, b) => (a[0] === 'uncategorized' ? 1 : b[0] === 'uncategorized' ? -1 : a[1].localeCompare(b[1], 'pt-BR')));
+  .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
 ---
 
 <section class="indice indice--pagina miolo" aria-labelledby="indice-titulo">

@@ -1,7 +1,7 @@
 ---
 numero: 120
 titulo: "Cidade Digital"
-categorias: [economia]
+categorias: [tecnologia, economia]
 publicado: 2014-04-20
 wpId: 393
 ---

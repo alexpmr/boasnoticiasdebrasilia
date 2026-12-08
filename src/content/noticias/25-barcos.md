@@ -1,7 +1,7 @@
 ---
 numero: 25
 titulo: "Barcos"
-categorias: [qualidade-de-vida]
+categorias: [esporte]
 publicado: 2014-04-16
 wpId: 108
 ---

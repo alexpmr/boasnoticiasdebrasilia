@@ -1,7 +1,7 @@
 ---
 numero: 192
 titulo: "Maracujá garante mais renda"
-categorias: [economia]
+categorias: [agricultura, economia]
 publicado: 2014-04-20
 wpId: 555
 ---

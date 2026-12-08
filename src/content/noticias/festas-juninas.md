@@ -1,7 +1,7 @@
 ---
 numero: 199
 titulo: "Festas Juninas"
-categorias: [uncategorized]
+categorias: [cultura]
 publicado: 2016-05-14
 wpId: 588
 ---

@@ -1,7 +1,7 @@
 ---
 numero: 17
 titulo: "Violência Doméstica"
-categorias: [seguranca]
+categorias: [seguranca, cidadania]
 publicado: 2014-04-16
 wpId: 92
 ---

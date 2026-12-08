@@ -1,7 +1,7 @@
 ---
 numero: 56
 titulo: "Trânsito de Primeiro Mundo"
-categorias: [transporte]
+categorias: [urbanismo]
 publicado: 2014-04-16
 wpId: 170
 ---

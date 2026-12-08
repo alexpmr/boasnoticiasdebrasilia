@@ -1,7 +1,7 @@
 ---
 numero: 53
 titulo: "A maior proporção de negros em cargos de chefia e direção"
-categorias: [cidadania]
+categorias: [cidadania, economia]
 publicado: 2014-04-16
 wpId: 164
 ---

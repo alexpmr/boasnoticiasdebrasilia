@@ -1,7 +1,7 @@
 ---
 numero: 32
 titulo: "Hipismo / cavalos"
-categorias: [esporte, saude]
+categorias: [esporte]
 publicado: 2014-04-16
 wpId: 122
 ---

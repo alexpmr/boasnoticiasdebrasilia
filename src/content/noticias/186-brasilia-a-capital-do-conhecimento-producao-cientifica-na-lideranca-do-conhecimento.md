@@ -1,7 +1,7 @@
 ---
 numero: 186
 titulo: "Brasília, a capital do conhecimento. Produção científica – Na liderança do conhecimento"
-categorias: [cultura]
+categorias: [educacao]
 publicado: 2014-04-20
 wpId: 534
 ---

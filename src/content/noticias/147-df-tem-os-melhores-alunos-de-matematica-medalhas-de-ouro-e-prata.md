@@ -1,7 +1,7 @@
 ---
 numero: 147
 titulo: "DF tem os melhores alunos de matemática – medalhas de ouro e prata"
-categorias: [cultura]
+categorias: [educacao]
 publicado: 2014-04-20
 wpId: 451
 ---

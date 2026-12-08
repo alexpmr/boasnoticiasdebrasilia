@@ -1,7 +1,7 @@
 ---
 numero: 77
-titulo: "Hospital Sarah Kibistcheck"
-categorias: [uncategorized]
+titulo: "Hospital Sarah Kubitschek"
+categorias: [saude]
 publicado: 2014-04-17
 wpId: 297
 ---

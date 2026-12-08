@@ -1,7 +1,7 @@
 ---
 numero: 54
 titulo: "Campo ganha mais força"
-categorias: [qualidade-de-vida]
+categorias: [agricultura, economia]
 publicado: 2014-04-16
 wpId: 166
 ---

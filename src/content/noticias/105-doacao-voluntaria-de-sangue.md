@@ -1,7 +1,7 @@
 ---
 numero: 105
 titulo: "Doação voluntária de sangue"
-categorias: [saude]
+categorias: [saude, cidadania]
 publicado: 2014-04-19
 wpId: 356
 ---

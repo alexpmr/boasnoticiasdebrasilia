@@ -1,7 +1,7 @@
 ---
 numero: 88
 titulo: "TV paga"
-categorias: [cultura]
+categorias: [tecnologia]
 publicado: 2014-04-19
 wpId: 323
 ---

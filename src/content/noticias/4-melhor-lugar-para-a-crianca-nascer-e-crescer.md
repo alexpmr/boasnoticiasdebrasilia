@@ -1,7 +1,7 @@
 ---
 numero: 4
 titulo: "Melhor lugar para a criança nascer e crescer"
-categorias: [uncategorized]
+categorias: [qualidade-de-vida, saude]
 publicado: 2014-04-16
 wpId: 64
 ---

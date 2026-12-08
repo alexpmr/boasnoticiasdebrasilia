@@ -1,7 +1,7 @@
 ---
 numero: 65
 titulo: "O maior consumidor de sucos"
-categorias: [gastronomia, saude]
+categorias: [gastronomia]
 publicado: 2014-04-16
 wpId: 188
 ---
