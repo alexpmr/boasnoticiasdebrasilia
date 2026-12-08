@@ -1,19 +1,21 @@
 name: Publicar site
 
+# Push e pull request só compilam o site, para avisar de erros.
+# Para publicar: Actions > Publicar site > Run workflow (branch main).
+# O site pronto (conteúdo de dist/) é gravado no branch `site`, que o Git
+# do Hostinger acompanha e publica no public_html (auto-deployment).
 on:
   push:
-    branches: [main]
+    branches-ignore: [site]
   pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  group: publicar-site
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -26,18 +28,26 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main'
-        with:
-          path: dist
 
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Gravar o site pronto no branch site
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          REPO: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          cd dist
+          git init -q -b site
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Continua o histórico existente para o Hostinger poder dar git pull.
+          if git ls-remote --exit-code --heads "$REPO" site > /dev/null; then
+            git fetch -q --depth=1 "$REPO" site
+            git reset -q --soft FETCH_HEAD
+          fi
+          git add -A
+          if git diff --cached --quiet; then
+            echo "O site gerado não mudou."
+            exit 0
+          fi
+          git commit -q -m "Site gerado de ${GITHUB_SHA::7}"
+          git push -q "$REPO" HEAD:site
+          echo "Branch site atualizado; o Hostinger publica em seguida."

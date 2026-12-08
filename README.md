@@ -42,17 +42,28 @@ As categorias disponíveis estão em `src/data/categorias.ts`.
 | `scripts/migrate-wp.mjs` | Importação feita a partir do WordPress (não precisa rodar de novo) |
 | `astro.config.mjs` | Configuração e redirecionamentos de endereços antigos |
 
-## Publicação
+## Publicação (Hostinger)
 
-O workflow `.github/workflows/deploy.yml` compila o site a cada pull request e publica no
-GitHub Pages a cada alteração na branch `main`. Para ativar:
+Trabalhe e faça commits à vontade: cada push só compila o site, para avisar de erros. O site
+no ar só muda quando você publica:
 
-1. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
-2. O arquivo `public/CNAME` já define o domínio `boasnoticiasdebrasilia.com.br`.
-3. No provedor de DNS do domínio, aponte o domínio para o GitHub Pages
-   ([instruções](https://docs.github.com/pt/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)):
-   registros `A` do domínio raiz para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`
-   e `185.199.111.153`, e `CNAME` de `www` para `alexpmr.github.io`.
+1. No GitHub, abra **Actions → Publicar site**.
+2. Clique em **Run workflow**, escolha a branch `main` e confirme.
 
-O conteúdo de `dist/` também funciona em qualquer hospedagem estática (Netlify, Vercel,
-Cloudflare Pages ou a hospedagem atual).
+O workflow gera o site e grava o resultado (conteúdo de `dist/`) no branch **`site`**. O Git do
+Hostinger acompanha esse branch e publica no `public_html` automaticamente.
+
+Configuração no hPanel (**Sites → Gerenciar → Avançado → Git**, uma vez só, com
+`public_html` vazio):
+
+| Campo | Valor |
+| --- | --- |
+| Repositório | `alexpmr/boasnoticiasdebrasilia` |
+| Branch | `site` |
+| Diretório | `public_html` (em branco, se o campo for relativo a ele) |
+| Auto-deployment | ligado |
+
+Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pronto.
+
+`public/.htaccess` configura o servidor: página 404, HTTPS sem `www`, redirecionamentos 301
+dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
