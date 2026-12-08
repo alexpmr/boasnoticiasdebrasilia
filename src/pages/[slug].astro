@@ -2,25 +2,27 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { nomeCategoria } from '../data/categorias';
-import { noticiasOrdenadas, resumo } from '../data/noticias';
+import { noticiasRecentes, resumo } from '../data/noticias';
 
 export async function getStaticPaths() {
-  const noticias = await noticiasOrdenadas();
-  return noticias.map((noticia, i) => ({
-    params: { slug: noticia.id },
-    props: { noticia, anterior: noticias[i - 1], proxima: noticias[i + 1] },
-  }));
+  const noticias = await noticiasRecentes();
+  return noticias.map((noticia) => {
+    const principal = noticia.data.categorias[0];
+    const relacionadas = principal
+      ? noticias.filter((n) => n.id !== noticia.id && n.data.categorias.includes(principal)).slice(0, 4)
+      : [];
+    return { params: { slug: noticia.id }, props: { noticia, principal, relacionadas } };
+  });
 }
 
-const { noticia, anterior, proxima } = Astro.props;
+const { noticia, principal, relacionadas } = Astro.props;
 const { Content } = await render(noticia);
-const { numero, titulo, categorias } = noticia.data;
+const { titulo, categorias } = noticia.data;
 ---
 
-<Base title={`${numero} – ${titulo}`} description={resumo(noticia.body, 160)}>
+<Base title={titulo} description={resumo(noticia.body, 160)}>
   <article class="noticia miolo">
     <header class="noticia__cabeca">
-      <p class="noticia__numero"><span class="visualmente-oculto">Boa notícia nº </span>{numero}</p>
       <h1 class="noticia__titulo">{titulo}</h1>
       {
         categorias.length > 0 && (
@@ -41,24 +43,22 @@ const { numero, titulo, categorias } = noticia.data;
       <Content />
     </div>
 
-    <nav class="sequencia" aria-label="Outras notícias">
-      {
-        anterior && (
-          <a href={`/${anterior.id}/`} rel="prev">
-            <small>Anterior, nº {anterior.data.numero}</small>
-            <strong>{anterior.data.titulo}</strong>
-          </a>
-        )
-      }
-      {
-        proxima && (
-          <a class="sequencia__prox" href={`/${proxima.id}/`} rel="next">
-            <small>Próxima, nº {proxima.data.numero}</small>
-            <strong>{proxima.data.titulo}</strong>
-          </a>
-        )
-      }
-    </nav>
-    <p class="voltar"><a href="/indice/">Ver todas as notícias</a></p>
+    {
+      relacionadas.length > 0 && (
+        <nav class="relacionadas" aria-labelledby="relacionadas-titulo">
+          <h2 id="relacionadas-titulo">Mais notícias de {nomeCategoria(principal).toLowerCase()}</h2>
+          <ul>
+            {relacionadas.map((n) => (
+              <li>
+                <a href={`/${n.id}/`}>{n.data.titulo}</a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a href={`/category/${principal}/`}>Ver todas de {nomeCategoria(principal).toLowerCase()}</a>
+          </p>
+        </nav>
+      )
+    }
   </article>
 </Base>

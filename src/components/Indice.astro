@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { categorias } from '../data/categorias';
-import { noticiasOrdenadas } from '../data/noticias';
+import { noticiasRecentes } from '../data/noticias';
 
 interface Props {
   noticias: CollectionEntry<'noticias'>[];
@@ -15,7 +15,7 @@ interface Props {
 const { noticias, titulo, categoria, sub } = Astro.props;
 
 // Contagem por categoria (sempre sobre a coletânea inteira).
-const todas = await noticiasOrdenadas();
+const todas = await noticiasRecentes();
 const contagem = new Map<string, number>();
 for (const n of todas) for (const c of n.data.categorias) contagem.set(c, (contagem.get(c) ?? 0) + 1);
 const filtros = Object.entries(categorias)
@@ -56,18 +56,17 @@ const filtros = Object.entries(categorias)
 
   <p class="indice__status" id="status" aria-live="polite"></p>
 
-  <ol class="lista" id="lista">
+  <ul class="lista" id="lista">
     {
       noticias.map((n) => (
         <li data-id={n.id}>
           <a href={`/${n.id}/`}>
-            <span class="lista__n">{n.data.numero}</span>
-            <span class="lista__t">{n.data.titulo}</span>
+            {n.data.titulo}
           </a>
         </li>
       ))
     }
-  </ol>
+  </ul>
 
   <div class="vazio" id="vazio" hidden>
     <p>

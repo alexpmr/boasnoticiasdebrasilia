@@ -1,56 +1,45 @@
 ---
 import Base from '../layouts/Base.astro';
 import { categorias } from '../data/categorias';
-import { noticiasOrdenadas, resumo } from '../data/noticias';
+import { noticiasRecentes, resumo } from '../data/noticias';
 
-const noticias = await noticiasOrdenadas();
-// As mais recentes são as de número mais alto.
-const recentes = [...noticias].reverse();
-const ultimas = recentes.slice(0, 5);
+const noticias = await noticiasRecentes();
+const ultimas = noticias.slice(0, 5);
 
 const porCategoria = Object.entries(categorias)
   .map(([slug, nome]) => ({
     slug,
     nome,
-    itens: recentes.filter((n) => n.data.categorias.includes(slug)),
+    total: noticias.filter((n) => n.data.categorias.includes(slug)).length,
   }))
-  .filter((c) => c.itens.length > 0)
-  .sort((a, b) => b.itens.length - a.itens.length);
+  .filter((c) => c.total > 0)
+  .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 ---
 
 <Base capa>
   <div class="capa" slot="capa">
-    <h1 class="capa__titulo">Boas notícias e curiosidades sobre Brasília</h1>
-    <p class="capa__resumo">
-      {noticias.length} notícias divulgadas pelos jornais da cidade, sem conotação política, reunidas por
-      Charles Rodrigues.
-    </p>
+    <div class="capa__texto">
+      <h1 class="capa__titulo">Boas notícias e curiosidades sobre Brasília</h1>
+      <p class="capa__resumo">
+        Divulgadas pelos jornais da cidade, sem conotação política. Reunidas por Charles Rodrigues.
+      </p>
+    </div>
     <form class="capa__busca" action="/indice/" method="get" role="search">
       <label class="visualmente-oculto" for="q">Buscar nas notícias</label>
-      <input id="q" name="q" type="search" placeholder="Buscar por palavra: ipê, cerrado, renda…" />
+      <input id="q" name="q" type="search" placeholder="Buscar nas notícias" />
       <button class="botao" type="submit">Buscar</button>
     </form>
   </div>
 
   <section class="categorias miolo" aria-labelledby="categorias-titulo">
     <h2 id="categorias-titulo">Categorias</h2>
-    <ul class="categorias__grade">
+    <ul class="categorias__lista">
       {
         porCategoria.map((c) => (
-          <li class="categoria">
-            <a class="categoria__nome" href={`/category/${c.slug}/`}>
-              {c.nome}
+          <li>
+            <a href={`/category/${c.slug}/`}>
+              {c.nome} <span class="categorias__total">({c.total})</span>
             </a>
-            <p class="categoria__total">
-              {c.itens.length === 1 ? '1 notícia' : `${c.itens.length} notícias`}
-            </p>
-            <ul class="categoria__itens">
-              {c.itens.slice(0, 3).map((n) => (
-                <li>
-                  <a href={`/${n.id}/`}>{n.data.titulo}</a>
-                </li>
-              ))}
-            </ul>
           </li>
         ))
       }
@@ -59,21 +48,18 @@ const porCategoria = Object.entries(categorias)
 
   <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
     <h2 id="ultimas-titulo">Últimas notícias</h2>
-    <ol class="ultimas__lista">
+    <ul class="ultimas__lista">
       {
         ultimas.map((n) => (
           <li>
             <a href={`/${n.id}/`}>
-              <span class="lista__n">{n.data.numero}</span>
-              <span>
-                <strong class="ultimas__t">{n.data.titulo}</strong>
-                <span class="ultimas__r">{resumo(n.body, 150)}</span>
-              </span>
+              <strong class="ultimas__t">{n.data.titulo}</strong>
+              <span class="ultimas__r">{resumo(n.body, 150)}</span>
             </a>
           </li>
         ))
       }
-    </ol>
+    </ul>
     <p class="ultimas__todas">
       <a href="/indice/">Ver todas as {noticias.length} notícias</a>
     </p>

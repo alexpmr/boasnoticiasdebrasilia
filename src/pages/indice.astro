@@ -1,15 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import Indice from '../components/Indice.astro';
-import { noticiasOrdenadas } from '../data/noticias';
+import { noticiasAlfabeticas } from '../data/noticias';
 
-const noticias = await noticiasOrdenadas();
+const noticias = await noticiasAlfabeticas();
 ---
 
-<Base title="Índice" description="Todas as boas notícias de Brasília, em ordem, com busca por palavra.">
+<Base title="Índice" description="Todas as boas notícias de Brasília, em ordem alfabética, com busca por palavra.">
   <Indice
     noticias={noticias}
     titulo="Índice"
-    sub={`As ${noticias.length} boas notícias da coletânea, na ordem em que foram reunidas.`}
+    sub={`As ${noticias.length} boas notícias da coletânea, em ordem alfabética.`}
   />
 </Base>

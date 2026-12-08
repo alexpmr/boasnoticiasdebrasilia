@@ -2,10 +2,10 @@
 import Base from '../../layouts/Base.astro';
 import Indice from '../../components/Indice.astro';
 import { nomeCategoria } from '../../data/categorias';
-import { noticiasOrdenadas } from '../../data/noticias';
+import { noticiasAlfabeticas } from '../../data/noticias';
 
 export async function getStaticPaths() {
-  const noticias = await noticiasOrdenadas();
+  const noticias = await noticiasAlfabeticas();
   const slugs = [...new Set(noticias.flatMap((n) => n.data.categorias))];
   return slugs.map((slug) => ({
     params: { slug },
