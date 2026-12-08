@@ -1,22 +1,23 @@
-name: Publicar no Hostinger
+name: Gerar site
 
-# Push e pull request só compilam o site (para avisar de erros).
-# A publicação no Hostinger é manual: Actions > Publicar no Hostinger >
-# Run workflow, escolhendo a branch (normalmente main).
+# Cada push compila o site para avisar de erros. Na main, o site pronto
+# (conteúdo de dist/) é gravado no branch `site`, que o Git do Hostinger
+# publica no public_html quando você clica em Deploy no hPanel.
 on:
   push:
+    branches-ignore: [site]
   pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: deploy-${{ github.ref }}
+  group: gerar-site-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,23 +28,25 @@ jobs:
       - run: npm ci
       - run: npm run build
 
-      - name: Enviar para o Hostinger
-        if: github.event_name == 'workflow_dispatch'
+      - name: Gravar o site pronto no branch site
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
-          SSHPASS: ${{ secrets.HOSTINGER_SFTP_PASSWORD }}
-          HOST: ${{ secrets.HOSTINGER_SFTP_SERVER }}
-          USER: ${{ secrets.HOSTINGER_SFTP_USERNAME }}
-          PORT: ${{ secrets.HOSTINGER_SFTP_PORT || '65002' }}
-          # Caminho relativo à pasta da conta no Hostinger.
-          DESTINO: domains/boasnoticiasdebrasilia.com.br/public_html/
+          REPO: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
-          if [ -z "$SSHPASS" ] || [ -z "$HOST" ] || [ -z "$USER" ]; then
-            echo "::error::Cadastre os segredos HOSTINGER_SFTP_SERVER, HOSTINGER_SFTP_USERNAME e HOSTINGER_SFTP_PASSWORD em Settings > Secrets and variables > Actions."
-            exit 1
+          cd dist
+          git init -q -b site
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Continua o histórico existente para o Hostinger poder dar git pull.
+          if git ls-remote --exit-code --heads "$REPO" site > /dev/null; then
+            git fetch -q --depth=1 "$REPO" site
+            git reset -q --soft FETCH_HEAD
           fi
-          sudo apt-get install -y -qq sshpass > /dev/null
-          # --delete remove do servidor o que saiu do site; .well-known
-          # (certificado SSL) é preservado.
-          sshpass -e rsync -rlz --checksum --delete --exclude '.well-known/' \
-            -e "ssh -p $PORT -o StrictHostKeyChecking=accept-new" \
-            dist/ "$USER@$HOST:$DESTINO"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "O site gerado não mudou."
+            exit 0
+          fi
+          git commit -q -m "Site gerado de ${GITHUB_SHA::7}"
+          git push -q "$REPO" HEAD:site
+          echo "Branch site atualizado. Publique no hPanel > Git > Deploy."

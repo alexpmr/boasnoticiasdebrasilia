@@ -3,6 +3,9 @@
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
+# O Git do Hostinger cria uma pasta .git aqui; ela não pode ficar pública.
+RedirectMatch 404 /\.git
+
 # Sempre https://boasnoticiasdebrasilia.com.br (sem www)
 RewriteEngine On
 RewriteCond %{HTTPS} off [OR]

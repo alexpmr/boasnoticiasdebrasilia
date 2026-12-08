@@ -44,25 +44,24 @@ As categorias disponíveis estão em `src/data/categorias.ts`.
 
 ## Publicação (Hostinger)
 
-Trabalhe e faça commits à vontade: cada push só compila o site para conferir se não há erro.
-O site no ar só muda quando você publica:
+Trabalhe e faça commits à vontade: o site no ar só muda quando você publica.
 
-1. No GitHub, abra **Actions → Publicar no Hostinger**.
-2. Clique em **Run workflow**, escolha a branch `main` e confirme.
+1. A cada push na `main`, o workflow `.github/workflows/deploy.yml` gera o site e grava o
+   resultado (conteúdo de `dist/`) no branch **`site`**. Isso não publica nada. Em outros
+   branches e pull requests ele só compila, para avisar de erros.
+2. Para publicar, abra no hPanel **Sites → Gerenciar → Avançado → Git** e clique em
+   **Deploy** no repositório configurado.
 
-O workflow (`.github/workflows/deploy.yml`) gera o site e envia o conteúdo de `dist/` por SSH
-(rsync) para `domains/boasnoticiasdebrasilia.com.br/public_html` no Hostinger. Arquivos que deixaram de
-existir no site são apagados do servidor; a pasta `.well-known` (certificado SSL) é preservada.
+Configuração no hPanel (uma vez só, com `public_html` vazio):
 
-Segredos necessários em **Settings → Secrets and variables → Actions** (dados em
-hPanel → Avançado → Acesso SSH, com o acesso SSH ativado):
-
-| Segredo | Valor |
+| Campo | Valor |
 | --- | --- |
-| `HOSTINGER_SFTP_SERVER` | IP ou host do SSH |
-| `HOSTINGER_SFTP_USERNAME` | Usuário SSH (`u…`) |
-| `HOSTINGER_SFTP_PASSWORD` | Senha SSH |
-| `HOSTINGER_SFTP_PORT` | `65002` (opcional; é o padrão) |
+| Repositório | `alexpmr/boasnoticiasdebrasilia` |
+| Branch | `site` |
+| Diretório | `public_html` (deixe em branco, se o campo for relativo a ele) |
+| Auto-deployment | desligado (para publicar só quando quiser) |
+
+Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pronto.
 
 `public/.htaccess` configura o servidor: página 404, HTTPS sem `www`, redirecionamentos 301
-dos endereços antigos do WordPress e cache.
+dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
