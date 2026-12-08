@@ -2,7 +2,7 @@
 numero: 202
 titulo: "Vendas do comércio no DF crescem acima da média nacional"
 categorias: [economia]
-publicado: 2026-12-08
+publicado: 2026-12-08T17:55:00-03:00
 ---
 ![Ilustração de uma sacola de compras ao lado de um gráfico de barras em alta](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
 _Ilustração: Boas Notícias de Brasília_

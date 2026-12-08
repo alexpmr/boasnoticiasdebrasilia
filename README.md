@@ -91,3 +91,7 @@ Imagens locais com crédito explícito no início do Markdown também são reapr
 - Os Candangos: [José Cruz/Agência Brasil](https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg), [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/).
 
 As fotos são exibidas com recorte visual CSS e carregadas da Wikimedia Commons. A arte vetorial local permanece como fundo de reserva. Para independência de serviços externos, baixar os originais licenciados em `public/media/` e atualizar os caminhos na página inicial.
+
+### Acervo ilustrado
+
+O manifesto `src/data/artes.json` associa cada matéria histórica à sua capa local em `public/media/artes/`. São 197 composições vetoriais editoriais com motivos escolhidos por assunto, não fotografias nem recriações documentais. As imagens já creditadas em Markdown ou frontmatter têm prioridade. As miniaturas do índice usam lazy loading. As artes não alteram o texto nem as datas das matérias.

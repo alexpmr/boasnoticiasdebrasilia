@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import IconeCategoria from '../components/IconeCategoria.astro';
 import CapaNoticia from '../components/CapaNoticia.astro';
 import { categorias, nomeCategoria } from '../data/categorias';
-import { noticiasRecentes, resumo } from '../data/noticias';
+import { dataHora, noticiasRecentes, resumo } from '../data/noticias';
 
 const noticias = await noticiasRecentes();
 const ultimas = noticias.slice(0, 5);
@@ -72,6 +72,7 @@ const porCategoria = Object.entries(categorias)
               <span class="editorial-kicker">{n.data.categorias[0] ? nomeCategoria(n.data.categorias[0]) : 'Brasília'}</span>
               <h3 class="ultimas__t titulo-com-icone"><span class="titulo-com-icone__marca" data-categoria={n.data.categorias[0]}><IconeCategoria categoria={n.data.categorias[0]} /></span><span>{n.data.titulo}</span></h3>
               <span class="ultimas__r">{resumo(n.body, i === 0 ? 220 : 110)}</span>
+              <time class="ultimas__d" datetime={n.data.publicado.toISOString()}>{dataHora(n.data.publicado)}</time>
               <span class="editorial-card__ler">Ler notícia <span aria-hidden="true">→</span></span>
             </div>
           </a>

@@ -3,6 +3,7 @@ import IconeCategoria from './IconeCategoria.astro';
 import type { CollectionEntry } from 'astro:content';
 import { nomeCategoria } from '../data/categorias';
 import { imagemDoMarkdown } from '../data/imagens';
+import artes from '../data/artes.json';
 interface Props {
   noticia: CollectionEntry<'noticias'>;
   destaque?: boolean;
@@ -11,17 +12,23 @@ const { noticia, destaque = false } = Astro.props;
 const categoria = noticia.data.categorias[0] ?? 'geral';
 const imagem = noticia.data.imagem;
 const existente = imagemDoMarkdown(noticia.body);
+const arte = (artes as Record<string, { src: string; alt: string }>)[noticia.id];
 ---
 <figure class="editorial-cover">
   {imagem ? (
     <>
       <img class="editorial-cover__foto" src={imagem.src} alt={imagem.alt} width={imagem.largura} height={imagem.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
-      <figcaption class="editorial-cover__credito">Foto: {imagem.credito}</figcaption>
+      <figcaption class="editorial-cover__credito">{imagem.tipo === 'ilustracao' ? 'Ilustração' : 'Foto'}: {imagem.credito}</figcaption>
     </>
   ) : existente ? (
     <>
       <img class="editorial-cover__foto" src={existente.src} alt={existente.alt} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
       <figcaption class="editorial-cover__credito">{existente.tipo}: {existente.credito}</figcaption>
+    </>
+  ) : arte ? (
+    <>
+      <img class="editorial-cover__foto" src={arte.src} alt={arte.alt} width="960" height="540" loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">Ilustração editorial · não é registro fotográfico do fato</figcaption>
     </>
   ) : (
     <>

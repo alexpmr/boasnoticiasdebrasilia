@@ -843,3 +843,14 @@ h3 {
   .capa__fotos { aspect-ratio: 2.35 / 1; }
   .capa__paisagem--fotos figcaption { text-align: left; }
 }
+
+/* Capas do acervo e datas de publicação */
+.lista__miniatura { display:grid;place-items:center;flex:none;width:6rem;aspect-ratio:16/9;background:#e2ebef;border-radius:.4rem;overflow:hidden;color:#29567c; }
+.lista__miniatura img { width:100%;height:100%;object-fit:cover; }
+.lista a .lista__icone { width:1.6rem;height:1.6rem; }
+.lista a .lista__icone .editorial-icon { width:1rem;height:1rem; }
+.noticia__capa .editorial-cover__foto { aspect-ratio:16/9; }
+.ultimas__d,.noticia__data { color:var(--tinta-suave);font-size:.85rem; }
+.ultimas__d { margin-bottom:.5rem; }
+.noticia__data { max-width:var(--leitura);margin-top:1.5rem; }
+@media(max-width:44rem){.lista__miniatura{width:4.5rem}.lista a{gap:.45rem}}

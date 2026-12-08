@@ -17,6 +17,7 @@ const noticias = defineCollection({
     // Fotos somente quando houver autorização e crédito editorial.
     imagem: z.object({
       src: z.string().regex(/^\/media\/noticias\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.(webp|jpg|jpeg|png|avif)$/i),
+      tipo: z.enum(['foto', 'ilustracao']).default('foto'),
       alt: z.string().min(1),
       credito: z.string().min(1),
       largura: z.number().int().positive(),

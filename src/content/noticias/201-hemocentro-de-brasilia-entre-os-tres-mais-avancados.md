@@ -2,7 +2,7 @@
 numero: 201
 titulo: "Hemocentro de Brasília está entre os três mais avançados do país"
 categorias: [saude]
-publicado: 2026-12-08
+publicado: 2026-12-08T17:55:00-03:00
 ---
 ![Ilustração de uma bolsa de sangue com um coração e três estrelas](/media/noticias/201-hemocentro-de-brasilia-entre-os-tres-mais-avancados.svg)
 _Ilustração: Boas Notícias de Brasília_

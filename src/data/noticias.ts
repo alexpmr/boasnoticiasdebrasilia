@@ -19,6 +19,7 @@ export async function noticiasAlfabeticas() {
 /** Texto corrido sem Markdown, para busca e resumos. */
 export function textoPuro(md = '') {
   return md
+    .replace(/^_(Foto|Ilustração):.*$/gm, '')
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/[*_#>`]/g, '')
@@ -31,4 +32,19 @@ export function resumo(md = '', limite = 220) {
   const t = textoPuro(md);
   if (t.length <= limite) return t;
   return t.slice(0, t.lastIndexOf(' ', limite)).replace(/[,;:.–-]+$/, '') + '…';
+}
+
+/**
+ * Data e hora da publicação, no horário de Brasília: "8/12/2026, às 17h55".
+ * Notícias antigas só têm a data (meia-noite UTC): mostra só a data.
+ */
+export function dataHora(d: Date) {
+  const soData = d.getUTCHours() === 0 && d.getUTCMinutes() === 0;
+  const fuso = soData ? 'UTC' : 'America/Sao_Paulo';
+  const data = d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: fuso });
+  if (soData) return data;
+  const [h, m] = d
+    .toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: fuso })
+    .split(':');
+  return `${data}, às ${h}h${m}`;
 }
