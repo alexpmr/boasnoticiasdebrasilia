@@ -2,6 +2,7 @@
 import IconeCategoria from './IconeCategoria.astro';
 import type { CollectionEntry } from 'astro:content';
 import { nomeCategoria } from '../data/categorias';
+import { imagemDoMarkdown } from '../data/imagens';
 interface Props {
   noticia: CollectionEntry<'noticias'>;
   destaque?: boolean;
@@ -9,12 +10,18 @@ interface Props {
 const { noticia, destaque = false } = Astro.props;
 const categoria = noticia.data.categorias[0] ?? 'geral';
 const imagem = noticia.data.imagem;
+const existente = imagemDoMarkdown(noticia.body);
 ---
 <figure class="editorial-cover">
   {imagem ? (
     <>
       <img class="editorial-cover__foto" src={imagem.src} alt={imagem.alt} width={imagem.largura} height={imagem.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
       <figcaption class="editorial-cover__credito">Foto: {imagem.credito}</figcaption>
+    </>
+  ) : existente ? (
+    <>
+      <img class="editorial-cover__foto" src={existente.src} alt={existente.alt} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">{existente.tipo}: {existente.credito}</figcaption>
     </>
   ) : (
     <>

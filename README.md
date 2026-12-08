@@ -82,3 +82,5 @@ imagem:
 ```
 
 Use as dimensões reais e mantenha o crédito e as condições da licença. Não copie imagens de jornais ou use fotografias genéricas como se retratassem a notícia.
+
+Imagens locais com crédito explícito no início do Markdown também são reaproveitadas automaticamente na página inicial, sem duplicação na notícia.

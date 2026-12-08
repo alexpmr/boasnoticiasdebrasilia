@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import CapaNoticia from '../components/CapaNoticia.astro';
+import { imagemDoMarkdown } from '../data/imagens';
 import { nomeCategoria } from '../data/categorias';
 import { noticiasRecentes, resumo } from '../data/noticias';
 
@@ -40,7 +41,7 @@ const { titulo, categorias } = noticia.data;
       }
     </header>
 
-    <div class="noticia__capa"><CapaNoticia noticia={noticia} destaque /></div>
+    {!imagemDoMarkdown(noticia.body) && <div class="noticia__capa"><CapaNoticia noticia={noticia} destaque /></div>}
 
     <div class="texto">
       <Content />

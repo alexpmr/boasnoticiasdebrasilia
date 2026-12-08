@@ -809,3 +809,6 @@ h3 {
   .noticia__capa .editorial-cover__arte, .noticia__capa .editorial-cover__foto { aspect-ratio: 16/9; }
 }
 @media (max-width: 23rem) { .categorias__lista { grid-template-columns: 1fr; } }
+
+.texto img { display: block; border-radius: .7rem; width: auto; max-width: 100%; height: auto; }
+.texto img + em { display: block; color: var(--tinta-suave); font-size: .85rem; margin-top: .35rem; }

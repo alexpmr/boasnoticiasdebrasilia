@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração: bolsa de sangue com coração e três estrelas, sobre o céu de Brasília</title>
+  <rect width="1200" height="675" fill="#1e4fa0"/>
+  <circle cx="1020" cy="140" r="70" fill="#f2c12e"/>
+  <path d="M0 560 Q300 520 600 555 T1200 540 V675 H0Z" fill="#173f82"/>
+  <g transform="translate(600 330)">
+    <rect x="-150" y="-210" width="300" height="370" rx="60" fill="#f6f8f7"/>
+    <rect x="-40" y="-250" width="80" height="50" rx="12" fill="#dce5ee"/>
+    <rect x="-12" y="160" width="24" height="120" fill="#dce5ee"/>
+    <path d="M-110 -40 H110 V100 a60 60 0 0 1 -60 60 H-50 a60 60 0 0 1 -60 -60Z" fill="#c62f3b"/>
+    <path d="M0 95 C-75 45 -80 -5 -45 -15 C-25 -20 -8 -8 0 6 C8 -8 25 -20 45 -15 C80 -5 75 45 0 95Z" fill="#f6f8f7"/>
+    <g fill="#14223f" opacity=".25"><rect x="-110" y="-150" width="60" height="8" rx="4"/><rect x="-110" y="-125" width="90" height="8" rx="4"/><rect x="-110" y="-100" width="40" height="8" rx="4"/></g>
+  </g>
+  <g fill="#f2c12e">
+    <path id="s" d="M0 -34 L10 -10 36 -10 15 6 23 32 0 16 -23 32 -15 6 -36 -10 -10 -10Z" transform="translate(220 250)"/>
+    <use href="#s" x="0" y="0" transform="translate(-70 110)"/>
+    <use href="#s" x="0" y="0" transform="translate(70 110)"/>
+  </g>
+</svg>
