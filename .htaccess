@@ -13,13 +13,18 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://boasnoticiasdebrasilia.com.br%{REQUEST_URI} [L,R=301]
 
 # Endereços do antigo WordPress (mantenha em sincronia com astro.config.mjs)
-Redirect 301 /indice/ /
 Redirect 301 /fotos/ /
 Redirect 301 /sobre-o-autor/ /o-site/
 Redirect 301 /introducao/ /o-site/
 Redirect 301 /feed/ /rss.xml
 Redirect 301 /12-transplantes-de-rins/ /12-transplantes-de-rins-2/
 Redirect 301 /124-bengala-de-sensor-eletronico-vai-ajudar-deficiente-2/ /124-bengala-de-sensor-eletronico-vai-ajudar-deficiente/
+Redirect 301 /category/emprego/ /category/economia/
+Redirect 301 /category/comunicacao/ /category/tecnologia/
+Redirect 301 /category/religiao/ /category/cultura/
+Redirect 301 /category/transporte/ /category/urbanismo/
+Redirect 301 /category/moradia/ /category/urbanismo/
+Redirect 301 /category/uncategorized/ /indice/
 RedirectMatch 301 ^/wp-admin /
 RedirectMatch 301 ^/wp-login\.php$ /
 
