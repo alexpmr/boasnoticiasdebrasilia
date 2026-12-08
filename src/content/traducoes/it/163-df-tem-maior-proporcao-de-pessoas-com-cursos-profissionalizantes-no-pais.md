@@ -1,0 +1,4 @@
+---
+titulo: "Il DF ha la maggiore proporzione di persone con corsi professionalizzanti nel paese"
+---
+Il Distretto Federale è l'unità della federazione con la maggiore proporzione (31,13%) di persone con qualche **corso professionalizzante,** sia di qualificazione professionale, tecnico di livello medio o tecnologo – laurea di due o tre anni. Al secondo posto c'è il Paraná, con il 28,07%, seguito dal Rio Grande do Sul, con il 25,92%. All'altra estremità della tabella compaiono Alagoas (7,69%), Pernambuco (11,31%) e Maranhão (12,64%). I dati provengono dalla ricerca L'istruzione professionale e tu nel mercato del lavoro, diffusa ieri dalla Fundação Getúlio Vargas, con il sostegno dell'Instituto Votorantim. Secondo l'indagine, i migliori stipendi per chi ha questi corsi nel curriculum si trovano anch'essi nel DF.(Camila de Magalhães – Correio Braziliense, 27/5/2010).

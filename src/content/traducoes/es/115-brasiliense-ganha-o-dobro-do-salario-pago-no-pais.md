@@ -1,0 +1,4 @@
+---
+titulo: "El brasiliense gana el doble del salario pagado en el país"
+---
+Un estudio del Ministerio de Trabajo y Empleo muestra que, en el Distrito Federal, el **ingreso promedio de las personas** es de R$ 2.118,63 contra R$ 1.058,63 en el país. Los salarios más altos en el DF, aún de acuerdo con el MTE, están en el sector público, donde la remuneración promedio es de R$ 3.177,87. Debajo del DF viene São Paulo, donde se paga un salario promedio de R$ 1.276,89 (Márcia Delgado – Jornal de Brasília, 02/01/2006). **Actualizando:** Una encuesta del IBGE divulgada en septiembre de 2007 muestra que el ingreso promedio mensual en el DF es el mayor del país. R$ 3.241 (cuatro veces mayor que el ingreso de Maranhão) y el promedio nacional es de R$ 1.789.(Marcelo Vieira, Jornal da Comunidade – septiembre de 2007).

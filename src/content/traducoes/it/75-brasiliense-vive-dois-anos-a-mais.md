@@ -1,0 +1,4 @@
+---
+titulo: "Gli abitanti di Brasília vivono due anni in più"
+---
+(vedi anche [Gli abitanti di Brasília hanno la maggiore aspettativa di vita](/it/114-brasiliense-tem-a-maior-expectativa-de-vida/)) – Uno studio del Dipartimento di Statistica dell'Universidade de Brasília (UnB) mostra che l'aspettativa di vita per gli uomini è aumentata da 66 a 68 anni, dal 1991 al 2000. Le donne continuano a guidare la _classifica_ della longevità – vivranno fino a 75 anni. Nel 1991 la loro speranza di vita era di 73 anni. Il controllo della mortalità infantile e la diminuzione dei decessi per malattie cardiache nel DF ne sono le cause.(Márcia Delgado, Jornal de Brasília, 29/09/03).**Aggiornamento:** Le donne di Brasília vivono di più – guidano la classifica dell'aspettativa del Paese: 78,9 anni contro la media nazionale di 72,3 anni, secondo l'IBGE, dati diffusi il 3/12/2007.

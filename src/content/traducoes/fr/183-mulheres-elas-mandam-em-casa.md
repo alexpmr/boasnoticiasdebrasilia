@@ -1,0 +1,4 @@
+---
+titulo: "Femmes – ce sont elles qui commandent à la maison"
+---
+Dans un foyer sur deux du DF, c'est la femme qui commande. La proportion, bien au-dessus de la moyenne nationale et de loin la plus élevée du pays, surprend : dans près de la moitié des foyers de Brasília – 48,11 % – elle est déjà la cheffe, la personne de référence, qui distribue l'argent de poche des enfants, paie les principales dépenses, s'occupe de la maison. Dans la capitale fédérale, plus que partout ailleurs au Brésil, les femmes ont pris une place de premier plan. Au milieu de l'enchevêtrement d'informations, l'Enquête nationale par échantillon de domiciles (Pnad) de 2011, publiée le mois dernier par l'IBGE, apporte un tableau inédit. Jamais auparavant on n'avait enregistré un pourcentage féminin aussi élevé parmi les personnes de référence des familles. La moyenne nationale s'est établie à 37,45 %. Elles dirigent 437 mille foyers répartis dans les 31 régions administratives.

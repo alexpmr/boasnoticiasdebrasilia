@@ -1,0 +1,4 @@
+---
+titulo: "En Brasília, la salud de los adultos mayores está en alza"
+---
+En el DF, el 46% de las personas **mayores de 65 años** dijo que su **estado de salud es bueno o muy bueno**. Además de vivir más, los adultos mayores han tenido mayor calidad de vida. Una encuesta divulgada ayer (07/04/06) por la Fundação Getúlio Vargas (FGV) señala una mejora de la salud de la población de ese grupo de edad en todo el país entre 1998 y 2003. Y el Distrito Federal aparece en una posición destacada. Para el jefe del Centro de Políticas Sociais de la FGV, Marcelo Néri, coordinador de la encuesta, el buen estado de salud de los ancianos brasilienses puede explicarse por el alto ingreso promedio de la población de Brasília. Tanto es así que, desde 1998, el DF es la unidad de la Federación con mayor acceso a los planes de salud – el 47% de los adultos mayores tiene plan de salud, contra 29,74% en todo Brasil.(Gizella Rodrigues – Jornal de Brasília, 08/04/2006).

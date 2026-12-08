@@ -1,0 +1,4 @@
+---
+titulo: "Brasília, territory of the Premium middle class"
+---
+In the nation's capital, **4.1% of workers earn above R$12.4 thousand a month** (above 20 minimum wages), a percentage more than four times the national average (IBGE). It is a group of 52.7 thousand people (converted to dollars they earn at least US$ 6.1 thousand, enough to live well anywhere in the world) who manage to maintain high consumption standards. The wealthy are concentrated in Plano Piloto, Park Way, Sudoeste and Jardim Botânico, where four out of every 10 families have income above 12.4 thousand (District Household Sample Survey / Codeplan). Dinners at R$ 150 per person, a new car every three years, real estate with sky-high prices per square meter and frequent trips abroad. (Diego Amorim – Correio Braziliense, 3/6/2012).

@@ -1,0 +1,4 @@
+---
+titulo: "Women – they run the household"
+---
+One in every two homes in the DF has a woman in charge. The proportion, well above the national average and by far the highest in the country, is surprising: in almost half of Brasília households – 48.11% – she is already the head, the reference person, who hands out the children's allowance, pays for the main expenses, and looks after the home. In the federal capital, more than anywhere else in Brazil, women have taken a prominent place. Amid the tangle of information, the 2011 National Household Sample Survey (Pnad), released last month by IBGE, brings an unprecedented picture. Never before had such a high female percentage been recorded among the reference persons of families. The national average was 37.45%. They head 437 thousand homes spread across the 31 administrative regions.

@@ -1,0 +1,4 @@
+---
+titulo: "Biocarburant"
+---
+**Biocarburant** – Brasília est pionnière dans l'étude et l'application de cette technologie. C'est un type de carburant obtenu à partir de matières premières d'origine biologique, végétale ou animale, comme les sucres, les huiles et les graisses. En plus d'émettre beaucoup moins de gaz carbonique et de composés soufrés, il peut normalement remplacer le gazole. L'Institut de chimie de l'Université de Brasília (UnB), en partenariat avec Embrapa et les ministères de la Science et de la Technologie et du Développement agraire, a inauguré en janvier de cette année l'Usine pilote de craquage d'huiles végétales et de graisses de l'UnB (aussi appelée Usine de biodiesel). Responsable du projet : Prof. Joel Rubim. Plus d'informations sur Internet [www.unb/iq/lmc](http://www.unb/iq/lmc)) ou au tél. 61 3307-2162. (Large diffusion en janv/2006 et par Álvaro Henrique / Spécial pour le CB – ISTO É BRASÍLIA – Correio Braziliense, 19/04/2006).

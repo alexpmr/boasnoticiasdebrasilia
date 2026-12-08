@@ -1,10 +1,13 @@
 ---
-import type { CollectionEntry } from 'astro:content';
-import { categorias } from '../data/categorias';
-import { noticiasRecentes } from '../data/noticias';
+import type { Noticia } from '../data/noticias';
+import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
 
 interface Props {
-  noticias: CollectionEntry<'noticias'>[];
+  lang: Idioma;
+  /** Notícias listadas (já ordenadas). */
+  noticias: Noticia[];
+  /** Todas as notícias, para as contagens por categoria. */
+  todas: Noticia[];
   titulo: string;
   /** Categoria aberta, quando a lista é de uma categoria. */
   categoria?: string;
@@ -12,40 +15,50 @@ interface Props {
   sub?: string;
 }
 
-const { noticias, titulo, categoria, sub } = Astro.props;
+const { lang, noticias, todas, titulo, categoria, sub } = Astro.props;
+const t = textos[lang];
 
-// Contagem por categoria (sempre sobre a coletânea inteira).
-const todas = await noticiasRecentes();
 const contagem = new Map<string, number>();
-for (const n of todas) for (const c of n.data.categorias) contagem.set(c, (contagem.get(c) ?? 0) + 1);
-const filtros = Object.entries(categorias)
-  .filter(([slug]) => contagem.has(slug))
-  .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
+for (const n of todas) for (const c of n.categorias) contagem.set(c, (contagem.get(c) ?? 0) + 1);
+const filtros = Object.keys(t.nomesCategorias)
+  .filter((slug) => contagem.has(slug))
+  .map((slug) => [slug, nomeCategoriaEm(lang, slug)] as const)
+  .sort((a, b) => a[1].localeCompare(b[1], lang));
+// Textos da busca para o script do navegador.
+const textosBusca = {
+  um: t.encontradas(1),
+  varios: t.encontradas(2).replace('2', '{n}'),
+  json: rota(lang, '/busca.json'),
+};
 ---
 
-<section class="indice indice--pagina miolo" aria-labelledby="indice-titulo">
+<section
+  class="indice indice--pagina miolo"
+  aria-labelledby="indice-titulo"
+  data-busca={JSON.stringify(textosBusca)}
+>
   <div class="indice__cabeca">
     <div>
       <h1 id="indice-titulo">{titulo}</h1>
       {sub && <p class="pagina__sub">{sub}</p>}
     </div>
     <div class="busca" role="search">
-      <label for="busca">Buscar por palavra no título ou no texto</label>
-      <input id="busca" type="search" autocomplete="off" placeholder="Ex.: ipê, cerrado, renda" />
+      <label for="busca">{t.buscaRotulo}</label>
+      <input id="busca" type="search" autocomplete="off" placeholder={t.buscaExemplo} />
     </div>
   </div>
 
-  <nav aria-label="Categorias">
+  <nav aria-label={t.categorias}>
     <ul class="filtros">
       <li>
-        <a class="filtro" href="/indice/" aria-current={categoria ? undefined : 'page'}>
-          Todas <small>{todas.length}</small>
+        <a class="filtro" href={rota(lang, '/indice/')} aria-current={categoria ? undefined : 'page'}>
+          {t.todas} <small>{todas.length}</small>
         </a>
       </li>
       {
         filtros.map(([slug, nome]) => (
           <li>
-            <a class="filtro" href={`/category/${slug}/`} aria-current={categoria === slug ? 'page' : undefined}>
+            <a class="filtro" href={rota(lang, `/category/${slug}/`)} aria-current={categoria === slug ? 'page' : undefined}>
               {nome} <small>{contagem.get(slug)}</small>
             </a>
           </li>
@@ -60,8 +73,8 @@ const filtros = Object.entries(categorias)
     {
       noticias.map((n) => (
         <li data-id={n.id}>
-          <a href={`/${n.id}/`}>
-            {n.data.titulo}
+          <a href={rota(lang, `/${n.id}/`)}>
+            {n.titulo}
           </a>
         </li>
       ))
@@ -70,8 +83,8 @@ const filtros = Object.entries(categorias)
 
   <div class="vazio" id="vazio" hidden>
     <p>
-      Nenhuma notícia com “<span id="vazio-termo"></span>”. Tente outra palavra ou
-      <button type="button" id="limpar">limpe a busca</button>.
+      {t.nenhuma} “<span id="vazio-termo"></span>”. {t.tenteOutra}{' '}
+      <button type="button" id="limpar">{t.limpe}</button>.
     </p>
   </div>
 </section>
@@ -86,10 +99,14 @@ const filtros = Object.entries(categorias)
   const vazio = document.querySelector<HTMLElement>('#vazio')!;
   const vazioTermo = document.querySelector<HTMLElement>('#vazio-termo')!;
 
+  const txt: { um: string; varios: string; json: string } = JSON.parse(
+    document.querySelector<HTMLElement>('[data-busca]')!.dataset.busca!,
+  );
+
   let indice: Map<string, string> | null = null;
   async function carregar() {
     if (indice) return indice;
-    const dados: Item[] = await fetch('/busca.json').then((r) => r.json());
+    const dados: Item[] = await fetch(txt.json).then((r) => r.json());
     indice = new Map(dados.map((d) => [d.id, norm(`${d.t} ${d.x}`)]));
     return indice;
   }
@@ -117,7 +134,7 @@ const filtros = Object.entries(categorias)
       if (ok) visiveis++;
     }
     status.textContent =
-      visiveis === 1 ? '1 notícia encontrada' : visiveis ? `${visiveis} notícias encontradas` : '';
+      visiveis === 1 ? txt.um : visiveis ? txt.varios.replace('{n}', String(visiveis)) : '';
     vazio.hidden = visiveis > 0;
     vazioTermo.textContent = termo;
   }

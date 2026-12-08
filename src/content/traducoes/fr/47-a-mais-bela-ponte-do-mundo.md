@@ -1,0 +1,4 @@
+---
+titulo: "Le plus beau pont du monde"
+---
+Le plus beau pont du monde en 2003 – Le projet, de l'architecte Alexandre Chan, a été sélectionné pour recevoir la Médaille Gustav Lindenthal, qui sera remise dans la ville de Pittsburgh, aux États-Unis, lors de la 20ª Conférence internationale sur les ponts, qui se tiendra du 8 au 11 juin 2003. Le prix est décerné par la Société des ingénieurs de Pennsylvanie occidentale, qui élit chaque année les projets esthétiquement et environnementalement remarquables et singuliers. La ville de Pittsburgh est considérée comme un centre d'excellence dans l'évaluation des ponts et le conseil de Pennsylvanie maintient une tradition de plus de cent ans consistant à récompenser les auteurs des meilleurs projets. Ce prix n'avait jamais été décerné à un pays sud-américain. (Jornal de Brasília 25/04/03). Avec 1.200 m de long, 24 de large et 12.500 tonnes de structure métallique, le pont relie le Plano Piloto au Lago Sul.

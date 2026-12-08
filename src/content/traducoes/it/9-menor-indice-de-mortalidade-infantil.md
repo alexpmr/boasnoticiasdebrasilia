@@ -1,0 +1,4 @@
+---
+titulo: "Il più basso indice di mortalità infantile"
+---
+Il Distretto Federale ha **il più basso indice di mortalità infantile del Paese:** 14,4 ogni mille nati. La media nazionale è di 32,7 ogni mille. Detiene inoltre il più alto indice di assistenza prenatale e di prevenzione del cancro femminile del Paese, la maggiore copertura vaccinale del Brasile e il record di raccolta di latte materno. È inoltre leader nella guarigione del cancro infantile, con oltre il 70% di esiti positivi, riferimento internazionale nel trattamento del diabete e dell'asma, della salute oculare e orale. Primo posto nei trapianti di cornea. Vedi anche: [Trapianti di rene](/it/12-transplantes-de-rins-2/); [Donazione di organi](/it/150-doacao-de-orgaos/); [Capitale della riabilitazione oculare](/it/155-capital-da-reabilitacao-ocular/)

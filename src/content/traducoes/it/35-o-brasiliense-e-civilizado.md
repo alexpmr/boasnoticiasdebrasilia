@@ -1,0 +1,4 @@
+---
+titulo: "L'abitante di Brasília è civile"
+---
+**Cronaca della Città** -… Una: qui le persone lavorano. Si alzano presto, mandano i figli a scuola, badano alla vita. A fine mese hanno conti da pagare. Lo stipendio – qui come altrove – è più corto dei 30 giorni di lotta. Un'altra: l'abitante di Brasília è civile. I passanti si salutano. Nelle passeggiate del mattino si sentono solo buongiorno. Le auto si fermano per il pedone – senza vigili nei paraggi. E gli automobilisti sono orgogliosi di dargli il passaggio. Il traffico è silenzioso. Niente clacson. … I brasiliani non sono stati generosi con Brasília. Né la stampa. Forse perché le cose buone non hanno il sapore della notizia. Parlarne lascia una sensazione di sentimentalismo. … Marcelo Caetano. L'allora primo ministro del Portogallo rimase incantato dall'infinito della città. “Un popolo che ha questa ampiezza di orizzonte”, disse, “non può pensare in piccolo”(Dad Squarisi, Correio Braziliense, novembre 2002).

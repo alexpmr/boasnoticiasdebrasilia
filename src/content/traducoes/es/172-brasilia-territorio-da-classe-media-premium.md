@@ -1,0 +1,4 @@
+---
+titulo: "Brasília, territorio de la clase media Premium"
+---
+En la capital del país, el **4,1% de los trabajadores gana más de R$12,4 mil por mes** (más de 20 salarios mínimos), porcentaje más de cuatro veces superior al promedio nacional (IBGE). Es un público formado por 52,7 mil personas (haciendo la conversión al dólar ganan al menos US$ 6,1 mil, si viven bien en cualquier lugar del mundo) que logran mantener altos estándares de consumo. Los adinerados están concentrados en el Plano Piloto, Park Way, Sudoeste y Jardim Botânico, donde cuatro de cada 10 familias tienen ingresos superiores a 12,4 mil (Pesquisa Distrital por Amostra de Domicílio / Codeplan. Cenas de R$ 150 por persona, auto nuevo cada tres años, inmuebles con el precio del metro cuadrado por las nubes y viajes frecuentes al exterior.(Diego Amorim – Correio Braziliense, 3/6/2012).

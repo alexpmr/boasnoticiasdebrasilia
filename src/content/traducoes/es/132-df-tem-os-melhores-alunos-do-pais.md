@@ -1,0 +1,4 @@
+---
+titulo: "El DF tiene los mejores alumnos del país"
+---
+Estudiantes de 4º y 8º grado de la red pública de enseñanza local obtienen el **primer lugar en portugués y matemática** en el Programa Prova Brasil, que evaluó a 3,3 millones de niños brasileños. Los resultados fueron divulgados por el MEC y forman parte de la primera edición del programa. Los alumnos de 4º grado del DF obtuvieron, en relación con el promedio nacional, 17,5 puntos más en Portugués y 18,8 en Matemática.. Los de 8º grado tuvieron 9,5 puntos por encima del promedio en Portugués y 11,2 puntos en Matemática. Las pruebas se aplicaron en noviembre de 2005. La enseñanza del DF es referencia nacional. (Lea también [La enseñanza de las escuelas públicas es la mejor del país](/es/36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais/)).(Gizella Rodrigues – Jornal de Brasília, 1º /7/2006).

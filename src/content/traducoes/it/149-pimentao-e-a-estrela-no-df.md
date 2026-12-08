@@ -1,0 +1,4 @@
+---
+titulo: "Il peperone è la star del DF"
+---
+Pochi sanno che in Brasile il Distretto Federale è leader nella produzione in coltura protetta di un ortaggio tra i più usati nella cucina brasiliana: il **peperone**. Sulla strada per Formosa si trovano i luoghi che sono un riferimento in termini di quantità e qualità del prodotto. Nei nuclei rurali di Taquara e Pipiripau, situati a Planaltina DF, si producono più di 2 mila tonnellate di peperoni all'anno, una media di dieci tonnellate al giorno.(Jornal de Brasília, 11/07/2008). **Aggiornamento: 1.** 11º nella classifica nazionale (agosto 2011). **Aggiornamento 2 :** Questi nuclei rurali, insieme, formano il maggiore polo di produttività di peperoni in coltura protetta del Brasile. In tutto il DF l'ortaggio occupa 7 mila ettari. La coltivazione del peperone garantisce circa 550 posti di lavoro diretti. Il 72% della produzione è familiare (Gabriella Furquim- Correio Braziliense, 28/7/2012).

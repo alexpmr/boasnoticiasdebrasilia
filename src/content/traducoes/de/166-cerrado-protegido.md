@@ -1,0 +1,4 @@
+---
+titulo: "Geschützter Cerrado"
+---
+Cerrado – Der Distrito Federal ist eine der Bundeseinheiten, die **den Cerrado am meisten bewahren**. Die Diagnose stammt aus einem Bericht des Umweltministeriums und des Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA). Die jetzt veröffentlichte Satellitenüberwachung des Cerrado zwischen 2008 und 2009 zeigt, dass der DF in diesem Zeitraum 0,02% der ursprünglichen Vegetationsfläche zerstörte – 18-mal weniger als der nationale Prozentsatz … derzeit verfügt der DF über 68 Parks, was 88,6 Quadratkilometern geschützter Fläche entspricht (Roberta Machado – Correio Braziliense, 1º / 5 / 2011). **Aktualisierung:** Die Regierung des DF bekräftigte die Schaffung von 72 Parks bis 2014, was die Hauptstadt als Symbol der Lebensqualität bestätigen wird. (Gabriel Mascarenhas – Correio Braziliense, 20/6/2012).

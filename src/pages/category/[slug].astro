@@ -1,27 +1,11 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Indice from '../../components/Indice.astro';
-import { nomeCategoria } from '../../data/categorias';
-import { noticiasAlfabeticas } from '../../data/noticias';
+import Categoria from '../../views/Categoria.astro';
+import { noticiasRecentes } from '../../data/noticias';
 
 export async function getStaticPaths() {
-  const noticias = await noticiasAlfabeticas();
-  const slugs = [...new Set(noticias.flatMap((n) => n.data.categorias))];
-  return slugs.map((slug) => ({
-    params: { slug },
-    props: { slug, noticias: noticias.filter((n) => n.data.categorias.includes(slug)) },
-  }));
+  const slugs = new Set((await noticiasRecentes()).flatMap((n) => n.data.categorias));
+  return [...slugs].map((slug) => ({ params: { slug } }));
 }
-
-const { slug, noticias } = Astro.props;
-const nome = nomeCategoria(slug);
 ---
 
-<Base title={nome} description={`Boas notícias de Brasília sobre ${nome.toLowerCase()}.`}>
-  <Indice
-    noticias={noticias}
-    titulo={nome}
-    categoria={slug}
-    sub={noticias.length === 1 ? '1 boa notícia nesta categoria.' : `${noticias.length} boas notícias nesta categoria.`}
-  />
-</Base>
+<Categoria lang="pt" slug={Astro.params.slug} />

@@ -1,0 +1,4 @@
+---
+titulo: "Ipê"
+---
+**Ipê** – La direction du Département des parcs et jardins – DPJ / GDF a annoncé que 1.200 plants d'ipês jaunes ont été plantés entre l'aéroport international JK et le rond-point « Sarah Kubitschek ». Ainsi, d'ici cinq ans, les passagers qui débarqueront à l'aéroport seront surpris et traverseront un tunnel de fleurs jaunes (presse locale / 2004). P.S. Les plants mesurent déjà 1,5 mètre de haut. Information ultérieure : « Nous avons environ 50 mille ipês jaunes dans la région. Nous en avons planté plus de 10 mille ces trois dernières années », comptabilise Ozanan Coelho, secrétaire à l'Administration et à la Conservation des parcs (Comparques). Il conclut : « L'arbre, en plus d'être spectaculaire, est considéré comme le symbole du Brésil. Il mérite d'être présent dans la ville »(Carolina Caraballo – Correio Braziliense – 8/8/2006).

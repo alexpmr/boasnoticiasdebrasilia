@@ -1,0 +1,4 @@
+---
+titulo: "Forte consommation de poisson"
+---
+**Consommation de poisson** – La consommation annuelle de poisson par personne dans le District fédéral est deux fois supérieure à la moyenne nationale de 5,8 kilos. Cela représente 15 mille tonnes de poisson par an, dont 97 % sont importées d'autres États ou pays.(Cerrado – Jornal de Brasília. 20/06/03). **Mise à jour :** Pôle consommateur de poisson le plus important du pays, le DF disposera d'ici fin 2009 d'une unité modèle de commercialisation de poissons. La consommation du DF en poissons d'eau douce et d'eau de mer, ainsi qu'en fruits de mer en général, est de 13 kg par habitant/an, un chiffre bien supérieur à la moyenne nationale, qui est de 7 kg/an. De 1999 à 2006, la production de poisson dans le DF est passée d'un peu plus de 200 tonnes à 1.000 tonnes. Quant aux pisciculteurs, ils sont passés de 173 à 350(Luciano Pires – Correio Braziliense 10/1/09).

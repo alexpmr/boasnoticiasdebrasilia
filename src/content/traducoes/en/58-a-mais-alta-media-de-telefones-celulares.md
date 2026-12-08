@@ -1,0 +1,8 @@
+---
+titulo: "The highest average of cell phones"
+---
+**The number of cell phone lines has already surpassed that of landlines** (74.1%) – According to Anatel data, in April 1 million 200 thousand cell phones were counted against 1 million 190 thousand landlines in the DF. In Brazil there are 36 million cell phones for 49 million landlines. The unprecedented situation in the DF is due, in a way, to the high income of local consumers relative to the rest of the country.
+
+According to data from the Secretaria de Desenvolvimento Econômico, the DF has the highest per capita income in Brazil, with an annual average of R$ 14 thousand per inhabitant. This situation means that the DF also has the highest average of cell phones in the country, relative to its population. There are 54 devices for every 100 people. This number is First World. It can be compared to the countries of Europe.(Juliana Fernandes – Jornal de Brasília. 25/05/03).**Update:** **More cell phones than inhabitants in the DF – A**natel announced on 17/1/2007 that the Brazilian capital ended 2006 with more cell phones than inhabitants. There are 115.6 devices in operation for every 100 inhabitants. (Correio Braziliense, 18/1/2007). (The DF is the Federative Unit where the highest percentage of the population has a cell phone: 66.3% of the people of Brasília. In Brazil it is only 36.7%. (Pnad/IBGE – Correio Braziliense and Jornal de Brasília, 24/3/07).
+
+Addendum: In Finland, the first in the world, there were at the end of 1998 57.6 cell phones for every 100 people. (Anatel announced that in June 2004 the density was 82.9. At the beginning of 2005 it was 91.85 and in June 2005, 113.4 lines/100 inhabitants). (118.75 / 100 inhab. in October/2005).

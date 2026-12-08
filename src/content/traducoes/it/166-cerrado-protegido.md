@@ -1,0 +1,4 @@
+---
+titulo: "Cerrado protetto"
+---
+Cerrado – Il Distretto Federale è una delle unità della Federazione **che preserva di più il Cerrado**. La diagnosi è stata fatta da un rapporto del Ministero dell'Ambiente e dell'Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA). Il monitoraggio via satellite del cerrado effettuato tra il 2008 e il 2009, reso noto ora, mostra che, in questo periodo, il DF ha distrutto lo 0,02% dell'area originale della vegetazione – 18 volte meno della percentuale nazionale… attualmente il DF conta 68 parchi, equivalenti a 88,6 chilometri quadrati di area riservata(Roberta Machado – Correio Braziliense, 1º / 5 / 2011). **Aggiornamento:** Il governo del DF ha ribadito la creazione di 72 parchi entro il 2014, che riaffermerà la capitale come simbolo di qualità della vita. (Gabriel Mascarenhas – Correio Braziliense, 20/6/2012).

@@ -1,0 +1,8 @@
+---
+titulo: "La più alta media di telefoni cellulari"
+---
+**Il numero di linee cellulari ha già superato quello dei telefoni fissi** (74,1%) – Secondo i dati dell'Anatel, in aprile sono stati computati 1 milione 200 mila telefoni cellulari contro 1 milione 190 mila linee di apparecchi fissi nel DF. In Brasile sono 36 milioni di cellulari contro 49 milioni di telefoni fissi. La situazione inedita verificatasi nel DF è dovuta, in una certa misura, all'alto reddito dei consumatori locali rispetto al resto del Paese.
+
+Secondo i dati della Secretaria de Desenvolvimento Econômico, il DF ha il più alto reddito pro capite del Brasile, con una media annua di R$ 14 mila per abitante. Questa situazione fa sì che il DF abbia anche la più alta media di telefoni cellulari del Paese, in rapporto alla popolazione. Sono 54 apparecchi ogni 100 persone. Questo numero è da Primo Mondo. Può essere paragonato ai paesi d'Europa.(Juliana Fernandes – Jornal de Brasília. 25/05/03).**Aggiornamento:** **Più cellulari che abitanti nel DF – A** Anatel ha comunicato il 17/1/2007 che la capitale brasiliana ha chiuso il 2006 con più cellulari che abitanti. Sono 115,6 apparecchi in funzione ogni 100 abitanti. (Correio Braziliense, 18/1/2007). (Il DF è l'unità della federazione dove c'è la maggiore percentuale di popolazione con un telefono cellulare: 66,3% degli abitanti di Brasília. In Brasile solo il 36.7%. (Pnad/IBGE – Correio Braziliense e Jornal de Brasília, 24/3/07).
+
+Aggiunta: In Finlandia, la prima al mondo, alla fine del 1998 esistevano 57,6 cellulari ogni 100 persone. (L'Anatel ha comunicato che a giugno 2004 la densità era di 82,9. All'inizio del 2005 era di 91,85 e a giugno 2005 di 113,4 linee /100 abitanti). (118,75 / 100 ab. nell'ottobre/2005).

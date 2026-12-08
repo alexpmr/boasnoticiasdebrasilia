@@ -1,0 +1,4 @@
+---
+titulo: "Une canne à capteur électronique va aider les personnes handicapées"
+---
+La Companhia de Saneamento Ambiental do DF (Caesb) et l'Instituto de Integração Social e de Promoção da Cidadania (Integra) ont lancé hier le **Projet Canne Amie**. Créée par l'ingénieur Caio Morum, la **canne dispose d'un rayonnement infrarouge pour détecter les obstacles** jusqu'à 5 m de distance, des obstacles situés au-dessus de la ceinture de la personne handicapée – téléphones publics et panneaux de signalisation – et émet un signal vibratoire qui avertit la personne de dévier de son trajet. C'est un projet pionnier et une référence nationale. Avec le soutien financier de la Caesb, Integra montera une petite usine et revendra les cannes à prix coûtant. Elle sera vendue R$ 150. La canne importée coûte environ R$ 4 mille. (Correio Braziliense, 30/03/2006).

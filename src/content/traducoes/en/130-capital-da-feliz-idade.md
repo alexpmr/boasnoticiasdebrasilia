@@ -1,0 +1,4 @@
+---
+titulo: "Capital of the happy age"
+---
+Almost 25% of DF residents **over 60 years old** **earn more than five minimum wages**, spent at least nine years in school, have access to information and only work if they want to. In the country, this percentage does not exceed 8.3%. The number of people who keep working even after retiring is lower here than anywhere else in Brazil – 8.5% of the DF's retirees have both a job and a pension, while in the rest of the country this percentage rises to 18.6%. The latest synthesis of social indicators released by IBGE is the result of the work of researcher Lúcia Cunha. A good share of DF residents over 60 also spent more time sitting at school desks than their contemporaries living in other states. According to IBGE, almost 30% of them have nine or more years of schooling. The indicator is twice as good as the 12.8% national average. (Érica Montenegro and Isabel Fleck, Correio Braziliense, 23/04/2006).

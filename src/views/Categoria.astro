@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Indice from '../components/Indice.astro';
+import { emOrdemAlfabetica, noticiasEm } from '../data/noticias';
+import { nomeCategoriaEm, textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+  slug: string;
+}
+const { lang, slug } = Astro.props;
+const t = textos[lang];
+const todas = await noticiasEm(lang);
+const noticias = emOrdemAlfabetica(
+  todas.filter((n) => n.categorias.includes(slug)),
+  lang,
+);
+const nome = nomeCategoriaEm(lang, slug);
+---
+
+<Base lang={lang} title={nome} description={t.categoriaDescricao(nome)}>
+  <Indice
+    lang={lang}
+    noticias={noticias}
+    todas={todas}
+    titulo={nome}
+    categoria={slug}
+    sub={t.categoriaSub(noticias.length)}
+  />
+</Base>

@@ -1,0 +1,4 @@
+---
+titulo: "Il DF ha i migliori alunni di matematica – medaglie d'oro e d'argento"
+---
+Il DF guida la classifica delle **medaglie d'oro nel concorso nazionale di matematica** ed è al secondo posto tra i premiati con l'argento. Diciassette milioni di studenti di tutto il paese hanno partecipato alla 3ª Olimpiade Brasiliana di Matematica delle Scuole Pubbliche (OBMEP). Il 13/12/2007 sono stati annunciati i 3 mila vincitori della competizione, che riceveranno medaglie d'oro, d'argento e di bronzo, in base al punteggio ottenuto. Il Distretto Federale si è classificato al primo posto, con l'11,7%, nella classifica dell'unità della federazione più premiata con l'oro, proporzionalmente al numero di alunni iscritti. Nella categoria argento ha ottenuto il 2º posto, con un tasso del 18,6%. (Renata Mariz – Correio Braziliense, 13/12/2007).

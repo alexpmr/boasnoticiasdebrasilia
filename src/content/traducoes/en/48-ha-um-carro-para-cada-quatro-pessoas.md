@@ -1,0 +1,4 @@
+---
+titulo: "There is one car for every four people"
+---
+**Inhabitants per automobile** – In the Distrito Federal there is one car for every four people – 3.74. The population of 2.1 million inhabitants is considered the most motorized in the country, according to Denatran – Dec/02. The ratio between the number of automobiles and the population is the lowest in the country. The fleet is so large that it would allow a simultaneous outing for all residents. CB 24/04/03. December 2006 data: Brasília has almost 900 thousand vehicles. It is the city with the largest number of vehicles per capita in the country.(Cláudio Humberto – Jornal de Brasília. 17/12/2006) **Update:** Brasília reaches 1 million vehicles in May 2008 and now has one vehicle for every 2.45 inhabitants. It is expected to surpass 2 million in 2015.(Johanna Nublat, local press)

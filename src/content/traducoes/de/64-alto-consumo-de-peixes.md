@@ -1,0 +1,4 @@
+---
+titulo: "Hoher Fischkonsum"
+---
+**Fischkonsum** – Der jährliche Fischverbrauch pro Person im Distrito Federal ist doppelt so hoch wie der nationale Durchschnitt von 5,8 Kilo. Es sind 15 Tausend Tonnen Fisch pro Jahr, von denen 97 % aus anderen Bundesstaaten oder Ländern importiert werden. (Cerrado – Jornal de Brasília. 20/06/03). **Aktualisierung:** Als wichtigster Fischverbrauchsstandort des Landes wird der DF bis Ende 2009 eine Musteranlage für den Fischverkauf erhalten. Der Verbrauch im DF an Süß- und Salzwasserfisch sowie Meeresfrüchten im Allgemeinen beträgt 13 kg pro Einwohner/Jahr, eine Marke deutlich über dem nationalen Durchschnitt von 7 kg/Jahr. Von 1999 bis 2006 sprang die Fischproduktion im DF von gut 200 Tonnen auf 1.000 Tonnen. Die Fischzüchter stiegen von 173 auf 350 (Luciano Pires – Correio Braziliense 10/1/09).

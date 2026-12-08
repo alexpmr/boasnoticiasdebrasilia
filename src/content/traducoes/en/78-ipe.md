@@ -1,0 +1,4 @@
+---
+titulo: "Ipê"
+---
+**Ipê** – The Directorate of the Departamento de Parques e Jardins – DPJ / GDF announced that 1,200 yellow ipê seedlings were planted between the JK International Airport and the “Sarah Kubitschek” roundabout. Thus, within five years, passengers disembarking at the airport will be surprised and will pass through a tunnel of yellow flowers (local press / 2004). P.S. The seedlings are already 1.5 meter tall. Later information: “We have about 50 thousand yellow ipês in the region. We planted more than 10 thousand of them in the last three years,” says Ozanan Coelho, secretary of Parks Administration and Conservation (Comparques). He concludes: “The tree, besides being spectacular, is considered the symbol of Brazil. It deserves to be present in the city”(Carolina Caraballo – Correio Braziliense – 8/8/2006).

@@ -1,0 +1,4 @@
+---
+titulo: "DF hat die besten Schüler des Landes"
+---
+Schüler der 4. und 8. Klasse des örtlichen öffentlichen Schulnetzes erreichen den **ersten Platz in Portugiesisch und Mathematik** im Programm Prova Brasil, das 3,3 Millionen brasilianische Kinder bewertete. Die Ergebnisse wurden vom MEC veröffentlicht und sind Teil der ersten Ausgabe des Programms. Die Schüler der 4. Klasse im DF erzielten im Vergleich zum nationalen Durchschnitt 17,5 Punkte mehr in Portugiesisch und 18,8 in Mathematik. Die der 8. Klasse lagen 9,5 Punkte über dem Durchschnitt in Portugiesisch und 11,2 Punkte in Mathematik. Die Prüfungen wurden im November 2005 durchgeführt. Das Bildungswesen des DF ist landesweite Referenz. (Lesen Sie auch [Der Unterricht an den öffentlichen Schulen ist der beste des Landes](/de/36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais/)). (Gizella Rodrigues – Jornal de Brasília, 1º /7/2006).

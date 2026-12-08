@@ -1,4 +1,5 @@
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import type { Idioma } from '../i18n';
 
 export const CONTATO = 'Alex Rodrigues';
 export const EMAIL = 'alexpmr@gmail.com';
@@ -32,3 +33,37 @@ export function resumo(md = '', limite = 220) {
   if (t.length <= limite) return t;
   return t.slice(0, t.lastIndexOf(' ', limite)).replace(/[,;:.–-]+$/, '') + '…';
 }
+
+export type Noticia = {
+  id: string;
+  titulo: string;
+  body: string;
+  categorias: string[];
+  numero: number;
+  /** Entrada a renderizar (a tradução, quando existe). */
+  entrada: CollectionEntry<'noticias'> | CollectionEntry<'traducoes'>;
+  traduzida: boolean;
+};
+
+/** Notícias no idioma pedido, da mais recente para a mais antiga.
+ *  Sem tradução, cai no original em português. */
+export async function noticiasEm(lang: Idioma): Promise<Noticia[]> {
+  const originais = await noticiasRecentes();
+  const traducoes =
+    lang === 'pt' ? new Map() : new Map((await getCollection('traducoes')).map((t) => [t.id, t]));
+  return originais.map((n) => {
+    const t = traducoes.get(`${lang}/${n.id}`);
+    return {
+      id: n.id,
+      titulo: t?.data.titulo ?? n.data.titulo,
+      body: t?.body ?? n.body ?? '',
+      categorias: n.data.categorias,
+      numero: n.data.numero,
+      entrada: t ?? n,
+      traduzida: Boolean(t),
+    };
+  });
+}
+
+export const emOrdemAlfabetica = (lista: Noticia[], lang: Idioma) =>
+  [...lista].sort((a, b) => a.titulo.localeCompare(b.titulo, lang));

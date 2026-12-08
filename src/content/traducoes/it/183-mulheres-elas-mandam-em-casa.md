@@ -1,0 +1,4 @@
+---
+titulo: "Donne – comandano loro in casa"
+---
+Una residenza su due del DF ha una donna al comando. La proporzione, ben sopra la media nazionale e di gran lunga la maggiore del paese, sorprende: in quasi metà delle case brasiliensi – il 48,11% – è già lei la capofamiglia, la persona di riferimento, che distribuisce la paghetta ai figli, paga le spese principali, si occupa della casa. Nella capitale federale, più che in qualsiasi altro luogo del Brasile, le donne hanno assunto un ruolo di primo piano. Tra l'intreccio di informazioni, la Pesquisa Nacional por Amostra de Domicílios (Pnad) del 2011, diffusa il mese scorso dall'IBGE, porta uno scenario inedito. Non era mai stata registrata prima una percentuale femminile così alta tra le persone di riferimento delle famiglie. La media nazionale si è attestata al 37,45%. Esse guidano 437 mila residenze sparse nelle 31 regioni amministrative.

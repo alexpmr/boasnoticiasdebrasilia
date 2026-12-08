@@ -1,0 +1,4 @@
+---
+titulo: "Blindenstock mit elektronischem Sensor soll Menschen mit Behinderung helfen"
+---
+Die Companhia de Saneamento Ambiental do DF (Caesb) und das Instituto de Integração Social e de Promoção da Cidadania (Integra) haben gestern das **Projekt Bengala Amiga** gestartet. Der vom Ingenieur Caio Morum entwickelte **Stock nutzt Infrarotstrahlung, um Hindernisse** in bis zu 5 m Entfernung zu erkennen, Hindernisse oberhalb der Taille der Person – öffentliche Telefone und Hinweisschilder – und gibt ein Vibrationssignal ab, das die Person warnt, vom Weg abzuweichen. Es ist ein Pionierprojekt und landesweite Referenz. Mit finanzieller Unterstützung der Caesb wird die Integra eine kleine Fabrik einrichten und die Stöcke zum Selbstkostenpreis weitergeben. Verkauft wird er für R$ 150. Der importierte kostet etwa R$ 4 Tausend. (Correio Braziliense, 30/03/2006).

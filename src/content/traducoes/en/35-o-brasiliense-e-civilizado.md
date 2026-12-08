@@ -1,0 +1,4 @@
+---
+titulo: "The people of Brasília are civilized"
+---
+**City Chronicle** -… One: here people work. They get up early, send their kids to school, look after their lives. At the end of the month, they have bills to pay. The salary – here as elsewhere – is shorter than the 30 days of struggle. Another: the people of Brasília are civilized. Passersby greet one another. On morning walks, you only hear good mornings. Cars stop for pedestrians – with no traffic officer nearby. And drivers feel proud to give them way. Traffic is quiet. No honking. … Brazilians have not been generous with Brasília. Nor has the press. Perhaps because good things do not have the flavor of news. Talking about them leaves a feeling of sentimentality. … Marcelo Caetano. The then prime minister of Portugal was enchanted by the endlessness of the city. “A people who have this breadth of horizon,” he said, “cannot think small”(Dad Squarisi, Correio Braziliense, November 2002).

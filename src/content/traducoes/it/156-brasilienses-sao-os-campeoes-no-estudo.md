@@ -1,0 +1,4 @@
+---
+titulo: "I brasilienses sono i campioni negli studi"
+---
+Il Distretto Federale è l'unica unità della Federazione con il miglior **indice di scolarità** del paese. Più di un milione di abitanti ha trascorso almeno 10 anni in classe. La sfida è ampliare l'istruzione dell'infanzia. Più di 1 milione di persone (51,35% della popolazione sopra i 10 anni di età) ha dedicato almeno un decennio alle aule — tra queste, 304 mila (14,24%) hanno studiato per più di 15 anni. I dati della Pesquisa Nacional por Amostra de Domicílios (Pnad) relativa al 2008 mostrano il livello di istruzione del brasiliense. In media, un abitante del DF studia 8,6 anni nella vita. Questo tempo non è sufficiente per concludere la scuola primaria e secondaria in corsi regolari. Fino al 2008 sommavano 11 classi — ora sono 12, con l'inclusione di una nel livello primario. Tuttavia, anche la media è la migliore tra gli stati del paese.(Elisa Tecles – Correio Braziliense, 16/10/2009).

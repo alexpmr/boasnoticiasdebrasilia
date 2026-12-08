@@ -1,0 +1,4 @@
+---
+titulo: "The most beautiful bridge in the world"
+---
+The most beautiful bridge in the world in 2003 – The project, by architect Alexandre Chan, was selected to receive the Gustav Lindenthal Medal, which will be presented in the city of Pittsburgh, in the United States, during the 20th International Bridge Conference, to be held from June 8 to 11, 2003. The award is given by the Engineers' Society of Western Pennsylvania, which each year chooses projects that are aesthetically and environmentally relevant and distinctive. The city of Pittsburgh is considered a center of excellence in bridge evaluation, and the Pennsylvania council maintains a tradition of more than a hundred years of awarding the authors of the best projects. This award had never been given to a South American country. (Jornal de Brasília 25/04/03). With a length of 1,200 m, a width of 24 and 12,500 tons of metal structure, the bridge links the Plano Piloto to Lago Sul.

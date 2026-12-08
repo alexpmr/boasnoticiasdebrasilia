@@ -1,0 +1,4 @@
+---
+titulo: "Frauen – sie bestimmen zu Hause"
+---
+In jedem zweiten Haushalt des DF hat die Frau das Sagen. Der Anteil, weit über dem nationalen Durchschnitt und mit Abstand der höchste des Landes, überrascht: In fast der Hälfte der Haushalte Brasílias – 48,11% – ist sie bereits die Chefin, die Bezugsperson, die das Taschengeld der Kinder verteilt, über die wichtigsten Ausgaben entscheidet und sich um das Haus kümmert. In der Bundeshauptstadt haben Frauen mehr als irgendwo sonst in Brasilien eine herausragende Stellung eingenommen. Inmitten des Informationsgeflechts bringt die Nationale Haushaltsstichprobe (Pnad) 2011, die im letzten Monat vom IBGE veröffentlicht wurde, ein neues Bild. Nie zuvor war ein so hoher Frauenanteil unter den Bezugspersonen der Familien verzeichnet worden. Der nationale Durchschnitt lag bei 37,45%. Sie führen 437 Tausend Haushalte, verteilt auf die 31 Verwaltungsregionen.

@@ -1,0 +1,4 @@
+---
+titulo: "Menor índice de mortalidad infantil"
+---
+El Distrito Federal tiene **el menor índice de mortalidad infantil del país:** 14,4 por mil nacidos. El promedio nacional es de 32,7 por mil. Posee, además, el mayor índice de atención prenatal y prevención del cáncer en la mujer del país, la mayor cobertura de vacunación de Brasil y el récord de recolección de leche materna. Es también líder en la cura del cáncer infantil, con más del 70% de resultados positivos, referencia internacional en el tratamiento de la diabetes y el asma, la salud ocular y bucal. Primer lugar en trasplantes de córnea. Vea también: [Trasplantes de riñón](/es/12-transplantes-de-rins-2/); [Donación de órganos](/es/150-doacao-de-orgaos/); [Capital de la rehabilitación ocular](/es/155-capital-da-reabilitacao-ocular/)

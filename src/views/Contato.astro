@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTATO, EMAIL } from '../data/noticias';
+import { textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+}
+const { lang } = Astro.props;
+const t = textos[lang];
+---
+
+<Base lang={lang} title={t.contatoTitulo} description={t.contatoDescricao}>
+  <section class="pagina miolo">
+    <h1>{t.contatoH1}</h1>
+    <div class="texto">
+      <p>{t.contatoTexto}</p>
+      <p>{t.contatoSugestoes}</p>
+      <p class="contato">
+        <span class="contato__nome">{CONTATO}</span>
+        <a class="email-grande" href={`mailto:${EMAIL}?subject=${encodeURIComponent(t.contatoAssunto)}`}>{EMAIL}</a>
+      </p>
+    </div>
+  </section>
+</Base>

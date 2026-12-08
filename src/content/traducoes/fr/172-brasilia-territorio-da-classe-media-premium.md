@@ -1,0 +1,4 @@
+---
+titulo: "Brasília, territoire de la classe moyenne Premium"
+---
+Dans la capitale du pays, **4,1 % des travailleurs gagnent plus de R$12,4 mille par mois** (plus de 20 salaires minimums), pourcentage plus de quatre fois supérieur à la moyenne nationale (IBGE). C'est un public formé de 52,7 mille personnes (en convertissant en dollars, elles gagnent au moins 6,1 mille US$, de quoi bien vivre n'importe où dans le monde) qui parviennent à maintenir des standards de consommation élevés. Les gens aisés sont concentrés dans le Plano Piloto, Park Way, Sudoeste et Jardim Botânico, où quatre familles sur dix ont un revenu supérieur à 12,4 mille (Enquête distritale par échantillon de domiciles / Codeplan. Dîners à R$ 150 par personne, voiture neuve tous les trois ans, immobilier au prix du mètre carré très élevé et voyages fréquents à l'étranger. (Diego Amorim – Correio Braziliense, 3/6/2012).

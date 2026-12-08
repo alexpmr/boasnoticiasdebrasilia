@@ -1,0 +1,4 @@
+---
+titulo: "Frauen im DF verdienen die besten Gehälter des Landes"
+---
+Frauen, die im Distrito Federal leben und arbeiten, verdienen die **besten Gehälter** des Landes. Das geht aus der Síntese de Indicadores Sociais des IBGE hervor, gemäß aktualisierten Daten der Nationalen Haushaltsstichprobe (PNAD) von 2004. In diesem Zusammenhang werden 40% der Familien in Brasília von Frauen geführt. Dennoch bleibt der Unterschied zwischen Männer- und Frauengehältern bei etwa 40%. Eine weitere Angabe zeigt, dass die Lebenserwartung der Frauen im DF 74,6 Jahre beträgt. Die Männer liegen bei 70,9 Jahren –, begleitet von einem Rückgang der Fruchtbarkeit (-1,9%) … Hinzu kommt, dass Frauen länger studieren und dass die besten Gehälter für Hochschulabsolventen hier gezahlt werden. – R$ 21,30 pro Stunde (Malu Pires – Jornal de Brasília, 13/04/2006).

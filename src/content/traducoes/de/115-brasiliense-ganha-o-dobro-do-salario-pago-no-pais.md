@@ -1,0 +1,4 @@
+---
+titulo: "Brasilienses verdienen das Doppelte des im Land gezahlten Gehalts"
+---
+Eine Erhebung des Arbeits- und Beschäftigungsministeriums zeigt, dass im Distrito Federal das **Durchschnittseinkommen der Menschen** R$ 2.118,63 beträgt, gegenüber R$ 1.058,63 im Land. Die höheren Gehälter im DF liegen laut MTE im öffentlichen Sektor, wo die durchschnittliche Vergütung R$ 3.177,87 beträgt. Hinter dem DF folgt São Paulo, wo ein Durchschnittsgehalt von R$ 1.276,89 gezahlt wird (Márcia Delgado – Jornal de Brasília, 02/01/2006). **Aktualisierung:** Eine im September 2007 veröffentlichte IBGE-Studie zeigt, dass das durchschnittliche Monatseinkommen im DF das höchste des Landes ist. R$ 3.241 (viermal höher als das Einkommen in Maranhão), und der nationale Durchschnitt beträgt R$ 1.789. (Marcelo Vieira, Jornal da Comunidade – September 2007).

@@ -1,0 +1,8 @@
+---
+titulo: "Der Brasiliense, ein guter Reisender"
+---
+Neben nationalen Zielen **reist** der Einwohner Brasílias **mehr als einmal im Jahr ins Ausland.** Die Stadt, zweitgrößter Markt für den Verkauf internationaler Pakete, ist für die Fluggesellschaften sehr attraktiv. Brasília wird vom Tourismusmarkt als Sonderfall behandelt. Sie ist nicht nur die Hauptstadt des Landes und liegt geografisch privilegiert, als wichtiger Hub (Flugverteilzentrum), sondern hat auch eine Bevölkerung mit hoher Kaufkraft, die keine Gelegenheit zum Reisen verpasst. Der Brasiliense liebt es, durch Brasilien zu reisen, und hegt eine Sehnsucht nach dem Ausland. Nicht umsonst haben die großen Fluggesellschaften der Welt die Stadt im Blick.
+
+Während der Brasilianer im Durchschnitt einmal im Jahr in den Urlaub fährt, **verlassen** die Einwohner Brasílias **die Stadt zur Erholung zwei- oder dreimal**. Der Präsident der Associação Brasileira de Agências de Viagens im Distrito Federal (Abav-DF), Carlos Alberto de Sá, sagt, nur die Paulistaner reisten mehr ins Ausland.
+
+Im Land der Beamten, wo viele mehr als 30 Tage Urlaub im Jahr genießen, scheint es leichter zu sein, einen Reisetermin zu finden. „Wir haben das höchste Pro-Kopf-Einkommen des Landes (30 Tausend Dollar jährlich, etwa das Dreifache des nationalen Durchschnitts – im Mai 2011) und eine große Zahl von Menschen mit hohem Bildungsgrad und ohne Sprachprobleme. All das trägt dazu bei, den Markt am Laufen zu halten“, ergänzt Carlos Alberto. Um eine immer größere Nachfrage zu bedienen, gibt es laut Schätzung der Abav etwa 70 Reiseveranstalter im DF. (Diego Amorim – Correio Braziliense, 19/6/2010).

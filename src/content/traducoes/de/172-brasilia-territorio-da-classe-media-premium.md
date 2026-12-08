@@ -1,0 +1,4 @@
+---
+titulo: "Brasília, Territorium der Premium-Mittelschicht"
+---
+In der Hauptstadt des Landes **verdienen 4,1% der Arbeitnehmer mehr als R$12,4 Tausend pro Monat** (mehr als 20 Mindestlöhne), ein Prozentsatz, der mehr als viermal so hoch ist wie der nationale Durchschnitt (IBGE). Es handelt sich um eine Gruppe von 52,7 Tausend Menschen (in Dollar umgerechnet verdienen sie mindestens US$ 6,1 Tausend, womit man überall auf der Welt gut lebt), die hohe Konsumstandards aufrechterhalten können. Die Wohlhabenden konzentrieren sich im Plano Piloto, Park Way, Sudoeste und Jardim Botânico, wo vier von zehn Familien ein Einkommen über 12,4 Tausend haben (Pesquisa Distrital por Amostra de Domicílio / Codeplan. Abendessen für R$ 150 pro Person, alle drei Jahre ein neues Auto, Immobilien mit himmelhohen Quadratmeterpreisen und häufige Auslandsreisen. (Diego Amorim – Correio Braziliense, 3/6/2012).

@@ -1,15 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
-import Indice from '../components/Indice.astro';
-import { noticiasAlfabeticas } from '../data/noticias';
-
-const noticias = await noticiasAlfabeticas();
+import IndiceGeral from '../views/IndiceGeral.astro';
 ---
 
-<Base title="Índice" description="Todas as boas notícias de Brasília, em ordem alfabética, com busca por palavra.">
-  <Indice
-    noticias={noticias}
-    titulo="Índice"
-    sub={`As ${noticias.length} boas notícias da coletânea, em ordem alfabética.`}
-  />
-</Base>
+<IndiceGeral lang="pt" />

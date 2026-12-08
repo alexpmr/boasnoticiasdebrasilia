@@ -28,15 +28,38 @@ publicado: 2026-12-08
 Texto da notícia, com **negrito** e _itálico_. (Fonte, jornal, data)
 ```
 
-As categorias disponíveis estão em `src/data/categorias.ts`.
+As categorias disponíveis (e seus nomes em cada idioma) estão em `src/i18n.ts`.
+
+## Idiomas
+
+O site existe em português (na raiz, `/`) e em inglês, espanhol, francês, italiano e alemão
+(`/en/`, `/es/`, `/fr/`, `/it/`, `/de/`). O seletor no topo leva à mesma página no outro idioma.
+
+- **Textos da interface** (menu, botões, categorias, contato, vídeos): `src/i18n.ts`.
+- **Página "O site"**: `src/components/sobre/<idioma>.astro`.
+- **Notícias traduzidas**: `src/content/traducoes/<idioma>/<mesmo nome da notícia>.md`, só com o
+  título e o texto:
+
+  ```markdown
+  ---
+  titulo: "Title of the story"
+  ---
+  Translated text. Links para outras notícias levam o prefixo do idioma: [Título](/en/9-slug/).
+  ```
+
+Se uma notícia nova ainda não tiver tradução, as versões em outros idiomas mostram o texto em
+português até a tradução ser adicionada.
 
 ## Estrutura
 
 | Caminho | O que é |
 | --- | --- |
 | `src/content/noticias/` | As notícias, uma por arquivo |
-| `src/pages/` | Página inicial, notícia, categoria, vídeos, o site, contato, RSS e índice de busca |
-| `src/components/Indice.astro` | Lista numerada com busca e filtro por categoria |
+| `src/content/traducoes/` | Traduções das notícias, uma pasta por idioma |
+| `src/views/` | Páginas (inicial, índice, categoria, notícia, o site, contato, vídeos) para qualquer idioma |
+| `src/pages/` | Rotas: português na raiz e `[lang]/` para os demais idiomas; RSS e índices de busca |
+| `src/i18n.ts` | Idiomas, textos da interface e nomes das categorias |
+| `src/components/Indice.astro` | Lista com busca e filtro por categoria |
 | `src/styles/global.css` | Cores, tipografia e layout |
 | `public/media/` | Anexos herdados do site antigo |
 | `scripts/migrate-wp.mjs` | Importação feita a partir do WordPress (não precisa rodar de novo) |

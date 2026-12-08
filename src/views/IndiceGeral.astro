@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Indice from '../components/Indice.astro';
+import { emOrdemAlfabetica, noticiasEm } from '../data/noticias';
+import { textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+}
+const { lang } = Astro.props;
+const t = textos[lang];
+const todas = await noticiasEm(lang);
+---
+
+<Base lang={lang} title={t.indice} description={t.indiceDescricao}>
+  <Indice
+    lang={lang}
+    noticias={emOrdemAlfabetica(todas, lang)}
+    todas={todas}
+    titulo={t.indice}
+    sub={t.indiceSub(todas.length)}
+  />
+</Base>

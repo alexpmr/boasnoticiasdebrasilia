@@ -17,4 +17,14 @@ const noticias = defineCollection({
   }),
 });
 
-export const collections = { noticias };
+// Traduções: src/content/traducoes/<idioma>/<mesmo nome da notícia>.md
+const traducoes = defineCollection({
+  loader: glob({
+    pattern: '*/*.md',
+    base: './src/content/traducoes',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object({ titulo: z.string() }),
+});
+
+export const collections = { noticias, traducoes };

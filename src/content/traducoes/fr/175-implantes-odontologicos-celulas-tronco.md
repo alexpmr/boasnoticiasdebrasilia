@@ -1,0 +1,4 @@
+---
+titulo: "Implants dentaires – cellules souches"
+---
+Depuis novembre, la Capitale fédérale est pionnière dans l'utilisation de cellules souches pour les implants dentaires. La nouvelle méthode de réalisation d'implants dentaires est arrivée au Brésil après l'accréditation de trois spécialistes de la Clínica Crie Odontologia de Brasília. Les dentistes André Lins et Frederico Goulart ont reçu l'accréditation de l'inventeur de la technique, le Français Joseph Choukroun, lors du Congrès de l'Académie américaine de parodontologie qui s'est tenu en novembre 2011. Plus de 110 patients ont déjà été opérés avec la nouvelle technique, qui permet une récupération plus rapide. La méthode utilise le sang du patient pour créer un biomatériau qui aide à la croissance osseuse. (Isa Stacciarini, Jornal Alô, 15/7/2012).

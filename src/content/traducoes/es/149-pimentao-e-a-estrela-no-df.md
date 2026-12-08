@@ -1,0 +1,4 @@
+---
+titulo: "El pimiento es la estrella en el DF"
+---
+Pocos saben que en Brasil el Distrito Federal es líder en la producción bajo cultivo protegido de una de las hortalizas más usadas en la cocina brasileña: el **pimiento**. En el camino a Formosa están los lugares que son referencia en cantidad y calidad del producto. En los núcleos rurales de Taquara y Pipiripau, ubicados en Planaltina DF, se producen más de 2 mil toneladas de pimiento al año, un promedio de diez toneladas por día.(Jornal de Brasília, 11/07/2008). **Actualizando: 1.** 11º en el ranking nacional (agosto de 2011). **Actualizando 2 :** Estos núcleos rurales, juntos, forman el mayor polo de productividad de pimiento en cultivo protegido de Brasil. En todo el DF la hortaliza ocupa 7 mil hectáreas. El cultivo del pimiento garantiza cerca de 550 empleos directos. El 72% de la producción es familiar (Gabriella Furquim- Correio Braziliense, 28/7/2012).

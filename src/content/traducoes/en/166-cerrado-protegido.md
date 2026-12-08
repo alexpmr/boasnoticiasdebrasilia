@@ -1,0 +1,4 @@
+---
+titulo: "Protected Cerrado"
+---
+Cerrado – The Federal District is one of the federative units that **best preserves the Cerrado**. The diagnosis was made by a report from the Ministry of the Environment and the Brazilian Institute of the Environment and Renewable Natural Resources (IBAMA). Satellite monitoring of the cerrado carried out between 2008 and 2009, released now, shows that, in this period, the DF destroyed 0.02% of the original area of vegetation – 18 times less than the national percentage… currently the DF has 68 parks, the equivalent of 88.6 square kilometers of reserved area (Roberta Machado – Correio Braziliense, 1º / 5 / 2011). **Update:** The DF government reaffirmed the creation of 72 parks by 2014, which will reaffirm the capital as a symbol of quality of life. (Gabriel Mascarenhas – Correio Braziliense, 20/6/2012).

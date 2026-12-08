@@ -1,0 +1,4 @@
+---
+titulo: "Biocombustible"
+---
+**Biocombustible** – Brasília es pionera en el estudio y la aplicación de esta tecnología. Es un tipo de combustible obtenido a partir de materia prima de origen biológico, vegetal o animal, como azúcares, aceites y grasas. Además de emitir mucho menos gas carbónico y compuestos de azufre, puede sustituir normalmente al diésel. El Instituto de Química de la Universidade de Brasília (UnB), en alianza con Embrapa y los ministerios de Ciencia y Tecnología y de Desarrollo Agrario, inauguró en enero de este año la Usina Piloto para Craqueamento de Óleos Vegetais e Gorduras da UnB (también llamada Usina de Biodiesel). Responsable del proyecto: Prof. Joel Rubim. Más información por Internet [www.unb/iq/lmc](http://www.unb/iq/lmc)) o por el tel. 61 3307-2162. (Amplia divulgación en ene/2006 y de Álvaro Henrique / Especial para el CB – ISTO É BRASÍLIA – Correio Braziliense, 19/04/2006).

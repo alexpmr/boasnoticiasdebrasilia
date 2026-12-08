@@ -1,0 +1,10 @@
+---
+titulo: "Registry office in all public maternity hospitals – lowest percentage of children without civil registration"
+---
+**Registry office in all public maternity hospitals of the DF** and, in this way, to comply with Law 9.534/97, which guarantees free birth and death registrations, as well as to make it easier for the families of those who are hospitalized to access these services through the implementation of this service. The Projeto Maternidade Cidadã (Citizen Maternity Project) was launched in February 2002. The Postos Avançados de Registro Civil (Civil Registry Outposts) are in the hospitals of Asa Sul, Taguatinga, Ceilândia and, now, Asa Norte. (The registry outposts are inside all nine maternity hospitals of the public health network – (Carolina Kalume. Jornal de Brasília, 12/03/2006)
+
+The initiative, by the Tribunal de Justiça do Distrito Federal e Territórios and the Associação dos Notários e Registradores do Distrito Federal, has the support of the Health Department. The Distrito Federal is the second Federative Unit to install registry offices in maternity hospitals for this purpose (Jornal de Brasília – 05/02/03). Back. Back to top.
+
+**Birth Certificate** – The Distrito Federal is the Federative Unit with the highest number of registrations, where 6.2% of children born in 2001 were not registered, … According to IBGE estimates, there are 2,789 children in the DF without a birth certificate, which makes it the Federative Unit with the lowest percentage (0.6%) of children without civil registration. After the DF, the best performance is Rio de Janeiro (8.3%) and in third place, São Paulo with 14.3%, followed by Rio Grande do Sul (16.8%) and Santa Catarina with 17.2%. Almost a third of Brazilian boys and girls born in 2001 were not registered (Sandro Lima – Correio Braziliense, 25/10/03). Back
+
+“The DF can be compared to countries such as England, France and the United States, where there are practically no unregistered children,” stresses Celso Simões, of the IBGE. (Carolina Kalume. Jornal de Brasília, 12/03/2006). Back. Back to top.

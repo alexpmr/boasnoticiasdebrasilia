@@ -1,0 +1,4 @@
+---
+titulo: "Biofuel"
+---
+**Biofuel** – Brasília is a pioneer in the study and application of this technology. It is a type of fuel obtained from raw material of biological, plant or animal origin, such as sugars, oils and fats. Besides emitting far less carbon dioxide and sulfur compounds, it can normally replace diesel oil. The Institute of Chemistry of the University of Brasília (UnB), in partnership with Embrapa and the Ministries of Science and Technology and of Agrarian Development, inaugurated in January of this year the UnB Pilot Plant for Cracking of Vegetable Oils and Fats (also called the Biodiesel Plant). Project leader: Prof. Joel Rubim. More information on the Internet [www.unb/iq/lmc](http://www.unb/iq/lmc)) or by phone 61 3307-2162. (Widely publicized in Jan/2006 and by Álvaro Henrique / Special for the CB – ISTO É BRASÍLIA – Correio Braziliense, 19/04/2006).

@@ -1,0 +1,4 @@
+---
+titulo: "DF has the best students in the country"
+---
+4th- and 8th-grade students from the local public school system take **first place in Portuguese and mathematics** in the Prova Brasil Program, which assessed 3.3 million Brazilian children. The results were released by the MEC and are part of the program's first edition. DF 4th-grade students scored, relative to the national average, 17.5 points more in Portuguese and 18.8 in Mathematics. 8th-graders scored 9.5 points above the average in Portuguese and 11.2 points in Mathematics. The tests were administered in November 2005. DF education is a national reference. (Also read [Public school education is the best in the country](/en/36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais/)). (Gizella Rodrigues – Jornal de Brasília, 1º /7/2006).

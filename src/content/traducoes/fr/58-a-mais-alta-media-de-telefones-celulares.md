@@ -1,0 +1,8 @@
+---
+titulo: "La plus forte moyenne de téléphones portables"
+---
+**Le nombre de lignes mobiles a déjà dépassé celui des téléphones fixes** (74,1 %) – Selon les données de l'Anatel, en avril on a compté 1 million 200 mille téléphones portables contre 1 million 190 mille lignes fixes dans le DF. Au Brésil, il y a 36 millions de portables pour 49 millions de téléphones fixes. La situation inédite du DF est due, en quelque sorte, au haut revenu des consommateurs locaux par rapport au reste du pays.
+
+Selon les données du Secrétariat au Développement économique, le DF a le plus haut revenu par habitant du Brésil, avec une moyenne annuelle de 14 mille R$ par habitant. Cette situation fait que le DF a aussi la plus forte moyenne de téléphones portables du pays, par rapport à la population. Il y a 54 appareils pour 100 personnes. Ce chiffre est de Premier Monde. Il peut se comparer à celui des pays d'Europe.(Juliana Fernandes – Jornal de Brasília. 25/05/03).**Mise à jour :** **Plus de portables que d'habitants dans le DF – L'**Anatel a annoncé le 17/1/2007 que la capitale brésilienne a terminé 2006 avec plus de portables que d'habitants. Il y a 115,6 appareils en fonctionnement pour 100 habitants. (Correio Braziliense, 18/1/2007). (Le DF est l'unité de la Fédération où le pourcentage de la population possédant un téléphone portable est le plus élevé : 66,3 % des habitants de Brasília. Au Brésil, ce n'est que 36,7 %. (Pnad/IBGE – Correio Braziliense et Jornal de Brasília, 24/3/07).
+
+Addendum : En Finlande, la première du monde, il y avait fin 1998 57,6 portables pour 100 personnes. (L'Anatel a annoncé qu'en juin 2004 la densité était de 82,9. Début 2005 elle était de 91,85 et en juin 2005, 113,4 lignes /100 habitants). (118,75 / 100 hab. en octobre/2005).

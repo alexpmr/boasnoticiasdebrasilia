@@ -1,0 +1,4 @@
+---
+titulo: "Cerrado protegido"
+---
+Cerrado – El Distrito Federal es una de las unidades de la Federación **que más preserva el Cerrado**. El diagnóstico fue hecho por un informe del Ministerio de Medio Ambiente y del Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA). El monitoreo por satélite del cerrado hecho entre 2008 y 2009, divulgado ahora, muestra que, en ese período, el DF destruyó el 0,02% del área original de la vegetación – 18 veces menos que el porcentaje nacional… actualmente el DF cuenta con 68 parques, el equivalente a 88,6 kilómetros cuadrados de área reservada(Roberta Machado – Correio Braziliense, 1º / 5 / 2011). **Actualizando:** El gobierno del DF reafirmó la creación de 72 parques hasta 2014, lo que reafirmará a la capital como un símbolo de calidad de vida. (Gabriel Mascarenhas – Correio Braziliense, 20/6/2012).

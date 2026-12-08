@@ -1,0 +1,10 @@
+---
+titulo: "Registro civil en todas las maternidades públicas – menor porcentaje de niños sin registro civil"
+---
+**Registro civil en todas las maternidades públicas del DF** y, así, cumplir la Ley 9.534/97, que asegura la gratuidad de los registros de nacimiento y defunción, además de facilitar el acceso a esos servicios a los familiares de quien está internado, la implantación de esa atención. El Proyecto Maternidad Ciudadana fue lanzado en febrero de 2002. Los Puestos Avanzados de Registro Civil están en los hospitales de Asa Sul, Taguatinga, Ceilândia y, ahora, Asa Norte. (Los puestos de registro están dentro de las nueve maternidades de la red pública de salud – (Carolina Kalume. Jornal de Brasília, 12/03/2006)
+
+La iniciativa, del Tribunal de Justicia del Distrito Federal y Territorios y de la Asociación de Notarios y Registradores del Distrito Federal, cuenta con el apoyo de la Secretaría de Salud. El Distrito Federal es la segunda unidad de la Federación en instalar registros civiles en maternidades con este objetivo(Jornal de Brasília – 05/02/03). Volver. Volver arriba.
+
+**Certificado de nacimiento** – El Distrito Federal es la unidad de la Federación con mayor número de registros, donde el 6,2% de los niños nacidos en 2001 no fueron registrados, … Según estimaciones del IBGE, hay en el DF 2.789 niños sin certificado de nacimiento, lo que convierte a la unidad de la Federación en la que tiene el menor porcentaje (0,6%) de niños sin registro civil. Después del DF, el mejor desempeño es el de Rio de Janeiro (8,3%) y en tercer lugar São Paulo con 14,3%, seguidos por Rio Grande do Sul (16,8%) y Santa Catarina con 17,2%. Casi un tercio de los niños y niñas brasileños nacidos en 2001 no fue registrado(Sandro Lima – Correio Braziliense, 25/10/03). Volver
+
+“El DF puede compararse con países como Inglaterra, Francia y Estados Unidos, donde prácticamente no existen niños no registrados”, destaca Celso Simões, del IBGE. (Carolina Kalume. Jornal de Brasília, 12/03/2006). Volver. Volver arriba.

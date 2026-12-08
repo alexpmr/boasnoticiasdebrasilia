@@ -1,0 +1,4 @@
+---
+titulo: "Ipê"
+---
+**Ipê** – Die Leitung des Departamento de Parques e Jardins – DPJ / GDF gab bekannt, dass zwischen dem Internationalen Flughafen JK und dem Kreisverkehr „Sarah Kubitschek“ 1.200 Setzlinge gelber Ipês gepflanzt wurden. So werden in fünf Jahren die Passagiere, die am Flughafen aussteigen, überrascht sein und einen Tunnel aus gelben Blüten durchqueren (lokale Presse / 2004). P.S. Die Setzlinge sind schon 1,5 Meter hoch. Spätere Information: „Wir haben etwa 50 Tausend gelbe Ipês in der Region. Mehr als 10 Tausend davon haben wir in den letzten drei Jahren gepflanzt“, rechnet Ozanan Coelho vor, Sekretär für Verwaltung und Erhaltung der Parks (Comparques). Er schließt: „Der Baum ist nicht nur spektakulär, sondern gilt als Symbol Brasiliens. Er verdient es, in der Stadt präsent zu sein“ (Carolina Caraballo – Correio Braziliense – 8/8/2006).

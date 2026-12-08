@@ -1,0 +1,10 @@
+---
+titulo: "Standesamt in allen öffentlichen Entbindungskliniken – niedrigster Anteil an Kindern ohne Geburtsregistrierung"
+---
+**Standesamt in allen öffentlichen Entbindungskliniken des DF** und damit Erfüllung des Gesetzes 9.534/97, das die Kostenfreiheit der Geburts- und Sterberegistrierung gewährleistet, sowie Erleichterung des Zugangs zu diesen Diensten für die Familien der stationär Behandelten durch die Einführung dieses Angebots. Das Projekt Maternidade Cidadã wurde im Februar 2002 gestartet. Die Postos Avançados de Registro Civil befinden sich in den Krankenhäusern in Asa Sul, Taguatinga, Ceilândia und nun Asa Norte. (Die Standesamtsstellen befinden sich in allen neun Entbindungskliniken des öffentlichen Gesundheitsnetzes – (Carolina Kalume. Jornal de Brasília, 12/03/2006)
+
+Die Initiative des Tribunal de Justiça do Distrito Federal e Territórios und der Associação dos Notários e Registradores do Distrito Federal wird vom Gesundheitssekretariat unterstützt. Der Distrito Federal ist die zweite Einheit der Föderation, die zu diesem Zweck Standesämter in Entbindungskliniken einrichtet (Jornal de Brasília – 05/02/03). Zurück. Zurück nach oben.
+
+**Geburtsurkunde** – Der Distrito Federal ist die Einheit der Föderation mit der höchsten Zahl an Registrierungen, wo 6,2 % der 2001 geborenen Kinder nicht registriert wurden, … Laut Schätzungen des IBGE gibt es im DF 2.789 Kinder ohne Geburtsurkunde, was die Einheit der Föderation zu der mit dem geringsten Anteil (0,6 %) an Kindern ohne Geburtsregistrierung macht. Nach dem DF schneidet Rio de Janeiro am besten ab (8,3 %) und an dritter Stelle São Paulo mit 14,3 %, gefolgt von Rio Grande do Sul (16,8 %) und Santa Catarina mit 17,2 %. Fast ein Drittel der 2001 geborenen brasilianischen Jungen und Mädchen wurde nicht registriert (Sandro Lima – Correio Braziliense, 25/10/03). Zurück
+
+„Der DF kann mit Ländern wie England, Frankreich und den Vereinigten Staaten verglichen werden, wo es praktisch keine nicht registrierten Kinder gibt“, betont Celso Simões vom IBGE. (Carolina Kalume. Jornal de Brasília, 12/03/2006). Zurück. Zurück nach oben.

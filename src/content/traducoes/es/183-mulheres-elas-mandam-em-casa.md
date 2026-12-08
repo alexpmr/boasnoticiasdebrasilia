@@ -1,0 +1,4 @@
+---
+titulo: "Mujeres – ellas mandan en casa"
+---
+Una de cada dos residencias del DF tiene a la mujer al mando. La proporción, muy por encima del promedio nacional y por lejos la mayor del país, sorprende: en casi la mitad de los hogares brasilienses – 48,11% – ella ya es la jefa, la persona de referencia, que reparte la mesada de los hijos, se encarga de los principales gastos y cuida la casa. En la capital federal, más que en cualquier otro lugar de Brasil, las mujeres asumieron un lugar destacado. En medio de la maraña de información, la Pesquisa Nacional por Amostra de Domicílios (Pnad) de 2011, divulgada el mes pasado por el IBGE, trae un escenario inédito. Nunca antes se había registrado un porcentaje femenino tan alto entre las personas de referencia de las familias. El promedio nacional fue de 37,45%. Ellas encabezan 437 mil residencias repartidas por las 31 regiones administrativas.

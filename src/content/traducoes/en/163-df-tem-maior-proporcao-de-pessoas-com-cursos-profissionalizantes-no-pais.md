@@ -1,0 +1,4 @@
+---
+titulo: "DF has the highest proportion of people with vocational courses in the country"
+---
+The Federal District is the federative unit with the highest proportion (31.13%) of people with some **vocational course,** whether professional qualification, mid-level technical or technologist – a two-to-three-year degree. In second place is Paraná, with 28.07%, followed by Rio Grande do Sul, with 25.92%. At the other end of the table appear Alagoas (7.69%), Pernambuco (11.31%) and Maranhão (12.64%). The data come from the survey Professional education and you in the job market, released yesterday by the Fundação Getúlio Vargas, with support from the Instituto Votorantim. According to the survey, the best salaries for those with these courses on their résumé are also in the DF. (Camila de Magalhães – Correio Braziliense, 27/5/2010).

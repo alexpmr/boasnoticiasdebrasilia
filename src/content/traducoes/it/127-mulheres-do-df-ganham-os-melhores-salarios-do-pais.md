@@ -1,0 +1,4 @@
+---
+titulo: "Le donne del DF guadagnano i migliori stipendi del Paese"
+---
+Le donne che vivono e lavorano nel Distretto Federale guadagnano i **migliori stipendi** del Paese. È quanto rivela la Sintesi degli Indicatori Sociali dell'IBGE, in base ai dati aggiornati della Pesquisa Nacional por Amostra de Domicílios (PNAD) del 2004. In questo contesto, il 40% delle famiglie di Brasília è guidato da donne. Ciononostante, la differenza tra gli stipendi maschili e femminili resta intorno al 40%. Un altro dato indica che nel DF l'aspettativa di vita delle donne è di 74,6 anni. Gli uomini si fermano a 70,9 anni –, accompagnata da un calo della fecondità (-1,9%)… A questi dati si aggiunge il fatto che le donne studiano di più e che i migliori stipendi di livello superiore si trovano qui. – R$ 21,30 l'ora(Malu Pires – Jornal de Brasília, 13/04/2006).

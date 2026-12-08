@@ -1,0 +1,4 @@
+---
+titulo: "Alto consumo di pesce"
+---
+**Consumo di pesce** – Il consumo annuo di pesce pro capite nel Distretto Federale è il doppio della media nazionale di 5,8 chili. Sono 15 mila tonnellate di pesce all'anno, delle quali il 97% è importato da altri stati o paesi.(Cerrado – Jornal de Brasília. 20/06/03). **Aggiornamento:** Polo consumatore di pesce più importante del Paese, il DF avrà entro la fine del 2009 un'unità modello di commercializzazione del pesce. Il consumo del DF tra pesci d'acqua dolce e salata, oltre ai frutti di mare in generale, è di 13 kg per abitante/anno, un dato molto superiore alla media nazionale, che è di 7 kg/anno. Dal 1999 al 2006 la produzione di pesce nel DF è passata da poco più di 200 tonnellate a 1.000 tonnellate. I piscicoltori sono passati da 173 a 350(Luciano Pires – Correio Braziliense 10/1/09).

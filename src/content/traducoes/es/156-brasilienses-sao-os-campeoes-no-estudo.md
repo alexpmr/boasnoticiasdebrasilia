@@ -1,0 +1,4 @@
+---
+titulo: "Los brasilienses son los campeones en estudio"
+---
+El Distrito Federal es la unidad de la Federación con el mejor **índice de escolaridad** del país. Más de un millón de habitantes pasaron al menos 10 años en el aula. El desafío es ampliar la educación infantil. Más de 1 millón de personas (51,35% de la población mayor de 10 años de edad) dedicaron al menos una década a las aulas — entre ellas, 304 mil (14,24%) estudiaron por más de 15 años. Los datos de la Pesquisa Nacional por Amostra de Domicílios (Pnad) correspondiente a 2008 muestran el nivel de educación del brasiliense. En promedio, un habitante del DF estudia 8,6 años en la vida. Ese tiempo no es suficiente para concluir la enseñanza fundamental y media en cursos regulares. Hasta 2008, sumaban 11 grados — ahora son 12, con la inclusión de uno en el nivel fundamental. Sin embargo, incluso el promedio es el mejor entre los estados del país.(Elisa Tecles – Correio Braziliense, 16/10/2009).

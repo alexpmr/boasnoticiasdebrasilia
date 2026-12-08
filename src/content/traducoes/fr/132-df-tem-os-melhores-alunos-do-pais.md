@@ -1,0 +1,4 @@
+---
+titulo: "Le DF a les meilleurs élèves du pays"
+---
+Les élèves de 4e et de 8e années du réseau public d'enseignement local obtiennent la **première place en portugais et en mathématiques** au Programme Prova Brasil, qui a évalué 3,3 millions d'enfants brésiliens. Les résultats ont été publiés par le MEC et font partie de la première édition du programme. Les élèves de 4e année du DF ont obtenu, par rapport à la moyenne nationale, 17,5 points de plus en portugais et 18,8 en mathématiques. Ceux de 8e année ont eu 9,5 points au-dessus de la moyenne en portugais et 11,2 points en mathématiques. Les épreuves ont eu lieu en novembre 2005. L'enseignement du DF est une référence nationale. (Lire aussi [L'enseignement des écoles publiques est le meilleur du pays](/fr/36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais/)). (Gizella Rodrigues – Jornal de Brasília, 1er /7/2006).

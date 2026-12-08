@@ -1,0 +1,4 @@
+---
+titulo: "Brasília residents are champions in study"
+---
+The Federal District is the only federative unit with the best **schooling rate** in the country. More than one million inhabitants spent at least 10 years in the classroom. The challenge is to expand early childhood education. More than 1 million people (51.35% of the population over 10 years of age) devoted at least a decade to classrooms — among them, 304 thousand (14.24%) studied for more than 15 years. Data from the National Household Sample Survey (Pnad) for 2008 show the education level of Brasília residents. On average, a DF resident studies 8.6 years in life. That time is not enough to complete elementary and high school in regular courses. Until 2008, they totaled 11 grades — now there are 12, with the addition of one at the elementary level. Even so, the average is the best among the states of the country. (Elisa Tecles – Correio Braziliense, 16/10/2009).

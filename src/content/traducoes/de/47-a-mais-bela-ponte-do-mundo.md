@@ -1,0 +1,4 @@
+---
+titulo: "Die schönste Brücke der Welt"
+---
+Die schönste Brücke der Welt im Jahr 2003 – Das Projekt des Architekten Alexandre Chan wurde ausgewählt, die Gustav-Lindenthal-Medaille zu erhalten, die in der Stadt Pittsburgh in den Vereinigten Staaten während der 20. Internationalen Brückenkonferenz überreicht wird, die vom 8. bis 11. Juni 2003 stattfindet. Die Auszeichnung wird von der Gesellschaft der Ingenieure von West-Pennsylvania vergeben, die jährlich die ästhetisch und ökologisch bedeutsamen und herausragenden Projekte wählt. Die Stadt Pittsburgh gilt als Exzellenzzentrum der Brückenbewertung, und der Rat von Pennsylvania pflegt eine mehr als hundertjährige Tradition, die Urheber der besten Projekte auszuzeichnen. Dieser Preis wurde noch nie an ein südamerikanisches Land vergeben. (Jornal de Brasília 25/04/03). Mit 1.200 m Länge, 24 m Breite und 12.500 Tonnen Stahlkonstruktion verbindet die Brücke den Plano Piloto mit dem Lago Sul.

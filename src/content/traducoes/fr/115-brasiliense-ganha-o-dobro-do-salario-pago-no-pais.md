@@ -1,0 +1,4 @@
+---
+titulo: "Les habitants de Brasília gagnent le double du salaire payé dans le pays"
+---
+Une étude du ministère du Travail et de l'Emploi montre que, dans le District Fédéral, le **revenu moyen des personnes** est de R$ 2.118,63 contre R$ 1.058,63 dans le pays. Les salaires les plus élevés du DF, toujours selon le MTE, se trouvent dans le secteur public, où la rémunération moyenne est de R$ 3.177,87. Derrière le DF vient São Paulo, où le salaire moyen est de R$ 1.276,89 (Márcia Delgado – Jornal de Brasília, 02/01/2006). **Mise à jour :** Une enquête de l'IBGE publiée en septembre 2007 montre que le revenu mensuel moyen dans le DF est le plus élevé du pays. R$ 3.241 (quatre fois supérieur au revenu du Maranhão), et la moyenne nationale est de R$ 1.789. (Marcelo Vieira, Jornal da Comunidade – septembre 2007).

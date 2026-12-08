@@ -1,0 +1,4 @@
+---
+titulo: "Il y a une voiture pour quatre personnes"
+---
+**Habitants par automobile** – Dans le District fédéral, il y a une voiture pour quatre personnes – 3,74. La population de 2,1 millions d'habitants est considérée comme la plus motorisée du pays, selon le Denatran – déc/02. Le rapport entre le nombre d'automobiles et la population est le plus bas du pays. Le parc est si grand qu'il permettrait une promenade simultanée de tous les habitants. CB 24/04/03. Données de décembre 2006 : Brasília compte près de 900 mille véhicules. C'est la ville avec la plus grande quantité de véhicules par habitant du pays.(Cláudio Humberto – Jornal de Brasília. 17/12/2006) **Mise à jour :** Brasília atteint 1 million de véhicules en mai 2008 et a maintenant un véhicule pour 2,45 habitants. On s'attend à ce qu'en 2015 elle dépasse 2 millions.(Johanna Nublat, presse locale)

@@ -1,0 +1,4 @@
+---
+titulo: "Niedrigste Kindersterblichkeit"
+---
+Der Distrito Federal hat **die niedrigste Kindersterblichkeit des Landes:** 14,4 pro tausend Lebendgeburten. Der Landesdurchschnitt liegt bei 32,7 pro tausend. Außerdem hält er die höchste Rate an Schwangerenvorsorge und Krebsvorsorge bei Frauen im Land, die höchste Impfabdeckung Brasiliens und den Rekord bei der Muttermilchsammlung. Er ist zudem führend bei der Heilung von Krebs im Kindesalter, mit einer Erfolgsquote von über 70 %, und internationale Referenz bei der Behandlung von Diabetes und Asthma sowie bei Augen- und Zahngesundheit. Erster Platz bei Hornhauttransplantationen. Siehe auch: [Nierentransplantationen](/de/12-transplantes-de-rins-2/); [Organspende](/de/150-doacao-de-orgaos/); [Hauptstadt der Augenrehabilitation](/de/155-capital-da-reabilitacao-ocular/)

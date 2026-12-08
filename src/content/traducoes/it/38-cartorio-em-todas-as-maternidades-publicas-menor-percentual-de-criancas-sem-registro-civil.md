@@ -1,0 +1,10 @@
+---
+titulo: "Ufficio di stato civile in tutte le maternità pubbliche – la più bassa percentuale di bambini senza registrazione anagrafica"
+---
+**Ufficio di stato civile in tutte le maternità pubbliche del DF** e, così, adempiere alla Legge 9.534/97, che garantisce la gratuità delle registrazioni di nascita e di morte, oltre a facilitare l'accesso a questi servizi da parte della famiglia di chi è ricoverato con l'implementazione di questo servizio. Il Progetto Maternidade Cidadã è stato lanciato nel febbraio 2002. I Postos Avançados de Registro Civil si trovano negli ospedali di Asa Sul, Taguatinga, Ceilândia e, ora, Asa Norte. (Gli uffici di stato civile si trovano all'interno di tutte e nove le maternità della rete sanitaria pubblica – (Carolina Kalume. Jornal de Brasília, 12/03/2006)
+
+L'iniziativa, del Tribunal de Justiça do Distrito Federal e Territórios e dell'Associação dos Notários e Registradores do Distrito Federal, ha il sostegno della Segreteria della Sanità. Il Distretto Federale è la seconda unità della Federazione a installare uffici di stato civile nelle maternità con questo obiettivo(Jornal de Brasília – 05/02/03). Tornare. Tornare in alto.
+
+**Certificato di nascita** – Il Distretto Federale è l'unità della Federazione con il maggior numero di registrazioni, dove il 6,2% dei bambini nati nel 2001 non è stato registrato, … Secondo stime dell'IBGE, nel DF ci sono 2.789 bambini senza certificato di nascita, il che rende l'unità della Federazione quella con la più bassa percentuale (0,6%) di bambini senza registrazione anagrafica. Dopo il DF, la migliore prestazione è di Rio de Janeiro (8,3%) e al terzo posto São Paulo con il 14,3%, seguiti dal Rio Grande do Sul (16,8%) e da Santa Catarina con il 17,2%. Quasi un terzo dei bambini e delle bambine brasiliani nati nel 2001 non è stato registrato(Sandro Lima – Correio Braziliense, 25/10/03). Tornare
+
+“Il DF può essere paragonato a paesi come Inghilterra, Francia e Stati Uniti, dove praticamente non esistono bambini non registrati” sottolinea Celso Simões, dell'IBGE. (Carolina Kalume. Jornal de Brasília, 12/03/2006). Tornare. Tornare in alto.

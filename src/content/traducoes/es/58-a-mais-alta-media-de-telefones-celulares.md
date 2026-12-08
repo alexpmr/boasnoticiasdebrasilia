@@ -1,0 +1,8 @@
+---
+titulo: "El promedio más alto de teléfonos celulares"
+---
+**El número de líneas celulares ya superó al de teléfonos fijos** (74,1%) – Según datos de la Anatel, en abril se contabilizaron 1 millón 200 mil teléfonos celulares frente a 1 millón 190 mil líneas de aparatos fijos en el DF. En Brasil son 36 millones de celulares para 49 millones de teléfonos fijos. La situación inédita ocurrida en el DF se debe, en cierta forma, a los altos ingresos de los consumidores locales con relación al resto del país.
+
+Según datos de la Secretaría de Desarrollo Económico, el DF tiene la mayor renta per cápita de Brasil, con un promedio anual de R$ 14 mil por habitante. Esta situación hace que el DF tenga también el promedio más alto de teléfonos celulares del país en relación con la población. Son 54 aparatos por cada 100 personas. Ese número es de Primer Mundo. Puede compararse con los países de Europa.(Juliana Fernandes – Jornal de Brasília. 25/05/03).**Actualización:** **Más celulares que habitantes en el DF – A** Anatel divulgó el 17/1/2007 que la capital brasileña cerró 2006 con más celulares que habitantes. Son 115,6 aparatos en funcionamiento por cada grupo de 100 habitantes. (Correio Braziliense, 18/1/2007). (El DF es la unidad de la federación donde hay el mayor porcentaje de la población con teléfono celular: 66,3% de los brasilienses. En Brasil son solo 36.7%. (Pnad/IBGE – Correio Braziliense y Jornal de Brasília, 24/3/07).
+
+Adenda: En Finlandia, la primera del mundo, existían a fines de 1998 57,6 celulares por cada 100 personas. (La Anatel divulgó que en junio de 2004 la densidad era de 82,9. A comienzos de 2005 era de 91,85 y en junio de 2005, 113,4 líneas /100 habitantes). (118,75 / 100 hab. en octubre/2005).

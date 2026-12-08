@@ -1,0 +1,4 @@
+---
+titulo: "El puente más bello del mundo"
+---
+El puente más bello del mundo en 2003 – El proyecto, del arquitecto Alexandre Chan, fue seleccionado para recibir la Medalla Gustav Lindenthal, que se entregará en la ciudad de Pittsburgh, en Estados Unidos, durante la 20ª Conferencia Internacional sobre Puentes, que se realizará del 8 al 11 de junio de 2003. El premio lo concede la Sociedad de Ingenieros del Oeste de Pensilvania, que elige anualmente los proyectos estética y ambientalmente relevantes y diferenciados. La ciudad de Pittsburgh es considerada centro de excelencia en la evaluación de puentes y el consejo de Pensilvania mantiene una tradición de más de cien años de premiar a los autores de los mejores proyectos. Este premio nunca se había concedido a un país sudamericano. (Jornal de Brasília 25/04/03). Con 1.200 m de longitud, 24 de ancho y 12.500 toneladas de estructura metálica, el puente une el Plano Piloto con el Lago Sul.

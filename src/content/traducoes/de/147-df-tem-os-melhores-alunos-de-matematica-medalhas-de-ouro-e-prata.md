@@ -1,0 +1,4 @@
+---
+titulo: "DF hat die besten Mathematikschüler – Gold- und Silbermedaillen"
+---
+Der DF führt das Ranking der **Goldmedaillen im nationalen Mathematikwettbewerb** an und belegt den zweiten Platz unter den Silberpreisträgern. Siebzehn Millionen Schüler aus dem ganzen Land nahmen an der 3. Brasilianischen Mathematikolympiade der öffentlichen Schulen (OBMEP) teil. Am 13/12/2007 wurden die 3 Tausend Gewinner des Wettbewerbs bekannt gegeben, die je nach erreichter Punktzahl Gold-, Silber- und Bronzemedaillen erhalten. Der Distrito Federal belegte mit 11,7% den ersten Platz im Ranking der am häufigsten mit Gold ausgezeichneten Bundeseinheit, proportional zur Zahl der angemeldeten Schüler. In der Silberkategorie belegte er mit einer Quote von 18,6% den 2. Platz. (Renata Mariz – Correio Braziliense, 13/12/2007).

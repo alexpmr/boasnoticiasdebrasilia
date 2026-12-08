@@ -1,0 +1,4 @@
+---
+titulo: "DF hat den höchsten Anteil an Menschen mit Berufsausbildung im Land"
+---
+Der Distrito Federal ist die Bundeseinheit mit dem höchsten Anteil (31,13%) an Menschen mit einer **Berufsausbildung**, sei es berufliche Qualifizierung, Techniker auf mittlerem Niveau oder Technologe – zwei- bis dreijähriger Hochschulabschluss. An zweiter Stelle steht Paraná mit 28,07%, gefolgt von Rio Grande do Sul mit 25,92%. Am anderen Ende der Tabelle erscheinen Alagoas (7,69%), Pernambuco (11,31%) und Maranhão (12,64%). Die Daten stammen aus der Studie Berufsbildung und Sie auf dem Arbeitsmarkt, die gestern von der Fundação Getúlio Vargas mit Unterstützung des Instituto Votorantim veröffentlicht wurde. Laut der Erhebung gibt es die besten Gehälter für Menschen mit solchen Kursen im Lebenslauf ebenfalls im DF. (Camila de Magalhães – Correio Braziliense, 27/5/2010).

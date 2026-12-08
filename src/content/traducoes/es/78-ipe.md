@@ -1,0 +1,4 @@
+---
+titulo: "Ipê"
+---
+**Ipê** – La Dirección del Departamento de Parques y Jardines – DPJ / GDF anunció que se plantaron 1.200 plantones de ipês amarillos entre el Aeropuerto Internacional JK y la rotonda “Sarah Kubitschek”. Así, dentro de cinco años, los pasajeros que desembarquen en el aeropuerto serán sorprendidos y atravesarán un túnel de flores amarillas (prensa local / 2004). P.D. Los plantones ya tienen 1,5 metro de altura. Información posterior: “Tenemos cerca de 50 mil ipês amarillos en la región. Plantamos más de 10 mil de ellos en los últimos tres años”, contabiliza Ozanan Coelho, secretario de Administración y Conservación de Parques (Comparques). Concluye: “El árbol, además de ser espectacular, es considerado el símbolo de Brasil. Merece estar presente en la ciudad”(Carolina Caraballo – Correio Braziliense – 8/8/2006).

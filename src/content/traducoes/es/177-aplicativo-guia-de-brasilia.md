@@ -1,0 +1,4 @@
+---
+titulo: "Aplicación Guía de Brasília"
+---
+Para quienes quieren conocer mejor y ubicarse en la Capital del país, la aplicación App ya está disponible para iPhone, iPad e iPod. El programa reúne puntos turísticos, restaurantes, hoteles y otros establecimientos, con información, enlaces a los sitios, llamada automática a los teléfonos listados y direcciones, además de imágenes, incluso en 360 grados. Fue desarrollada especialmente para turistas extranjeros, en inglés, y según Inovamidia, la versión en portugués, dirigida al público brasileño, debe llegar el mes que viene. El Brasília App puede descargarse gratuitamente en la Apple Store. Más información: _[www.brasiliaguide.com.br](http://www.brasiliaguide.com.br/)_. (Cuaderno de informática del Correio Braziliense 17/7/2011). Volver. Volver arriba.

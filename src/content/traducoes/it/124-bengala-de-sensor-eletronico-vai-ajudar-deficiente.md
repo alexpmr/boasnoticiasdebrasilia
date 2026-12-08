@@ -1,0 +1,4 @@
+---
+titulo: "Un bastone con sensore elettronico aiuterà le persone con disabilità"
+---
+La Companhia de Saneamento Ambiental do DF (Caesb) e l'Instituto de Integração Social e de Promoção da Cidadania (Integra) hanno lanciato ieri il **Progetto Bengala Amiga**. Ideato dall'ingegnere Caio Morum, il **bastone dispone di una radiazione a infrarossi per rilevare ostacoli** fino a 5 m di distanza, ostacoli situati sopra la vita della persona con disabilità – telefoni pubblici e cartelli segnaletici – ed emette un segnale vibratorio che avverte la persona di deviare dal percorso. È un progetto pionieristico e di riferimento nazionale. Con il sostegno finanziario della Caesb, l'Integra allestirà una piccola fabbrica e cederà i bastoni a prezzo di costo. Sarà venduto a R$ 150. Quello importato costa circa R$ 4 mila. (Correio Braziliense, 30/03/2006).

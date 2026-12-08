@@ -1,0 +1,4 @@
+---
+titulo: "Le poivron est la star du DF"
+---
+Peu de gens savent qu'au Brésil, le District Fédéral est leader dans la production sous culture protégée d'un légume très utilisé dans la cuisine brésilienne : le **poivron**. Sur la route de Formosa se trouvent les sites de référence en quantité et en qualité du produit. Dans les noyaux ruraux de Taquara et Pipiripau, situés à Planaltina DF, plus de 2 mille tonnes de poivrons sont produites par an, soit une moyenne de dix tonnes par jour. (Jornal de Brasília, 11/07/2008). **Mise à jour : 1.** 11e du classement national (août 2011). **Mise à jour 2 :** Ces noyaux ruraux forment ensemble le plus grand pôle de productivité de poivron en culture protégée du Brésil. Dans tout le DF, ce légume occupe 7 mille hectares. La culture du poivron garantit environ 550 emplois directs. 72 % de la production est familiale (Gabriella Furquim- Correio Braziliense, 28/7/2012).

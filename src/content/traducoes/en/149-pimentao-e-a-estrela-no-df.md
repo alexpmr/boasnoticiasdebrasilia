@@ -1,0 +1,4 @@
+---
+titulo: "Bell pepper is the star in the DF"
+---
+Few know that in Brazil, the Federal District is the leader in protected-cultivation production of a vegetable widely used in Brazilian cooking: the **bell pepper**. On the way to Formosa are the places that are references in terms of quantity and quality of the product. In the rural nuclei of Taquara and Pipiripau, located in Planaltina DF, more than 2 thousand tons of bell pepper are produced per year, an average of ten tons per day. (Jornal de Brasília, 11/07/2008). **Update 1.** 11th in the national ranking (August 2011). **Update 2:** These rural nuclei together form the largest bell pepper productivity hub under protected cultivation in Brazil. Across the whole DF, the vegetable occupies 7 thousand hectares. Growing bell peppers ensures about 550 direct jobs. 72% of production is family-run (Gabriella Furquim – Correio Braziliense, 28/7/2012).

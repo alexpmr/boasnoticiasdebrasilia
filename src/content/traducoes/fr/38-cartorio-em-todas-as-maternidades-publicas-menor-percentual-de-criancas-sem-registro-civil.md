@@ -1,0 +1,10 @@
+---
+titulo: "Un bureau d'état civil dans toutes les maternités publiques – le plus faible pourcentage d'enfants sans acte de naissance"
+---
+**Un bureau d'état civil dans toutes les maternités publiques du DF** afin d'appliquer la Loi 9.534/97, qui garantit la gratuité des actes de naissance et de décès, et de faciliter l'accès à ces services pour la famille des personnes hospitalisées grâce à la mise en place de ce service. Le Projet Maternité Citoyenne a été lancé en février 2002. Les Postes avancés d'état civil se trouvent dans les hôpitaux d'Asa Sul, Taguatinga, Ceilândia et, désormais, Asa Norte. (Les postes d'état civil se trouvent dans les neuf maternités du réseau public de santé – (Carolina Kalume. Jornal de Brasília, 12/03/2006)
+
+L'initiative, du Tribunal de justice du District fédéral et des Territoires et de l'Association des notaires et officiers d'état civil du District fédéral, bénéficie du soutien du Secrétariat à la Santé. Le District fédéral est la deuxième unité de la Fédération à installer des bureaux d'état civil dans les maternités dans ce but(Jornal de Brasília – 05/02/03). Retour. Retour en haut.
+
+**Acte de naissance** – Le District fédéral est l'unité de la Fédération avec le plus grand nombre d'enregistrements, où 6,2 % des enfants nés en 2001 n'ont pas été déclarés, … Selon les estimations de l'IBGE, il y a dans le DF 2.789 enfants sans acte de naissance, ce qui en fait l'unité de la Fédération au plus faible pourcentage (0,6 %) d'enfants sans état civil. Après le DF, la meilleure performance est celle de Rio de Janeiro (8,3 %) et en troisième place, São Paulo avec 14,3 %, suivis du Rio Grande do Sul (16,8 %) et de Santa Catarina avec 17,2 %. Près d'un tiers des garçons et filles brésiliens nés en 2001 n'a pas été déclaré(Sandro Lima – Correio Braziliense, 25/10/03). Retour
+
+« Le DF peut être comparé à des pays comme l'Angleterre, la France et les États-Unis, où il n'existe pratiquement pas d'enfants non déclarés », souligne Celso Simões, de l'IBGE. (Carolina Kalume. Jornal de Brasília, 12/03/2006). Retour. Retour en haut.

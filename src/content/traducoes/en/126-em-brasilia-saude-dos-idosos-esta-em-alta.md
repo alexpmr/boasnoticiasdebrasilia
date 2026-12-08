@@ -1,0 +1,4 @@
+---
+titulo: "In Brasília, the health of the elderly is on the rise"
+---
+In the DF, 46% of people **over 65** said their **health is good or very good**. Besides living longer, the elderly have enjoyed a higher quality of life. A survey released yesterday (07/04/06) by the Fundação Getúlio Vargas (FGV) points to an improvement in the health of the population in this age group across the country between 1998 and 2003. And the Federal District stands out. According to the head of FGV's Center for Social Policies, Marcelo Néri, coordinator of the survey, the good health of Brasília's elderly can be explained by the high average income of Brasília's population. So much so that, since 1998, the DF has been the federative unit with the greatest access to health plans – 47% of the elderly have a health plan, versus 29.74% in all of Brazil. (Gizella Rodrigues – Jornal de Brasília, 08/04/2006).

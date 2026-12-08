@@ -1,0 +1,4 @@
+---
+titulo: "Le plus faible taux de mortalité infantile"
+---
+Le District fédéral a **le plus faible taux de mortalité infantile du pays :** 14,4 pour mille enfants nés. La moyenne nationale est de 32,7 pour mille. Il détient aussi le plus fort taux de suivi prénatal et de prévention du cancer chez la femme du pays, la plus grande couverture vaccinale du Brésil et le record de collecte de lait maternel. Il est aussi leader dans la guérison du cancer infantile, avec plus de 70 % de réussite, référence internationale dans le traitement du diabète et de l'asthme, de la santé oculaire et buccale. Première place en greffes de cornée. Voir aussi : [Greffes de reins](/fr/12-transplantes-de-rins-2/); [Don d'organes](/fr/150-doacao-de-orgaos/); [Capitale de la réhabilitation oculaire](/fr/155-capital-da-reabilitacao-ocular/)

@@ -1,0 +1,4 @@
+---
+titulo: "Alto consumo de pescado"
+---
+**Consumo de pescado** – El consumo anual de pescado por persona en el Distrito Federal es dos veces superior al promedio nacional de 5,8 kilos. Son 15 mil toneladas de pescado cada año, de las cuales el 97% se importa de otros estados o países.(Cerrado – Jornal de Brasília. 20/06/03). **Actualizando:** Polo consumidor de pescado más importante del país, el DF tendrá hasta fines de 2009 una unidad modelo de comercialización de pescado. El consumo del DF entre pescado de agua dulce y salada, además de mariscos en general, es de 13 kg por habitante/año, marca muy superior al promedio nacional, que es de 7 kg/año. De 1999 a 2006, la producción de pescado en el DF pasó de poco más de 200 toneladas a 1.000 toneladas. Los piscicultores pasaron de 173 a 350(Luciano Pires – Correio Braziliense 10/1/09).

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { textos, type Idioma } from '../i18n';
+import pt from '../components/sobre/pt.astro';
+import en from '../components/sobre/en.astro';
+import es from '../components/sobre/es.astro';
+import fr from '../components/sobre/fr.astro';
+import it from '../components/sobre/it.astro';
+import de from '../components/sobre/de.astro';
+
+interface Props {
+  lang: Idioma;
+}
+const { lang } = Astro.props;
+const t = textos[lang];
+const Texto = { pt, en, es, fr, it, de }[lang];
+---
+
+<Base lang={lang} title={t.siteTitulo} description={t.siteDescricao}>
+  <article class="pagina miolo">
+    <Texto />
+  </article>
+</Base>

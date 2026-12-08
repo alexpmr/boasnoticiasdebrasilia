@@ -1,0 +1,75 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { noticiasEm, resumo } from '../data/noticias';
+import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+  id: string;
+}
+const { lang, id } = Astro.props;
+const t = textos[lang];
+const noticias = await noticiasEm(lang);
+const noticia = noticias.find((n) => n.id === id)!;
+const principal = noticia.categorias[0];
+const relacionadas = principal
+  ? noticias.filter((n) => n.id !== id && n.categorias.includes(principal)).slice(0, 4)
+  : [];
+const { Content } = await render(noticia.entrada);
+const nomePrincipal = principal ? nomeCategoriaEm(lang, principal) : '';
+---
+
+<Base lang={lang} title={noticia.titulo} description={resumo(noticia.body, 160)}>
+  <article class="noticia miolo">
+    <header class="noticia__cabeca">
+      <h1 class="noticia__titulo">{noticia.titulo}</h1>
+      {
+        noticia.categorias.length > 0 && (
+          <ul class="noticia__cats" aria-label={t.categorias}>
+            {noticia.categorias.map((c) => (
+              <li>
+                <a class="filtro" href={rota(lang, `/category/${c}/`)}>
+                  {nomeCategoriaEm(lang, c)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </header>
+
+    <div class="texto">
+      <Content />
+      {
+        lang !== 'pt' && noticia.traduzida && (
+          <p class="aviso-traducao">
+            {t.traducaoAviso}{' '}
+            <a href={`/${id}/`} hreflang="pt-BR">
+              {t.original}
+            </a>
+            .
+          </p>
+        )
+      }
+    </div>
+
+    {
+      relacionadas.length > 0 && (
+        <nav class="relacionadas" aria-labelledby="relacionadas-titulo">
+          <h2 id="relacionadas-titulo">{t.maisDe(nomePrincipal)}</h2>
+          <ul>
+            {relacionadas.map((n) => (
+              <li>
+                <a href={rota(lang, `/${n.id}/`)}>{n.titulo}</a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a href={rota(lang, `/category/${principal}/`)}>{t.verTodasDe(nomePrincipal)}</a>
+          </p>
+        </nav>
+      )
+    }
+  </article>
+</Base>

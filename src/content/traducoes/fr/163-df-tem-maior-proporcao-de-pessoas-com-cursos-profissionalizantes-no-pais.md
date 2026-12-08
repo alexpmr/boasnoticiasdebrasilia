@@ -1,0 +1,4 @@
+---
+titulo: "Le DF a la plus grande proportion de personnes ayant suivi une formation professionnelle du pays"
+---
+Le District Fédéral est l'unité de la fédération ayant la plus grande proportion (31,13 %) de personnes ayant suivi une **formation professionnelle,** qu'il s'agisse de qualification professionnelle, de technicien de niveau moyen ou de technologue – diplôme de deux à trois ans. En deuxième position vient le Paraná, avec 28,07 %, suivi du Rio Grande do Sul, avec 25,92 %. À l'autre bout du tableau figurent Alagoas (7,69 %), Pernambuco (11,31 %) et Maranhão (12,64 %). Les données proviennent de l'enquête L'éducation professionnelle et vous sur le marché du travail, publiée hier par la Fundação Getúlio Vargas, avec le soutien de l'Instituto Votorantim. Selon l'étude, les meilleurs salaires pour ceux qui ont ces formations dans leur CV se trouvent aussi dans le DF. (Camila de Magalhães – Correio Braziliense, 27/5/2010).

@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import { noticiasEm, resumo } from '../data/noticias';
+import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+}
+const { lang } = Astro.props;
+const t = textos[lang];
+
+const noticias = await noticiasEm(lang);
+const ultimas = noticias.slice(0, 5);
+
+const porCategoria = Object.keys(t.nomesCategorias)
+  .map((slug) => ({
+    slug,
+    nome: nomeCategoriaEm(lang, slug),
+    total: noticias.filter((n) => n.categorias.includes(slug)).length,
+  }))
+  .filter((c) => c.total > 0)
+  .sort((a, b) => a.nome.localeCompare(b.nome, lang));
+---
+
+<Base lang={lang} capa>
+  <div class="capa" slot="capa">
+    <div class="capa__texto">
+      <h1 class="capa__titulo">{t.capaTitulo}</h1>
+      <p class="capa__resumo">{t.capaResumo}</p>
+    </div>
+    <form class="capa__busca" action={rota(lang, '/indice/')} method="get" role="search">
+      <label class="visualmente-oculto" for="q">{t.buscarNasNoticias}</label>
+      <input id="q" name="q" type="search" placeholder={t.buscarNasNoticias} />
+      <button class="botao" type="submit">{t.buscar}</button>
+    </form>
+  </div>
+
+  <section class="categorias miolo" aria-labelledby="categorias-titulo">
+    <h2 id="categorias-titulo">{t.categorias}</h2>
+    <ul class="categorias__lista">
+      {
+        porCategoria.map((c) => (
+          <li>
+            <a href={rota(lang, `/category/${c.slug}/`)}>
+              {c.nome} <span class="categorias__total">({c.total})</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
+    <h2 id="ultimas-titulo">{t.ultimas}</h2>
+    <ul class="ultimas__lista">
+      {
+        ultimas.map((n) => (
+          <li>
+            <a href={rota(lang, `/${n.id}/`)}>
+              <strong class="ultimas__t">{n.titulo}</strong>
+              <span class="ultimas__r">{resumo(n.body, 150)}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="ultimas__todas">
+      <a href={rota(lang, '/indice/')}>{t.verTodas(noticias.length)}</a>
+    </p>
+  </section>
+</Base>

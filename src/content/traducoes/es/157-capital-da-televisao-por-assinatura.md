@@ -1,0 +1,6 @@
+---
+titulo: "Capital de la televisión por suscripción"
+---
+Un estudio de la Anatel revela que Brasília es también la capital de la **televisión por suscripción** El DF, con 25,8% de los domicilios con televisión por suscripción, es el líder nacional en la utilización del servicio. Supera a São Paulo y Río de Janeiro, que tienen, respectivamente, 23,8% y 20,7% de las residencias atendidas por canales cerrados
+
+Es lo que revela un estudio hecho por la Agência Nacional de Telecomunicações (Anatel) sobre el número de contratos para la utilización del servicio en todo el país. De acuerdo con la última edición de la Pesquisa Nacional por Amostra de Domicílio (Pnad), del Instituto Brasileiro de Geografia e Estatística (IBGE), el Distrito Federal, con 799 mil residencias, registraba en enero de este año 206.557 suscripciones de servicios de televisión cerrada, lo que correspondía al 25,8% del total de hogares. La constatación hace que el DF tenga el mayor porcentaje de clientes del sistema en el país, superando al Sudeste, la región más rica, y al promedio nacional, que es de presencia de televisión por suscripción en el 12,5% de los más de 60,9 millones de domicilios. (Mariana Branco – Correio Braziliense, 3/3/2010).

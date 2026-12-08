@@ -1,0 +1,4 @@
+---
+titulo: "Paprika ist der Star im DF"
+---
+Wenige wissen, dass der Distrito Federal in Brasilien führend in der Produktion eines der in der brasilianischen Küche am häufigsten verwendeten Gemüse im geschützten Anbau ist: der **Paprika**. Auf dem Weg nach Formosa liegen die Orte, die in Menge und Qualität des Produkts Referenz sind. In den ländlichen Siedlungen Taquara und Pipiripau in Planaltina DF werden mehr als 2 Tausend Tonnen Paprika pro Jahr produziert, durchschnittlich zehn Tonnen pro Tag. (Jornal de Brasília, 11/07/2008). **Aktualisierung: 1.** 11. im nationalen Ranking (August 2011). **Aktualisierung 2:** Diese ländlichen Siedlungen bilden zusammen das größte Zentrum der Paprikaproduktivität im geschützten Anbau Brasiliens. Im gesamten DF belegt das Gemüse 7 Tausend Hektar. Der Paprikaanbau sichert etwa 550 direkte Arbeitsplätze. 72% der Produktion sind familiär (Gabriella Furquim- Correio Braziliense, 28/7/2012).

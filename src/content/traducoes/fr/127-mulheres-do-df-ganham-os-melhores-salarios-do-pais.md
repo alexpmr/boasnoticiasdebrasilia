@@ -1,0 +1,4 @@
+---
+titulo: "Les femmes du DF perçoivent les meilleurs salaires du pays"
+---
+Les femmes qui vivent et travaillent dans le District Fédéral perçoivent les **meilleurs salaires** du pays. C'est ce que révèle la Synthèse des indicateurs sociaux de l'IBGE, selon les données actualisées de l'Enquête nationale par échantillon de domiciles (PNAD) de 2004. Dans ce contexte, 40 % des familles de Brasília sont dirigées par des femmes. Malgré cela, l'écart entre les salaires masculins et féminins reste de l'ordre de 40 %. Une autre donnée indique que dans le DF, l'espérance de vie des femmes est de 74,6 ans. Celle des hommes est de 70,9 ans –, accompagnée d'une baisse de la fécondité (-1,9 %)… À cela s'ajoute le fait que les femmes étudient davantage et que les meilleurs salaires de niveau supérieur se trouvent ici. – R$ 21,30 de l'heure (Malu Pires – Jornal de Brasília, 13/04/2006).

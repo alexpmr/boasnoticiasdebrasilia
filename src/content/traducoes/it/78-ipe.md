@@ -1,0 +1,4 @@
+---
+titulo: "Ipê"
+---
+**Ipê** – La Direzione del Departamento de Parques e Jardins – DPJ / GDF ha annunciato che sono state piantate 1.200 piantine di Ipê gialli tra l'Aeroporto Internazionale JK e la rotatoria “Sarah Kubitschek”. Così, entro cinque anni, i passeggeri che sbarcheranno all'aeroporto saranno sorpresi e attraverseranno un tunnel di fiori gialli (stampa locale / 2004). P.S. Le piantine sono già alte 1,5 metri. Informazione successiva: “Abbiamo circa 50 mila ipê gialli nella regione. Ne abbiamo piantati più di 10 mila negli ultimi tre anni” calcola Ozanan Coelho, segretario di Amministrazione e Conservazione dei Parchi (Comparques). Conclude: “L'albero, oltre a essere spettacolare, è considerato il simbolo del Brasile. Merita di essere presente in città”(Carolina Caraballo – Correio Braziliense – 8/8/2006).

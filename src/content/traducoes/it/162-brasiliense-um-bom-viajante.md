@@ -1,0 +1,8 @@
+---
+titulo: "Il brasiliense, un buon viaggiatore"
+---
+Oltre alle destinazioni nazionali, l'abitante di Brasília **viaggia più di una volta all'anno all'estero.** La città, secondo mercato per la vendita di pacchetti internazionali, è molto attraente per le compagnie aeree.Brasília è trattata come un caso a parte dal mercato del turismo. Oltre a essere la capitale del paese e a trovarsi in una posizione geografica privilegiata, funzionando come un importante hub (centro di smistamento dei voli), ha una popolazione con un alto potere d'acquisto che non perde l'occasione di viaggiare. Il brasiliense adora girare per il Brasile e nutre una smania per l'estero. Non è un caso che le principali compagnie aeree del mondo abbiano gli occhi puntati sulla città.
+
+Mentre il brasiliano viaggia in vacanza, in media, una volta all'anno, gli abitanti di Brasília **lasciano la città per svago due o tre volte**. Il presidente dell'Associação Brasileira de Agências de Viagens nel Distretto Federale (Abav-DF), Carlos Alberto de Sá, dice che solo i paulistani viaggiano di più all'estero.
+
+Nella terra del funzionariato pubblico, dove molti godono di più di 30 giorni di riposo all'anno, sembra più facile trovare una data per viaggiare. "Abbiamo il maggiore reddito pro capite del paese (30 mila dollari annui, circa tre volte la media nazionale – a maggio 2011) e un gran numero di persone con un alto grado di istruzione e senza difficoltà con le lingue. Tutto questo aiuta a mantenere il mercato vivace", conclude Carlos Alberto. Per soddisfare una domanda sempre più grande, ci sono circa 70 operatori di viaggi sparsi per il DF, secondo una stima dell'Abav. (Diego Amorim – Correio Braziliense, 19/6/2010).

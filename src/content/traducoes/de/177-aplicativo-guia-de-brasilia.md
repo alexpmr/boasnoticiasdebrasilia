@@ -1,0 +1,4 @@
+---
+titulo: "App Brasília-Führer"
+---
+Für alle, die die Hauptstadt des Landes besser kennenlernen und sich dort orientieren möchten, ist die App bereits für iPhone, iPad und iPod verfügbar. Das Programm versammelt Sehenswürdigkeiten, Restaurants, Hotels und andere Einrichtungen mit Informationen, Links zu den Websites, automatischem Anruf der aufgeführten Telefonnummern und Adressen sowie Bildern, auch in 360 Grad. Sie wurde speziell für ausländische Touristen auf Englisch entwickelt, und laut Inovamidia soll die portugiesische Version für das brasilianische Publikum im nächsten Monat erscheinen. Die Brasília App kann kostenlos im Apple Store heruntergeladen werden. Weitere Informationen: _[www.brasiliaguide.com.br](http://www.brasiliaguide.com.br/)_. (Informatikbeilage des Correio Braziliense 17/7/2011). Zurück. Zurück nach oben.

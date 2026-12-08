@@ -1,22 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
-import { CONTATO, EMAIL } from '../data/noticias';
+import Contato from '../views/Contato.astro';
 ---
 
-<Base title="Contato" description="Envie uma boa notícia de Brasília para a coletânea.">
-  <section class="pagina miolo">
-    <h1>Envie uma boa notícia</h1>
-    <div class="texto">
-      <p>
-        Leu no jornal uma boa notícia ou curiosidade sobre Brasília, de qualquer época? Mande por e-mail,
-        citando a fonte (jornal e data). As colaborações são selecionadas e entram na coletânea na ordem em
-        que chegam.
-      </p>
-      <p>Sugestões, correções e comentários também são bem-vindos.</p>
-      <p class="contato">
-        <span class="contato__nome">{CONTATO}</span>
-        <a class="email-grande" href={`mailto:${EMAIL}?subject=Boa%20notícia%20de%20Brasília`}>{EMAIL}</a>
-      </p>
-    </div>
-  </section>
-</Base>
+<Contato lang="pt" />

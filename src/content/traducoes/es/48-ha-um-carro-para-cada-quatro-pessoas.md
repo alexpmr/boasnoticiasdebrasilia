@@ -1,0 +1,4 @@
+---
+titulo: "Hay un auto por cada cuatro personas"
+---
+**Habitantes por automóvil** – En el Distrito Federal hay un auto por cada cuatro personas – 3,74. La población de 2,1 millones de habitantes es considerada la más motorizada del país, según el Denatran – dic/02. La relación entre número de automóviles y población es la menor del país. La flota es tan grande que permitiría un paseo simultáneo con todos los habitantes. CB 24/04/03. Datos de diciembre de 2006: Brasília tiene casi 900 mil vehículos. Es la ciudad con la mayor cantidad de vehículos per cápita del país.(Cláudio Humberto – Jornal de Brasília. 17/12/2006) **Actualizando:** Brasília alcanza 1 millón de vehículos en mayo de 2008 y tiene ahora un vehículo por cada 2,45 habitantes. Se espera que en 2015 supere los 2 millones.(Johanna Nublat, prensa local)

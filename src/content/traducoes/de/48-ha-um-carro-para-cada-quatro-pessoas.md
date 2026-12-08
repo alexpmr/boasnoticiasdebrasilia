@@ -1,0 +1,4 @@
+---
+titulo: "Es gibt ein Auto auf je vier Personen"
+---
+**Einwohner pro Automobil** – Im Distrito Federal gibt es ein Auto auf je vier Personen – 3,74. Die Bevölkerung von 2,1 Millionen Einwohnern gilt laut Denatran als die am stärksten motorisierte des Landes – Dez/02. Das Verhältnis zwischen Zahl der Autos und Bevölkerung ist das kleinste des Landes. Die Flotte ist so groß, dass alle Einwohner gleichzeitig eine Spazierfahrt machen könnten. CB 24/04/03. Daten vom Dezember 2006: Brasília hat fast 900 Tausend Fahrzeuge. Es ist die Stadt mit der größten Fahrzeugzahl pro Kopf des Landes. (Cláudio Humberto – Jornal de Brasília. 17/12/2006) **Aktualisierung:** Brasília erreicht im Mai 2008 1 Million Fahrzeuge und hat nun ein Fahrzeug auf je 2,45 Einwohner. Die Erwartung ist, dass es 2015 2 Millionen überschreitet. (Johanna Nublat, lokale Presse)

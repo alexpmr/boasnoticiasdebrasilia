@@ -1,0 +1,8 @@
+---
+titulo: "L'habitant de Brasília, un bon voyageur"
+---
+Outre les destinations nationales, l'habitant de Brasília **voyage plus d'une fois par an à l'étranger.** La ville, deuxième marché de vente de forfaits internationaux, est très attrayante pour les compagnies aériennes. Brasília est traitée comme un cas à part par le marché du tourisme. En plus d'être la capitale du pays et de bénéficier d'une position géographique privilégiée, servant de hub important (centre de distribution de vols), elle a une population au fort pouvoir d'achat qui ne perd pas une occasion de voyager. L'habitant de Brasília adore parcourir le Brésil et nourrit une envie d'étranger. Ce n'est pas un hasard si les principales compagnies aériennes du monde ont la ville dans leur viseur.
+
+Alors que le Brésilien part en vacances, en moyenne, une fois par an, les habitants de Brasília **quittent la ville pour les loisirs deux ou trois fois**. Le président de l'Association brésilienne des agences de voyages du District Fédéral (Abav-DF), Carlos Alberto de Sá, dit que seuls les habitants de São Paulo voyagent davantage à l'étranger.
+
+Dans la terre de la fonction publique, où beaucoup bénéficient de plus de 30 jours de repos par an, il semble plus facile de trouver une date pour voyager. « Nous avons le plus grand revenu par habitant du pays (30 mille dollars par an, environ trois fois la moyenne nationale – en mai 2011) et un grand nombre de personnes avec un haut niveau d'instruction et sans difficulté avec les langues. Tout cela aide à maintenir le marché dynamique », ajoute Carlos Alberto. Pour répondre à une demande toujours plus grande, il existe environ 70 voyagistes répartis dans le DF, selon une estimation de l'Abav. (Diego Amorim – Correio Braziliense, 19/6/2010).

@@ -5,71 +5,104 @@ import '@fontsource-variable/source-sans-3';
 import '@fontsource-variable/source-sans-3/wght-italic.css';
 import '../styles/global.css';
 import { CONTATO, EMAIL } from '../data/noticias';
+import { IDIOMAS, NOMES_SITE, rota, semIdioma, textos, type Idioma } from '../i18n';
 
 interface Props {
+  lang?: Idioma;
   title?: string;
   description?: string;
   /** Na página inicial o cabeçalho se funde com a capa azul. */
   capa?: boolean;
+  /** A página existe nos seis idiomas (não vale para a 404). */
+  traduzivel?: boolean;
 }
 
-const NOME = 'Boas Notícias de Brasília';
-const {
-  title,
-  description = 'Coletânea de boas notícias e curiosidades sobre Brasília divulgadas pelos jornais da cidade, sem conotação política. Selecionadas por Charles Rodrigues.',
-  capa = false,
-} = Astro.props;
+const { lang = 'pt', title, description, capa = false, traduzivel = true } = Astro.props;
+const t = textos[lang];
+const NOME = NOMES_SITE[lang];
+const descricao = description ?? t.descricao;
 const fullTitle = title ? `${title} | ${NOME}` : NOME;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
+const [, base] = semIdioma(path);
 const nav = [
-  { href: '/', label: 'Principal' },
-  { href: '/videos/', label: 'Vídeos' },
-  { href: '/o-site/', label: 'O site' },
-  { href: '/contato/', label: 'Contato' },
+  { href: rota(lang, '/'), label: t.menu.principal },
+  { href: rota(lang, '/videos/'), label: t.menu.videos },
+  { href: rota(lang, '/o-site/'), label: t.menu.site },
+  { href: rota(lang, '/contato/'), label: t.menu.contato },
 ];
 ---
 
 <!doctype html>
-<html lang="pt-BR">
+<html lang={t.htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={descricao} />
     <link rel="canonical" href={canonical} />
+    {
+      traduzivel &&
+        IDIOMAS.map((l) => (
+          <link rel="alternate" hreflang={textos[l].htmlLang} href={new URL(rota(l, base), Astro.site)} />
+        ))
+    }
+    {traduzivel && <link rel="alternate" hreflang="x-default" href={new URL(base, Astro.site)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title={NOME} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={NOMES_SITE.pt} href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#1E4FA0" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale" content={t.ogLocale} />
     <meta property="og:site_name" content={NOME} />
     <meta property="og:title" content={title ?? NOME} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={descricao} />
     <meta property="og:url" content={canonical} />
   </head>
   <body>
-    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <a class="pular" href="#conteudo">{t.pular}</a>
     <header class:list={['topo', { 'topo--capa': capa }]}>
       <div class="topo__barra">
-        <a class="marca" href="/" aria-label={`${NOME}, página inicial`}>
+        <a class="marca" href={rota(lang, '/')} aria-label={`${NOME}, ${t.paginaInicial}`}>
           <span class="marca__sol" aria-hidden="true"></span>
-          Boas Notícias de Brasília
+          {NOME}
         </a>
-        <nav aria-label="Principal">
-          <ul>
-            {
-              nav.map((item) => (
-                <li>
-                  <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
-                    {item.label}
-                  </a>
-                </li>
-              ))
-            }
-          </ul>
-        </nav>
+        <div class="topo__direita">
+          <nav aria-label={t.menu.principal}>
+            <ul>
+              {
+                nav.map((item) => (
+                  <li>
+                    <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+                      {item.label}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </nav>
+          {
+            traduzivel && (
+              <nav class="idiomas" aria-label={t.idiomas}>
+                <ul>
+                  {IDIOMAS.map((l) => (
+                    <li>
+                      <a
+                        href={rota(l, base)}
+                        hreflang={textos[l].htmlLang}
+                        lang={textos[l].htmlLang}
+                        title={textos[l].nomeIdioma}
+                        aria-current={l === lang ? 'true' : undefined}
+                      >
+                        {l.toUpperCase()}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )
+          }
+        </div>
       </div>
       <slot name="capa" />
     </header>
@@ -80,17 +113,14 @@ const nav = [
 
     <footer class="rodape">
       <div class="rodape__grade">
-        <p class="rodape__sobre">
-          Boas notícias e curiosidades sobre Brasília divulgadas pelos jornais da cidade, sem conotação
-          política. Selecionadas por Charles Rodrigues.
-        </p>
+        <p class="rodape__sobre">{t.rodapeSobre}</p>
         <p>
-          Conhece outra boa notícia? Envie, citando a fonte, para{' '}
+          {t.rodapeEnvie}{' '}
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a> ({CONTATO}).
         </p>
         <ul class="rodape__links">
-          <li><a href="/o-site/">Sobre a coletânea</a></li>
-          <li><a href="/rss.xml">Assinar por RSS</a></li>
+          <li><a href={rota(lang, '/o-site/')}>{t.sobreColetanea}</a></li>
+          <li><a href="/rss.xml">{t.rss}</a></li>
         </ul>
       </div>
     </footer>

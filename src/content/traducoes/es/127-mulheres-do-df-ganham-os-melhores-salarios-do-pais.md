@@ -1,0 +1,4 @@
+---
+titulo: "Las mujeres del DF ganan los mejores salarios del país"
+---
+Las mujeres que viven y trabajan en el Distrito Federal ganan los **mejores salarios** del país. Es lo que revela la Síntese de Indicadores Sociais del IBGE, de acuerdo con datos actualizados de la Pesquisa Nacional por Amostra de Domicílios (PNAD) de 2004. En ese contexto, el 40% de las familias en Brasília son encabezadas por mujeres. Aun así, la diferencia entre los salarios masculinos y femeninos permanece en torno al 40%. Otro dato señala que en el DF la esperanza de vida de las mujeres es de 74,6 años. Los hombres están en 70,9 años –, acompañada de una caída de la fecundidad (-1,9%)… Sumados estos datos al hecho de que las mujeres estudian más y que los mejores salarios de nivel superior están aquí. – R$ 21,30 la hora(Malu Pires – Jornal de Brasília, 13/04/2006).

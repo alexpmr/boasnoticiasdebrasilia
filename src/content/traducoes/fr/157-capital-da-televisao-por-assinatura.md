@@ -1,0 +1,6 @@
+---
+titulo: "Capitale de la télévision par abonnement"
+---
+Une enquête de l'Anatel révèle que Brasília est aussi la capitale de la **télévision par abonnement**. Le DF, avec 25,8 % des domiciles équipés de télévision par abonnement, est le leader national dans l'utilisation du service. Il dépasse São Paulo et Rio de Janeiro, qui ont respectivement 23,8 % et 20,7 % des résidences desservies par des chaînes payantes
+
+C'est ce que révèle une enquête menée par l'Agence nationale des télécommunications (Anatel) sur le nombre de contrats d'utilisation du service dans tout le pays. Selon la dernière édition de l'Enquête nationale par échantillon de domiciles (Pnad) de l'Institut brésilien de géographie et de statistique (IBGE), le District Fédéral, avec 799 mille résidences, comptait en janvier de cette année 206.557 abonnements de services de télévision payante, ce qui correspondait à 25,8 % du total des foyers. Ce constat fait que le DF a le plus fort pourcentage de clients du système dans le pays, devançant le Sud-Est, la région la plus riche, et la moyenne nationale, qui est de 12,5 % de présence de télévision par abonnement sur plus de 60,9 millions de domiciles. (Mariana Branco – Correio Braziliense, 3/3/2010).

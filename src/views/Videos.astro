@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { textos, type Idioma } from '../i18n';
+
+interface Props {
+  lang: Idioma;
+}
+const { lang } = Astro.props;
+const t = textos[lang];
+
+const videos = [
+  { id: '101816886', titulo: 'Esplanada dos Ministérios' },
+  { id: '101185757', titulo: 'Estádio Nacional Mané Garrincha' },
+];
+---
+
+<Base lang={lang} title={t.videosTitulo} description={t.videosDescricao}>
+  <section class="pagina miolo">
+    <h1>{t.videosH1}</h1>
+    <p class="pagina__sub">
+      {t.videosSub} {t.videosFonte}: <a href="http://www.droneimagens.com">droneimagens.com</a>.
+    </p>
+    <div class="videos">
+      {
+        videos.map((v) => (
+          <figure>
+            <iframe
+              src={`https://player.vimeo.com/video/${v.id}?dnt=1`}
+              title={v.titulo}
+              loading="lazy"
+              allow="fullscreen; picture-in-picture"
+              allowfullscreen
+            />
+            <figcaption>
+              <a href={`https://vimeo.com/${v.id}`}>{v.titulo}</a>, {t.videosLegenda}
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </section>
+</Base>

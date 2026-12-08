@@ -1,0 +1,4 @@
+---
+titulo: "El DF tiene la mayor proporción de personas con cursos profesionalizantes del país"
+---
+El Distrito Federal es la unidad de la federación con la mayor proporción (31,13%) de personas con algún **curso profesionalizante,** sea de calificación profesional, técnico de nivel medio o tecnólogo – carrera de dos a tres años. En segundo lugar está Paraná, con 28,07%, seguido de Rio Grande do Sul, con 25,92%. En el otro extremo de la tabla aparecen Alagoas (7,69%), Pernambuco (11,31%) y Maranhão (12,64%). Los datos son de la encuesta La educación profesional y usted en el mercado de trabajo, divulgada ayer por la Fundação Getúlio Vargas, con el apoyo del Instituto Votorantim. Según el estudio, los mejores salarios para quienes tienen estos cursos en su currículo también están en el DF.(Camila de Magalhães – Correio Braziliense, 27/5/2010).

@@ -1,0 +1,4 @@
+---
+titulo: "El brasiliense vive dos años más"
+---
+(vea también [El brasiliense tiene la mayor esperanza de vida](/es/114-brasiliense-tem-a-maior-expectativa-de-vida/)) – Un estudio del Departamento de Estadística de la Universidade de Brasília (UnB) muestra que la esperanza de vida de los hombres aumentó de 66 a 68 años, de 1991 a 2000. Las mujeres siguen liderando el _ranking_ de longevidad – vivirán hasta los 75 años. En 1991, su esperanza de vida era de 73 años. El control de la mortalidad infantil y la disminución de las muertes por enfermedades del corazón en el DF son las causas.(Márcia Delgado, Jornal de Brasília, 29/09/03).**Actualizando:** Las mujeres de Brasília viven más – lideran el ranking de esperanza de vida del país: 78,9 años contra el promedio nacional de 72,3 años, según el IBGE divulgado el 3/12/2007.
