@@ -1,0 +1,8 @@
+---
+numero: 176
+titulo: "Cavernas no DF"
+categorias: [cultura]
+publicado: 2014-04-20
+wpId: 512
+---
+Existem 82 cavernas catalogadas em terras brasilienses. A maioria localizada no leste e no norte do DF – regiões com predominância de formação rochosa de calcário ou dolomitos. Escondido em áreas de pouco destaque turístico, o conjunto de cavernas representa um tesouro natural da região. São cavidades próximas ou distantes da cidade, que guardam belos cenários pouco aproveitados pela comunidade local. O maior complexo de cavernas do DF está na Fercal, região de Sobradinho. Rica em calcário, a área possui 33 cavidades. Outros locais: Brazlândia, 20; Morro da Pedreira, na Fercal, 19; Ceilândia, 2; São Sebastião, 2 \[4 grutas estão sem informação de localização\]. Fonte: Centro Nacional de pesquisa e Conservação de Cavernas (Cevac – ICMBio). Desde 1987 foi adotada como campo-escola por quem se interessa e estuda essas estruturas. Todo esse potencial turístico é explorado, na sua maioria, apenas por espeleólogos (quem gosta de grutas e cavernas para a prática de esportes, como montanhismo, escalada, caminhada e até a exploração) e escaladores. É preciso o acompanhamento de um profissional para a visita e de roupas e equipamentos adequados. Relacionamento com donos de terrenos é um dos entraves, diz o guia Maurício Martins. A pouca procura tem um benefício: a degradação desses locais é baixa. De acordo com o presidente do Espeleo Grupo de Brasília (EGB), Bernardo Menegale Bianchetti, da preservação das cavernas depende a existência de ecossistemas e animais específicos. (Ana Pompeu – Correio Braziliense, 15/7/2012).

@@ -1,0 +1,144 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { categorias } from '../data/categorias';
+import { noticiasOrdenadas } from '../data/noticias';
+
+interface Props {
+  noticias: CollectionEntry<'noticias'>[];
+  titulo: string;
+  /** Categoria aberta, quando a lista é de uma categoria. */
+  categoria?: string;
+  /** Texto curto abaixo do título. */
+  sub?: string;
+}
+
+const { noticias, titulo, categoria, sub } = Astro.props;
+// Na página de categoria o índice é o conteúdo principal e leva o h1.
+const Titulo = categoria ? 'h1' : 'h2';
+
+// Contagem por categoria (sempre sobre a coletânea inteira).
+const todas = await noticiasOrdenadas();
+const contagem = new Map<string, number>();
+for (const n of todas) for (const c of n.data.categorias) contagem.set(c, (contagem.get(c) ?? 0) + 1);
+const filtros = Object.entries(categorias)
+  .filter(([slug]) => contagem.has(slug))
+  .sort((a, b) => (a[0] === 'uncategorized' ? 1 : b[0] === 'uncategorized' ? -1 : a[1].localeCompare(b[1], 'pt-BR')));
+---
+
+<section class:list={['indice miolo', { 'indice--pagina': categoria }]} aria-labelledby="indice-titulo">
+  <div class="indice__cabeca">
+    <div>
+      <Titulo id="indice-titulo">{titulo}</Titulo>
+      {sub && <p class="pagina__sub">{sub}</p>}
+    </div>
+    <div class="busca" role="search">
+      <label for="busca">Buscar por palavra no título ou no texto</label>
+      <input id="busca" type="search" autocomplete="off" placeholder="Ex.: ipê, cerrado, renda" />
+    </div>
+  </div>
+
+  <nav aria-label="Categorias">
+    <ul class="filtros">
+      <li>
+        <a class="filtro" href="/#indice-titulo" aria-current={categoria ? undefined : 'page'}>
+          Todas <small>{todas.length}</small>
+        </a>
+      </li>
+      {
+        filtros.map(([slug, nome]) => (
+          <li>
+            <a class="filtro" href={`/category/${slug}/`} aria-current={categoria === slug ? 'page' : undefined}>
+              {nome} <small>{contagem.get(slug)}</small>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+
+  <p class="indice__status" id="status" aria-live="polite"></p>
+
+  <ol class="lista" id="lista">
+    {
+      noticias.map((n) => (
+        <li data-id={n.id}>
+          <a href={`/${n.id}/`}>
+            <span class="lista__n">{n.data.numero}</span>
+            <span class="lista__t">{n.data.titulo}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+
+  <div class="vazio" id="vazio" hidden>
+    <p>
+      Nenhuma notícia com “<span id="vazio-termo"></span>”. Tente outra palavra ou
+      <button type="button" id="limpar">limpe a busca</button>.
+    </p>
+  </div>
+</section>
+
+<script>
+  type Item = { id: string; t: string; x: string };
+  const norm = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+
+  const input = document.querySelector<HTMLInputElement>('#busca')!;
+  const itens = [...document.querySelectorAll<HTMLLIElement>('#lista li')];
+  const status = document.querySelector<HTMLElement>('#status')!;
+  const vazio = document.querySelector<HTMLElement>('#vazio')!;
+  const vazioTermo = document.querySelector<HTMLElement>('#vazio-termo')!;
+
+  let indice: Map<string, string> | null = null;
+  async function carregar() {
+    if (indice) return indice;
+    const dados: Item[] = await fetch('/busca.json').then((r) => r.json());
+    indice = new Map(dados.map((d) => [d.id, norm(`${d.t} ${d.x}`)]));
+    return indice;
+  }
+
+  async function filtrar() {
+    const termo = input.value.trim();
+    const params = new URLSearchParams(location.search);
+    if (termo) params.set('q', termo);
+    else params.delete('q');
+    history.replaceState(null, '', `${location.pathname}${params.size ? `?${params}` : ''}${location.hash}`);
+
+    if (!termo) {
+      itens.forEach((li) => (li.hidden = false));
+      status.textContent = '';
+      vazio.hidden = true;
+      return;
+    }
+    const idx = await carregar();
+    const partes = norm(termo).split(/\s+/);
+    let visiveis = 0;
+    for (const li of itens) {
+      const texto = idx.get(li.dataset.id!) ?? '';
+      const ok = partes.every((p) => texto.includes(p));
+      li.hidden = !ok;
+      if (ok) visiveis++;
+    }
+    status.textContent =
+      visiveis === 1 ? '1 notícia encontrada' : visiveis ? `${visiveis} notícias encontradas` : '';
+    vazio.hidden = visiveis > 0;
+    vazioTermo.textContent = termo;
+  }
+
+  let espera: number | undefined;
+  input.addEventListener('input', () => {
+    clearTimeout(espera);
+    espera = window.setTimeout(filtrar, 150);
+  });
+  document.querySelector('#limpar')!.addEventListener('click', () => {
+    input.value = '';
+    filtrar();
+    input.focus();
+  });
+
+  const inicial = new URLSearchParams(location.search).get('q');
+  if (inicial) {
+    input.value = inicial;
+    filtrar();
+  }
+</script>

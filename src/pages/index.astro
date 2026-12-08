@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import Indice from '../components/Indice.astro';
+import { noticiasOrdenadas, resumo } from '../data/noticias';
+
+const noticias = await noticiasOrdenadas();
+// A capa abre com a nº 50, "Aqui, o mar se chama céu"; o visitante pode sortear outra.
+const destaque = noticias.find((n) => n.data.numero === 50) ?? noticias[0];
+const digitos = String(destaque.data.numero).split('');
+---
+
+<Base capa>
+  <div class="capa" slot="capa" id="capa">
+    <p class="capa__numero" aria-hidden="true" id="capa-numero">
+      {digitos.map((d) => <span>{d}</span>)}
+    </p>
+    <div class="capa__chamada">
+      <p class="capa__rotulo" id="capa-rotulo">Boa notícia nº {destaque.data.numero}</p>
+      <h1 class="capa__titulo">
+        <a href={`/${destaque.id}/`} id="capa-link">{destaque.data.titulo}</a>
+      </h1>
+      <p class="capa__resumo" id="capa-resumo">{resumo(destaque.body)}</p>
+      <div class="capa__acoes">
+        <a class="botao" href={`/${destaque.id}/`} id="capa-ler">Ler a notícia</a>
+        <button class="botao botao--contorno" type="button" id="sortear">Sortear outra notícia</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="apresentacao miolo">
+    <p>
+      {noticias.length} boas notícias e curiosidades sobre Brasília, divulgadas pelos jornais da cidade e
+      reunidas por Charles Rodrigues. <a href="/o-site/">Por que esta coletânea existe</a>.
+    </p>
+  </section>
+
+  <Indice noticias={noticias} titulo="Índice" />
+</Base>
+
+<script>
+  type Item = { id: string; n: number; t: string; x: string };
+  const botao = document.querySelector<HTMLButtonElement>('#sortear')!;
+  const numero = document.querySelector<HTMLElement>('#capa-numero')!;
+  const rotulo = document.querySelector<HTMLElement>('#capa-rotulo')!;
+  const link = document.querySelector<HTMLAnchorElement>('#capa-link')!;
+  const ler = document.querySelector<HTMLAnchorElement>('#capa-ler')!;
+  const resumo = document.querySelector<HTMLElement>('#capa-resumo')!;
+
+  let dados: Item[] | null = null;
+  const corta = (t: string, limite = 220) =>
+    t.length <= limite ? t : t.slice(0, t.lastIndexOf(' ', limite)).replace(/[,;:.–-]+$/, '') + '…';
+
+  botao.addEventListener('click', async () => {
+    dados ??= await fetch('/busca.json').then((r) => r.json());
+    const atual = link.getAttribute('href');
+    let item: Item;
+    do item = dados![Math.floor(Math.random() * dados!.length)];
+    while (`/${item.id}/` === atual && dados!.length > 1);
+
+    numero.replaceChildren(
+      ...String(item.n).split('').map((d) => Object.assign(document.createElement('span'), { textContent: d })),
+    );
+    numero.classList.remove('trocou');
+    void numero.offsetWidth; // reinicia a animação
+    numero.classList.add('trocou');
+    rotulo.textContent = `Boa notícia nº ${item.n}`;
+    link.textContent = item.t;
+    link.href = ler.href = `/${item.id}/`;
+    resumo.textContent = corta(item.x);
+  });
+</script>

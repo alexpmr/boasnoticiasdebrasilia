@@ -1,0 +1,9 @@
+---
+numero: 197
+titulo: "DF livre do analfabetismo"
+categorias: [uncategorized]
+publicado: 2014-08-19
+wpId: 574
+---
+O Distrito Federal é a primeira unidade da Federação a alfabetizar mais de 97% dos brasilienses a partir dos 15 anos. Agora, objetivo é chegar a 100%, por meio de busca ativa de 60 mil pessoas que ainda não sabem ler nem escrever. O percentual rendeu ao DF um título inédito no Brasil. Ontem, (9/5/2014) a capital brasileira tornou-se referência ao receber o selo de Território Livre do Analfabetismo. O ministro da Educação, Henrique Paim, entregou o certificado ao governador Agnelo Queiroz, diante de professores, alunos, funcionários públicos, entre outros convidados que lotaram o Salão Branco do Palácio do Buriti para a cerimônia. O Selo de Território Livre do Analfabetismo foi instituído pelo Decreto nº 6.093, de 24 de abril de 2007, da Presidência da República. Ele confere o titulo ao município que atingir 96% ou mais de alfabetização, com base nos dados do Censo Demográfico do Instituto Brasileiro de Geografia e estatística (IBGE). O Distrito Federal é a única unidade da Federação a superar o patamar, inspirado em paradigma estabelecido pela Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco). Segundo dados do IBGE, o DF chegou ao índice de alfabetização de 96,5%. Pesquisa realizada pela Codeplan eleva o percentual para 97,5%. O DF Alfabetizado funciona em mais de 70 das 654 escolas do DF. Os alunos também têm aulas em associações comunitárias, entidades religiosas, Ensino de Jovens e Adultos, detentos do DF e outros espaços da administração pública. Naqueles locais em que as instituições são mais distantes, o programa vai atrás do alfabetizando. Para participar, o interessado só precisa se encorajar e entrar em contato com uma Coordenação Regional de Ensino. (Manoela Alcântara – Correio Braziliense, 10/5/2014)
+Aguarde. Estamos preparando novidades!
