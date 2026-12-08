@@ -4,14 +4,18 @@ import type { CollectionEntry } from 'astro:content';
 import { nomeCategoria } from '../data/categorias';
 import { imagemDoMarkdown } from '../data/imagens';
 import artes from '../data/artes.json';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
 interface Props {
   noticia: CollectionEntry<'noticias'>;
   destaque?: boolean;
+  artigo?: boolean;
 }
-const { noticia, destaque = false } = Astro.props;
+const { noticia, destaque = false, artigo = false } = Astro.props;
 const categoria = noticia.data.categorias[0] ?? 'geral';
 const imagem = noticia.data.imagem;
 const existente = imagemDoMarkdown(noticia.body);
+const foto = (fotos.noticias as Record<string, FotoTematica>)[noticia.id];
 const arte = (artes as Record<string, { src: string; alt: string }>)[noticia.id];
 ---
 <figure class="editorial-cover">
@@ -24,6 +28,11 @@ const arte = (artes as Record<string, { src: string; alt: string }>)[noticia.id]
     <>
       <img class="editorial-cover__foto" src={existente.src} alt={existente.alt} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
       <figcaption class="editorial-cover__credito">{existente.tipo}: {existente.credito}</figcaption>
+    </>
+  ) : foto ? (
+    <>
+      <img class="editorial-cover__foto" src={foto.src} alt={foto.alt} width={foto.largura} height={foto.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">Foto ilustrativa — não documenta o fato noticiado. {artigo ? <><a href={foto.fonte}>{foto.credito}</a> · <a href={foto.licencaUrl}>{foto.licenca}</a></> : `${foto.credito} · ${foto.licenca}`} · enquadramento adaptado.</figcaption>
     </>
   ) : arte ? (
     <>

@@ -95,3 +95,7 @@ As fotos são exibidas com recorte visual CSS e carregadas da Wikimedia Commons.
 ### Acervo ilustrado
 
 O manifesto `src/data/artes.json` associa cada matéria histórica à sua capa local em `public/media/artes/`. São 197 composições vetoriais editoriais com motivos escolhidos por assunto, não fotografias nem recriações documentais. As imagens já creditadas em Markdown ou frontmatter têm prioridade. As miniaturas do índice usam lazy loading. As artes não alteram o texto nem as datas das matérias.
+
+### Fotografias temáticas do acervo
+
+`src/data/temas-fotograficos.json` contém uma consulta editorial específica por slug. Na publicação explícita, `node scripts/fotos-editoriais.mjs` consulta Wikimedia Commons, aceita apenas fotografias com metadados de licença permitida, crédito e origem, armazena arquivos locais e gera o manifesto de fotos. Fotos temáticas são identificadas como ilustrativas; não comprovam o evento da matéria. Quando não há foto elegível ou a rede falha, permanece a arte vetorial. A seleção automatizada ainda exige revisão humana de adequação antes de tratar imagens como documentais. Os arquivos gerados são publicados no branch `site`.

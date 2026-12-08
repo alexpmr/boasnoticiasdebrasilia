@@ -3,6 +3,8 @@ import type { CollectionEntry } from 'astro:content';
 import { categorias } from '../data/categorias';
 import IconeCategoria from './IconeCategoria.astro';
 import artes from '../data/artes.json';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
 import { imagemDoMarkdown } from '../data/imagens';
 import { noticiasRecentes } from '../data/noticias';
 
@@ -65,8 +67,8 @@ const filtros = Object.entries(categorias)
         <li data-id={n.id}>
           <a href={`/${n.id}/`}>
             <span class="lista__miniatura" aria-hidden="true">
-              {(n.data.imagem?.src ?? imagemDoMarkdown(n.body)?.src ?? (artes as Record<string, {src:string}>)[n.id]?.src) ? (
-                <img src={n.data.imagem?.src ?? imagemDoMarkdown(n.body)?.src ?? (artes as Record<string, {src:string}>)[n.id]?.src} alt="" width="96" height="54" loading="lazy" decoding="async" />
+              {(n.data.imagem?.src ?? imagemDoMarkdown(n.body)?.src ?? (fotos.noticias as Record<string, FotoTematica>)[n.id]?.src ?? (artes as Record<string, {src:string}>)[n.id]?.src) ? (
+                <img src={n.data.imagem?.src ?? imagemDoMarkdown(n.body)?.src ?? (fotos.noticias as Record<string, FotoTematica>)[n.id]?.src ?? (artes as Record<string, {src:string}>)[n.id]?.src} alt="" width="96" height="54" loading="lazy" decoding="async" />
               ) : <IconeCategoria categoria={n.data.categorias[0]} />}
             </span>
             <span class="lista__icone" data-categoria={n.data.categorias[0]}><IconeCategoria categoria={n.data.categorias[0]} /></span>
