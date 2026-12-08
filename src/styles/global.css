@@ -173,14 +173,9 @@ h3 {
 /* ---------- Capa (página inicial) ---------- */
 
 .capa {
-  position: relative;
   max-width: var(--largura);
   margin-inline: auto;
-  padding: clamp(0.5rem, 2vw, 1.5rem) var(--margem) clamp(2.75rem, 5vw, 3.75rem);
-  display: grid;
-  grid-template-columns: minmax(0, auto) minmax(0, 1fr);
-  align-items: center;
-  gap: 0 clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(0.25rem, 1.5vw, 1rem) var(--margem) clamp(2.5rem, 4.5vw, 3.25rem);
 }
 
 /* Horizonte: o céu encontra a cidade num arco largo. */
@@ -188,67 +183,56 @@ h3 {
   clip-path: ellipse(140% 100% at 50% 0);
 }
 
-.capa__numero {
-  margin: 0;
-  font-family: var(--serif);
-  font-variation-settings: 'opsz' 96;
-  font-weight: 500;
-  font-size: clamp(4.5rem, 3rem + 7vw, 9.5rem);
-  line-height: 0.8;
-  letter-spacing: -0.04em;
-  color: var(--ipe);
-  font-variant-numeric: lining-nums;
-}
-
-.capa__numero span {
-  display: inline-block;
-}
-
-.capa__chamada {
-  max-width: 40rem;
-}
-
-.capa__rotulo {
-  margin: 0 0 0.4rem;
-  color: var(--nevoa);
-  font-size: var(--t-1);
-}
-
 .capa__titulo {
+  max-width: 52rem;
   margin: 0;
   font-size: var(--t3);
   font-variation-settings: 'opsz' 72;
-}
-
-.capa__titulo a {
   color: #fff;
-  text-decoration: none;
-}
-
-.capa__titulo a:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--ipe);
-  text-decoration-thickness: 3px;
 }
 
 .capa__resumo {
-  margin: 0.75rem 0 1.25rem;
+  max-width: 44rem;
+  margin: 0.5rem 0 1.1rem;
   color: var(--nevoa);
   font-size: var(--t0);
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
-.capa__acoes {
+.capa__busca {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.6rem;
+  max-width: 34rem;
+}
+
+.capa__busca input {
+  flex: 1 1 14rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--tinta);
+  font: inherit;
+}
+
+.capa__busca input:focus-visible {
+  border-color: var(--ipe);
+  outline: none;
+}
+
+@media (max-width: 44rem) {
+  .topo--capa {
+    clip-path: ellipse(260% 100% at 50% 0);
+  }
 }
 
 .botao {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  padding: 0.55rem 1.2rem;
+  padding: 0.55rem 1.3rem;
   border: 2px solid var(--ipe);
   border-radius: 999px;
   background: var(--ipe);
@@ -263,73 +247,126 @@ h3 {
   border-color: #ffd54f;
 }
 
-.botao--contorno {
-  background: transparent;
-  color: #fff;
+/* ---------- Categorias (página inicial) ---------- */
+
+.categorias {
+  padding-block: clamp(2rem, 5vw, 3.5rem) 1rem;
 }
 
-.botao--contorno:hover {
-  background: rgb(255 255 255 / 0.1);
-  border-color: var(--ipe);
+.categorias h2,
+.ultimas h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--tinta);
+  font-size: var(--t3);
 }
 
-@media (max-width: 44rem) {
-  .capa {
-    grid-template-columns: 1fr;
-  }
-
-  .capa__numero {
-    margin-bottom: 0.5rem;
-  }
-
-  .topo--capa {
-    clip-path: ellipse(260% 100% at 50% 0);
-  }
-}
-
-/* Troca do numeral ao sortear: o único movimento do site. */
-@keyframes sobe {
-  from {
-    transform: translateY(0.35em);
-    opacity: 0;
-  }
-}
-
-.capa__numero.trocou span {
-  animation: sobe 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.capa__numero.trocou span:nth-child(2) {
-  animation-delay: 0.05s;
-}
-
-.capa__numero.trocou span:nth-child(3) {
-  animation-delay: 0.1s;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .capa__numero.trocou span {
-    animation: none;
-  }
-}
-
-/* ---------- Apresentação ---------- */
-
-.apresentacao {
-  padding-block: clamp(1.5rem, 4vw, 2.5rem) 0.5rem;
-}
-
-.apresentacao p {
-  max-width: 44rem;
+.categorias__grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0 clamp(1.5rem, 3vw, 2.5rem);
   margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categoria {
+  padding: 1.1rem 0 1.4rem;
+  border-bottom: 1px solid var(--nevoa);
+}
+
+.categoria__nome {
   font-family: var(--serif);
   font-size: var(--t2);
-  font-variation-settings: 'opsz' 28;
-  line-height: 1.35;
+  font-weight: 600;
+  font-variation-settings: 'opsz' 36;
+  line-height: 1.1;
+  color: var(--ceu);
+  text-decoration: none;
 }
 
-.apresentacao a {
-  color: inherit;
+.categoria__nome:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.categoria__total {
+  margin: 0.2rem 0 0.6rem;
+  color: var(--tinta-suave);
+  font-size: var(--t-1);
+}
+
+.categoria__itens {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--t-1);
+  line-height: 1.4;
+}
+
+.categoria__itens li + li {
+  margin-top: 0.35rem;
+}
+
+.categoria__itens a {
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.categoria__itens a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Últimas notícias (página inicial) ---------- */
+
+.ultimas {
+  padding-block: clamp(2rem, 5vw, 3rem) 4rem;
+}
+
+.ultimas__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ultimas__lista li {
+  border-bottom: 1px solid var(--nevoa);
+}
+
+.ultimas__lista a {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  max-width: 52rem;
+  padding: 1rem 0;
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.ultimas__t {
+  display: block;
+  font-family: var(--serif);
+  font-size: var(--t1);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.ultimas__lista a:hover .ultimas__t {
+  text-decoration: underline;
+  text-decoration-color: var(--ceu);
+}
+
+.ultimas__r {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--tinta-suave);
+  font-size: var(--t-1);
+}
+
+.ultimas__todas {
+  margin: 1.5rem 0 0;
+  font-weight: 600;
 }
 
 /* ---------- Índice ---------- */

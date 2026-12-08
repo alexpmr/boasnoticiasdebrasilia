@@ -9,7 +9,6 @@ export default defineConfig({
   integrations: [sitemap()],
   // Endereços do site antigo que não têm mais página própria.
   redirects: {
-    '/indice/': '/',
     '/fotos/': '/',
     '/sobre-o-autor/': '/o-site/',
     '/introducao/': '/o-site/',

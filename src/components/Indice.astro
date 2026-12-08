@@ -13,8 +13,6 @@ interface Props {
 }
 
 const { noticias, titulo, categoria, sub } = Astro.props;
-// Na página de categoria o índice é o conteúdo principal e leva o h1.
-const Titulo = categoria ? 'h1' : 'h2';
 
 // Contagem por categoria (sempre sobre a coletânea inteira).
 const todas = await noticiasOrdenadas();
@@ -25,10 +23,10 @@ const filtros = Object.entries(categorias)
   .sort((a, b) => (a[0] === 'uncategorized' ? 1 : b[0] === 'uncategorized' ? -1 : a[1].localeCompare(b[1], 'pt-BR')));
 ---
 
-<section class:list={['indice miolo', { 'indice--pagina': categoria }]} aria-labelledby="indice-titulo">
+<section class="indice indice--pagina miolo" aria-labelledby="indice-titulo">
   <div class="indice__cabeca">
     <div>
-      <Titulo id="indice-titulo">{titulo}</Titulo>
+      <h1 id="indice-titulo">{titulo}</h1>
       {sub && <p class="pagina__sub">{sub}</p>}
     </div>
     <div class="busca" role="search">
@@ -40,7 +38,7 @@ const filtros = Object.entries(categorias)
   <nav aria-label="Categorias">
     <ul class="filtros">
       <li>
-        <a class="filtro" href="/#indice-titulo" aria-current={categoria ? undefined : 'page'}>
+        <a class="filtro" href="/indice/" aria-current={categoria ? undefined : 'page'}>
           Todas <small>{todas.length}</small>
         </a>
       </li>
