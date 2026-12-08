@@ -28,6 +28,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Preparar fotografias temáticas licenciadas
+        if: >-
+          github.ref == 'refs/heads/main' &&
+          (github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Publicar site: ')))
+        run: node scripts/fotos-editoriais.mjs
       - run: npm run build
 
       - name: Gravar o site pronto no branch site

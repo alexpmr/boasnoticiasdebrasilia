@@ -42,7 +42,7 @@ const { titulo, categorias, publicado } = noticia.data;
       }
     </header>
 
-    {!imagemDoMarkdown(noticia.body) && <div class="noticia__capa"><CapaNoticia noticia={noticia} destaque /></div>}
+    {!imagemDoMarkdown(noticia.body) && <div class="noticia__capa"><CapaNoticia noticia={noticia} destaque artigo /></div>}
 
     <div class="texto">
       <Content />

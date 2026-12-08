@@ -2,6 +2,9 @@
 import Base from '../layouts/Base.astro';
 import IconeCategoria from '../components/IconeCategoria.astro';
 import CapaNoticia from '../components/CapaNoticia.astro';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
+const monumentos = (fotos.hero as Record<string, FotoTematica>);
 import { categorias, nomeCategoria } from '../data/categorias';
 import { dataHora, noticiasRecentes, resumo } from '../data/noticias';
 
@@ -13,7 +16,7 @@ const porCategoria = Object.entries(categorias)
   .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 ---
 <Base capa>
-  <div class="capa capa--editorial" slot="capa">
+  <div class="capa capa--editorial capa--panoramica" slot="capa">
     <div class="capa__texto">
       <p class="capa__chapeu"><span></span> Brasília · Distrito Federal</p>
       <h1 class="capa__titulo">O lado bom de Brasília.</h1>
@@ -25,24 +28,26 @@ const porCategoria = Object.entries(categorias)
       </form>
       <div class="capa__acervo"><strong>{noticias.length}</strong> notícias no acervo <span aria-hidden="true">·</span> <strong>{porCategoria.length}</strong> categorias</div>
     </div>
-    <figure class="capa__paisagem capa__paisagem--fotos">
-      <div class="capa__fotos">
-        <div class="capa__foto capa__foto--ponte">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Brasilia_JK_bridge_1.jpg" alt="Ponte JK e seus arcos sobre o Lago Paranoá" width="1000" height="750" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" />
-          <span aria-hidden="true">Ponte JK</span>
-        </div>
-        <div class="capa__foto capa__foto--candangos">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Os_Candangos.jpg" alt="Monumento Os Candangos, de Bruno Giorgi, diante do Palácio do Planalto na Praça dos Três Poderes" width="2464" height="1632" decoding="async" referrerpolicy="no-referrer" />
-          <span aria-hidden="true">Os Candangos</span>
-        </div>
+    <div class="capa__panorama" aria-hidden="true">
+      <div class="capa__painel capa__painel--congresso">
+        {monumentos.congresso && <img src={monumentos.congresso.src} alt="" width={monumentos.congresso.largura} height={monumentos.congresso.altura} fetchpriority="high" />}
       </div>
-      <figcaption>
-        Fotos: <a href="https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg">Eric Gaba (Sting)</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>
-        <span aria-hidden="true"> | </span>
-        <a href="https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg">José Cruz/Agência Brasil</a> · <a href="https://creativecommons.org/licenses/by/3.0/br/">CC BY 3.0 BR</a>
-        <span> · Enquadramento adaptado</span>
-      </figcaption>
-    </figure>
+      <div class="capa__painel capa__painel--candangos">
+        <img src={monumentos.candangos?.src ?? 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Os_Candangos.jpg'} alt="" width={monumentos.candangos?.largura ?? 2464} height={monumentos.candangos?.altura ?? 1632} />
+      </div>
+      <div class="capa__painel capa__painel--ponte">
+        <img src={monumentos.ponte?.src ?? 'https://upload.wikimedia.org/wikipedia/commons/2/27/Brasilia_JK_bridge_1.jpg'} alt="" width={monumentos.ponte?.largura ?? 1000} height={monumentos.ponte?.altura ?? 750} />
+      </div>
+    </div>
+    <details class="capa__creditos">
+      <summary>Créditos das imagens</summary>
+      <div>
+        {Object.values(monumentos).map((foto) => <p><a href={foto.fonte}>{foto.alt} — {foto.credito}</a> · <a href={foto.licencaUrl}>{foto.licenca}</a></p>)}
+        {!monumentos.ponte && <p><a href="https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg">Ponte JK — Eric Gaba (Sting)</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></p>}
+        {!monumentos.candangos && <p><a href="https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg">Os Candangos — José Cruz/Agência Brasil</a> · <a href="https://creativecommons.org/licenses/by/3.0/br/">CC BY 3.0 BR</a></p>}
+        <p>Montagem editorial; enquadramentos adaptados.</p>
+      </div>
+    </details>
   </div>
   <section class="categorias miolo" aria-labelledby="categorias-titulo">
     <div class="editorial-section-head">
