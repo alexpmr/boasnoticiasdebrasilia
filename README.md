@@ -44,8 +44,8 @@ As categorias disponíveis estão em `src/data/categorias.ts`.
 
 ## Publicação (Hostinger)
 
-Trabalhe e faça commits à vontade: cada push só compila o site, para avisar de erros. O site
-no ar só muda quando você publica:
+Trabalhe e faça commits à vontade: pushes comuns só compilam o site, para avisar de erros. O site
+no ar só muda quando você publica. Alternativamente, um commit explícito na `main` cuja mensagem comece com `Publicar site: ` também aciona a publicação após build bem-sucedido.
 
 1. No GitHub, abra **Actions → Publicar site**.
 2. Clique em **Run workflow**, escolha a branch `main` e confirme.
