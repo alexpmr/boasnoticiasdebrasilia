@@ -1,67 +1,75 @@
 ---
 import Base from '../layouts/Base.astro';
-import { categorias } from '../data/categorias';
+import IconeCategoria from '../components/IconeCategoria.astro';
+import CapaNoticia from '../components/CapaNoticia.astro';
+import { categorias, nomeCategoria } from '../data/categorias';
 import { noticiasRecentes, resumo } from '../data/noticias';
 
 const noticias = await noticiasRecentes();
 const ultimas = noticias.slice(0, 5);
-
 const porCategoria = Object.entries(categorias)
-  .map(([slug, nome]) => ({
-    slug,
-    nome,
-    total: noticias.filter((n) => n.data.categorias.includes(slug)).length,
-  }))
+  .map(([slug, nome]) => ({ slug, nome, total: noticias.filter((n) => n.data.categorias.includes(slug)).length }))
   .filter((c) => c.total > 0)
   .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 ---
-
 <Base capa>
-  <div class="capa" slot="capa">
+  <div class="capa capa--editorial" slot="capa">
     <div class="capa__texto">
-      <h1 class="capa__titulo">Boas notícias e curiosidades sobre Brasília</h1>
-      <p class="capa__resumo">
-        Divulgadas pelos jornais da cidade, sem conotação política. Reunidas por Charles Rodrigues.
-      </p>
+      <p class="capa__chapeu"><span></span> Brasília · Distrito Federal</p>
+      <h1 class="capa__titulo">O lado bom de Brasília.</h1>
+      <p class="capa__resumo">Boas notícias e curiosidades divulgadas pelos jornais da cidade, sem conotação política. Reunidas por Charles Rodrigues.</p>
+      <form class="capa__busca" action="/indice/" method="get" role="search">
+        <label class="visualmente-oculto" for="q">Buscar nas notícias</label>
+        <input id="q" name="q" type="search" placeholder="Buscar na coletânea" />
+        <button class="botao" type="submit">Buscar</button>
+      </form>
+      <div class="capa__acervo"><strong>{noticias.length}</strong> notícias no acervo <span aria-hidden="true">·</span> <strong>{porCategoria.length}</strong> categorias</div>
     </div>
-    <form class="capa__busca" action="/indice/" method="get" role="search">
-      <label class="visualmente-oculto" for="q">Buscar nas notícias</label>
-      <input id="q" name="q" type="search" placeholder="Buscar nas notícias" />
-      <button class="botao" type="submit">Buscar</button>
-    </form>
+    <figure class="capa__paisagem">
+      <img src="/media/brasilia-editorial.svg" alt="Ilustração do Congresso Nacional, da Catedral de Brasília e de um ipê-amarelo à beira do lago" width="1200" height="680" fetchpriority="high" />
+      <figcaption>Brasília em traços · Ilustração editorial</figcaption>
+    </figure>
   </div>
-
+  <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
+    <div class="editorial-section-head">
+      <div><p class="editorial-kicker">Da nossa coletânea</p><h2 id="ultimas-titulo">Últimas notícias</h2></div>
+      <a href="/indice/">Explorar todo o acervo <span aria-hidden="true">→</span></a>
+    </div>
+    <ul class="ultimas__lista">
+      {ultimas.map((n, i) => (
+        <li class:list={['editorial-card', { 'editorial-card--destaque': i === 0 }]}>
+          <a href={`/${n.id}/`}>
+            <CapaNoticia noticia={n} destaque={i === 0} />
+            <div class="editorial-card__texto">
+              <span class="editorial-kicker">{n.data.categorias[0] ? nomeCategoria(n.data.categorias[0]) : 'Brasília'}</span>
+              <h3 class="ultimas__t">{n.data.titulo}</h3>
+              <span class="ultimas__r">{resumo(n.body, i === 0 ? 220 : 110)}</span>
+              <span class="editorial-card__ler">Ler notícia <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="ultimas__todas"><a class="botao" href="/indice/">Ver todas as {noticias.length} notícias</a></p>
+  </section>
   <section class="categorias miolo" aria-labelledby="categorias-titulo">
-    <h2 id="categorias-titulo">Categorias</h2>
+    <div class="editorial-section-head">
+      <div><p class="editorial-kicker">Descubra por assunto</p><h2 id="categorias-titulo">Categorias</h2></div>
+    </div>
     <ul class="categorias__lista">
-      {
-        porCategoria.map((c) => (
-          <li>
-            <a href={`/category/${c.slug}/`}>
-              {c.nome} <span class="categorias__total">({c.total})</span>
-            </a>
-          </li>
-        ))
-      }
+      {porCategoria.map((c) => (
+        <li><a href={`/category/${c.slug}/`}>
+          <span class="categorias__icone" data-categoria={c.slug}><IconeCategoria categoria={c.slug} /></span>
+          <span class="categorias__descricao">{c.nome}<span class="categorias__total">{c.total} {c.total === 1 ? 'notícia' : 'notícias'}</span></span>
+          <span class="categorias__seta" aria-hidden="true">→</span>
+        </a></li>
+      ))}
     </ul>
   </section>
-
-  <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
-    <h2 id="ultimas-titulo">Últimas notícias</h2>
-    <ul class="ultimas__lista">
-      {
-        ultimas.map((n) => (
-          <li>
-            <a href={`/${n.id}/`}>
-              <strong class="ultimas__t">{n.data.titulo}</strong>
-              <span class="ultimas__r">{resumo(n.body, 150)}</span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-    <p class="ultimas__todas">
-      <a href="/indice/">Ver todas as {noticias.length} notícias</a>
-    </p>
+  <section class="editorial-memoria miolo" aria-labelledby="memoria-titulo">
+    <div class="editorial-memoria__box">
+      <div><p class="editorial-kicker">História e memória</p><h2 id="memoria-titulo">Uma coletânea para preservar o lado bom da cidade.</h2><p>Conheça a história do site e o trabalho de seleção de Charles Rodrigues.</p></div>
+      <a class="botao" href="/o-site/">Sobre a coletânea</a>
+    </div>
   </section>
 </Base>

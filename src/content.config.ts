@@ -14,6 +14,14 @@ const noticias = defineCollection({
     categorias: z.array(z.string()).default([]),
     publicado: z.coerce.date(),
     wpId: z.number().optional(),
+    // Fotos somente quando houver autorização e crédito editorial.
+    imagem: z.object({
+      src: z.string().regex(/^\/media\/noticias\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.(webp|jpg|jpeg|png|avif)$/i),
+      alt: z.string().min(1),
+      credito: z.string().min(1),
+      largura: z.number().int().positive(),
+      altura: z.number().int().positive(),
+    }).optional(),
   }),
 });
 

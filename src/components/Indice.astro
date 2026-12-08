@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { categorias } from '../data/categorias';
+import IconeCategoria from './IconeCategoria.astro';
 import { noticiasRecentes } from '../data/noticias';
 
 interface Props {
@@ -61,7 +62,8 @@ const filtros = Object.entries(categorias)
       noticias.map((n) => (
         <li data-id={n.id}>
           <a href={`/${n.id}/`}>
-            {n.data.titulo}
+            <span class="lista__icone" data-categoria={n.data.categorias[0]}><IconeCategoria categoria={n.data.categorias[0]} /></span>
+            <span class="lista__t">{n.data.titulo}</span>
           </a>
         </li>
       ))

@@ -1,0 +1,29 @@
+---
+import IconeCategoria from './IconeCategoria.astro';
+import type { CollectionEntry } from 'astro:content';
+import { nomeCategoria } from '../data/categorias';
+interface Props {
+  noticia: CollectionEntry<'noticias'>;
+  destaque?: boolean;
+}
+const { noticia, destaque = false } = Astro.props;
+const categoria = noticia.data.categorias[0] ?? 'geral';
+const imagem = noticia.data.imagem;
+---
+<figure class="editorial-cover">
+  {imagem ? (
+    <>
+      <img class="editorial-cover__foto" src={imagem.src} alt={imagem.alt} width={imagem.largura} height={imagem.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">Foto: {imagem.credito}</figcaption>
+    </>
+  ) : (
+    <>
+    <div class="editorial-cover__arte" data-categoria={categoria}>
+      <div class="editorial-cover__orbita" aria-hidden="true"></div>
+      <IconeCategoria categoria={categoria} />
+      <span class="editorial-cover__selo">{categoria === 'geral' ? 'Brasília' : nomeCategoria(categoria)}</span>
+    </div>
+    <figcaption class="editorial-cover__credito editorial-cover__credito--arte">Ilustração temática</figcaption>
+    </>
+  )}
+</figure>

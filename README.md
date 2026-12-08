@@ -67,3 +67,18 @@ Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pron
 
 `public/.htaccess` configura o servidor: página 404, HTTPS sem `www`, redirecionamentos 301
 dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
+
+## Imagens editoriais
+
+A capa de Brasília e os ícones temáticos são ilustrações vetoriais locais. As notícias sem foto usam uma ilustração identificada, sem sugerir que seja registro fotográfico do fato. Para uma fotografia real, obtenha permissão/licença, armazene o arquivo otimizado em `public/media/noticias/` e acrescente ao frontmatter da notícia:
+
+```yaml
+imagem:
+  src: /media/noticias/exemplo.webp
+  alt: "Descrição objetiva do conteúdo da foto"
+  credito: "Nome do fotógrafo / fonte e licença"
+  largura: 1200
+  altura: 675
+```
+
+Use as dimensões reais e mantenha o crédito e as condições da licença. Não copie imagens de jornais ou use fotografias genéricas como se retratassem a notícia.
