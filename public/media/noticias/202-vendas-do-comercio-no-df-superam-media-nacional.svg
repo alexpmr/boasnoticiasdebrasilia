@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração: sacola de compras e gráfico de barras em alta</title>
+  <rect width="1200" height="675" fill="#f6f8f7"/>
+  <line x1="140" y1="560" x2="1060" y2="560" stroke="#14223f" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#1e4fa0">
+    <rect x="560" y="430" width="80" height="130" rx="8"/>
+    <rect x="680" y="370" width="80" height="190" rx="8"/>
+    <rect x="800" y="290" width="80" height="270" rx="8"/>
+    <rect x="920" y="200" width="80" height="360" rx="8" fill="#f2c12e"/>
+  </g>
+  <polyline points="560,380 700,320 820,240 960,150" fill="none" stroke="#14223f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M930 140 L985 140 L970 190Z" fill="#14223f" transform="rotate(-25 960 150)"/>
+  <g transform="translate(320 400)">
+    <path d="M-120 -90 H120 L100 160 H-100Z" fill="#f2c12e"/>
+    <path d="M-60 -90 V-130 a60 60 0 0 1 120 0 V-90" fill="none" stroke="#14223f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M0 80 C-55 45 -60 5 -32 -3 C-16 -8 -6 2 0 12 C6 2 16 -8 32 -3 C60 5 55 45 0 80Z" fill="#1e4fa0"/>
+  </g>
+</svg>
