@@ -345,6 +345,20 @@ h3 {
   font-size: var(--t-1);
 }
 
+.ultimas__d,
+.noticia__data {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--tinta-suave);
+  font-size: var(--t-1);
+  font-variant-numeric: tabular-nums;
+}
+
+.noticia__data {
+  max-width: var(--leitura);
+  margin-top: 1.5rem;
+}
+
 .ultimas__todas {
   margin: 1.5rem 0 0;
   font-weight: 600;

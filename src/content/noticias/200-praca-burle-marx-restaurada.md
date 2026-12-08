@@ -2,7 +2,7 @@
 numero: 200
 titulo: "Praça Burle Marx volta a ter jardins, fonte e espelhos-d'água"
 categorias: [cultura, urbanismo]
-publicado: 2026-12-08
+publicado: 2026-12-08T17:55:00-03:00
 ---
 ![Skatista salta diante da fonte restaurada da Praça Burle Marx, no Setor Bancário Sul](/media/noticias/200-praca-burle-marx-restaurada.jpg)
 _Foto: George Gianni/Agência Brasília (CC BY 4.0)_

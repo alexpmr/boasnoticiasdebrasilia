@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { categorias } from '../data/categorias';
-import { noticiasRecentes, resumo } from '../data/noticias';
+import { dataHora, noticiasRecentes, resumo } from '../data/noticias';
 
 const noticias = await noticiasRecentes();
 const ultimas = noticias.slice(0, 5);
@@ -55,6 +55,9 @@ const porCategoria = Object.entries(categorias)
             <a href={`/${n.id}/`}>
               <strong class="ultimas__t">{n.data.titulo}</strong>
               <span class="ultimas__r">{resumo(n.body, 150)}</span>
+              <time class="ultimas__d" datetime={n.data.publicado.toISOString()}>
+                {dataHora(n.data.publicado)}
+              </time>
             </a>
           </li>
         ))

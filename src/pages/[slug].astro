@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { nomeCategoria } from '../data/categorias';
-import { noticiasRecentes, resumo } from '../data/noticias';
+import { dataHora, noticiasRecentes, resumo } from '../data/noticias';
 
 export async function getStaticPaths() {
   const noticias = await noticiasRecentes();
@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 
 const { noticia, principal, relacionadas } = Astro.props;
 const { Content } = await render(noticia);
-const { titulo, categorias } = noticia.data;
+const { titulo, categorias, publicado } = noticia.data;
 ---
 
 <Base title={titulo} description={resumo(noticia.body, 160)}>
@@ -42,6 +42,10 @@ const { titulo, categorias } = noticia.data;
     <div class="texto">
       <Content />
     </div>
+
+    <p class="noticia__data">
+      Publicado em <time datetime={publicado.toISOString()}>{dataHora(publicado)}</time>
+    </p>
 
     {
       relacionadas.length > 0 && (
