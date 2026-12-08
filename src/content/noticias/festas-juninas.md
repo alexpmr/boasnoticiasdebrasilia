@@ -9,7 +9,7 @@ wpId: 588
 
 # Festas Juninas que acontecerão na cidade
 
-Sugestões para a lista? Enviem para **[contato@boasnoticiasdebrasilia.com.br](mailto:contato@boasnoticiasdebrasilia.com.br)**
+Sugestões para a lista? Enviem para **[alexpmr@gmail.com](mailto:alexpmr@gmail.com)**
 
 ## Maio
 

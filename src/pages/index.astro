@@ -19,7 +19,7 @@ const digitos = String(destaque.data.numero).split('');
       <h1 class="capa__titulo">
         <a href={`/${destaque.id}/`} id="capa-link">{destaque.data.titulo}</a>
       </h1>
-      <p class="capa__resumo" id="capa-resumo">{resumo(destaque.body)}</p>
+      <p class="capa__resumo" id="capa-resumo">{resumo(destaque.body, 160)}</p>
       <div class="capa__acoes">
         <a class="botao" href={`/${destaque.id}/`} id="capa-ler">Ler a notícia</a>
         <button class="botao botao--contorno" type="button" id="sortear">Sortear outra notícia</button>
@@ -47,7 +47,7 @@ const digitos = String(destaque.data.numero).split('');
   const resumo = document.querySelector<HTMLElement>('#capa-resumo')!;
 
   let dados: Item[] | null = null;
-  const corta = (t: string, limite = 220) =>
+  const corta = (t: string, limite = 160) =>
     t.length <= limite ? t : t.slice(0, t.lastIndexOf(' ', limite)).replace(/[,;:.–-]+$/, '') + '…';
 
   botao.addEventListener('click', async () => {

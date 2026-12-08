@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { EMAIL } from '../data/noticias';
+import { CONTATO, EMAIL } from '../data/noticias';
 ---
 
 <Base title="Contato" description="Envie uma boa notícia de Brasília para a coletânea.">
@@ -13,7 +13,10 @@ import { EMAIL } from '../data/noticias';
         que chegam.
       </p>
       <p>Sugestões, correções e comentários também são bem-vindos.</p>
-      <a class="email-grande" href={`mailto:${EMAIL}?subject=Boa%20notícia%20de%20Brasília`}>{EMAIL}</a>
+      <p class="contato">
+        <span class="contato__nome">{CONTATO}</span>
+        <a class="email-grande" href={`mailto:${EMAIL}?subject=Boa%20notícia%20de%20Brasília`}>{EMAIL}</a>
+      </p>
     </div>
   </section>
 </Base>

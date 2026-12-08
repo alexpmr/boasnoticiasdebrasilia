@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 
-export const EMAIL = 'contato@boasnoticiasdebrasilia.com.br';
+export const CONTATO = 'Alex Rodrigues';
+export const EMAIL = 'alexpmr@gmail.com';
 
 /** Todas as notícias, na ordem da coletânea. */
 export async function noticiasOrdenadas() {
