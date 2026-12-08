@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import CapaNoticia from '../components/CapaNoticia.astro';
+import IconeCategoria from '../components/IconeCategoria.astro';
 import { imagemDoMarkdown } from '../data/imagens';
 import { nomeCategoria } from '../data/categorias';
 import { noticiasRecentes, resumo } from '../data/noticias';
@@ -25,14 +26,14 @@ const { titulo, categorias } = noticia.data;
 <Base title={titulo} description={resumo(noticia.body, 160)}>
   <article class="noticia miolo">
     <header class="noticia__cabeca">
-      <h1 class="noticia__titulo">{titulo}</h1>
+      <h1 class="noticia__titulo titulo-com-icone"><span class="titulo-com-icone__marca" data-categoria={principal}><IconeCategoria categoria={principal} /></span><span>{titulo}</span></h1>
       {
         categorias.length > 0 && (
           <ul class="noticia__cats" aria-label="Categorias">
             {categorias.map((c) => (
               <li>
                 <a class="filtro" href={`/category/${c}/`}>
-                  {nomeCategoria(c)}
+                  <IconeCategoria categoria={c} />{nomeCategoria(c)}
                 </a>
               </li>
             ))}

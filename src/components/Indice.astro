@@ -27,7 +27,7 @@ const filtros = Object.entries(categorias)
 <section class="indice indice--pagina miolo" aria-labelledby="indice-titulo">
   <div class="indice__cabeca">
     <div>
-      <h1 id="indice-titulo">{titulo}</h1>
+      <h1 id="indice-titulo" class="titulo-com-icone">{categoria && <span class="titulo-com-icone__marca" data-categoria={categoria}><IconeCategoria categoria={categoria} /></span>}<span>{titulo}</span></h1>
       {sub && <p class="pagina__sub">{sub}</p>}
     </div>
     <div class="busca" role="search">
@@ -47,7 +47,7 @@ const filtros = Object.entries(categorias)
         filtros.map(([slug, nome]) => (
           <li>
             <a class="filtro" href={`/category/${slug}/`} aria-current={categoria === slug ? 'page' : undefined}>
-              {nome} <small>{contagem.get(slug)}</small>
+              <IconeCategoria categoria={slug} />{nome} <small>{contagem.get(slug)}</small>
             </a>
           </li>
         ))

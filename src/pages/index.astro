@@ -25,11 +25,39 @@ const porCategoria = Object.entries(categorias)
       </form>
       <div class="capa__acervo"><strong>{noticias.length}</strong> notícias no acervo <span aria-hidden="true">·</span> <strong>{porCategoria.length}</strong> categorias</div>
     </div>
-    <figure class="capa__paisagem">
-      <img src="/media/brasilia-editorial.svg" alt="Ilustração do Congresso Nacional, da Catedral de Brasília e de um ipê-amarelo à beira do lago" width="1200" height="680" fetchpriority="high" />
-      <figcaption>Brasília em traços · Ilustração editorial</figcaption>
+    <figure class="capa__paisagem capa__paisagem--fotos">
+      <div class="capa__fotos">
+        <div class="capa__foto capa__foto--ponte">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Brasilia_JK_bridge_1.jpg" alt="Ponte JK e seus arcos sobre o Lago Paranoá" width="1000" height="750" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" />
+          <span aria-hidden="true">Ponte JK</span>
+        </div>
+        <div class="capa__foto capa__foto--candangos">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Os_Candangos.jpg" alt="Monumento Os Candangos, de Bruno Giorgi, diante do Palácio do Planalto na Praça dos Três Poderes" width="2464" height="1632" decoding="async" referrerpolicy="no-referrer" />
+          <span aria-hidden="true">Os Candangos</span>
+        </div>
+      </div>
+      <figcaption>
+        Fotos: <a href="https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg">Eric Gaba (Sting)</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg">José Cruz/Agência Brasil</a> · <a href="https://creativecommons.org/licenses/by/3.0/br/">CC BY 3.0 BR</a>
+        <span> · Enquadramento adaptado</span>
+      </figcaption>
     </figure>
   </div>
+  <section class="categorias miolo" aria-labelledby="categorias-titulo">
+    <div class="editorial-section-head">
+      <div><p class="editorial-kicker">Descubra por assunto</p><h2 id="categorias-titulo">Categorias</h2></div>
+    </div>
+    <ul class="categorias__lista">
+      {porCategoria.map((c) => (
+        <li><a href={`/category/${c.slug}/`}>
+          <span class="categorias__icone" data-categoria={c.slug}><IconeCategoria categoria={c.slug} /></span>
+          <span class="categorias__descricao"><span class="categorias__nome">{c.nome}</span><span class="categorias__total">{c.total} {c.total === 1 ? 'notícia' : 'notícias'}</span></span>
+          <span class="categorias__seta" aria-hidden="true">→</span>
+        </a></li>
+      ))}
+    </ul>
+  </section>
   <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
     <div class="editorial-section-head">
       <div><p class="editorial-kicker">Da nossa coletânea</p><h2 id="ultimas-titulo">Últimas notícias</h2></div>
@@ -42,7 +70,7 @@ const porCategoria = Object.entries(categorias)
             <CapaNoticia noticia={n} destaque={i === 0} />
             <div class="editorial-card__texto">
               <span class="editorial-kicker">{n.data.categorias[0] ? nomeCategoria(n.data.categorias[0]) : 'Brasília'}</span>
-              <h3 class="ultimas__t">{n.data.titulo}</h3>
+              <h3 class="ultimas__t titulo-com-icone"><span class="titulo-com-icone__marca" data-categoria={n.data.categorias[0]}><IconeCategoria categoria={n.data.categorias[0]} /></span><span>{n.data.titulo}</span></h3>
               <span class="ultimas__r">{resumo(n.body, i === 0 ? 220 : 110)}</span>
               <span class="editorial-card__ler">Ler notícia <span aria-hidden="true">→</span></span>
             </div>
@@ -51,20 +79,6 @@ const porCategoria = Object.entries(categorias)
       ))}
     </ul>
     <p class="ultimas__todas"><a class="botao" href="/indice/">Ver todas as {noticias.length} notícias</a></p>
-  </section>
-  <section class="categorias miolo" aria-labelledby="categorias-titulo">
-    <div class="editorial-section-head">
-      <div><p class="editorial-kicker">Descubra por assunto</p><h2 id="categorias-titulo">Categorias</h2></div>
-    </div>
-    <ul class="categorias__lista">
-      {porCategoria.map((c) => (
-        <li><a href={`/category/${c.slug}/`}>
-          <span class="categorias__icone" data-categoria={c.slug}><IconeCategoria categoria={c.slug} /></span>
-          <span class="categorias__descricao">{c.nome}<span class="categorias__total">{c.total} {c.total === 1 ? 'notícia' : 'notícias'}</span></span>
-          <span class="categorias__seta" aria-hidden="true">→</span>
-        </a></li>
-      ))}
-    </ul>
   </section>
   <section class="editorial-memoria miolo" aria-labelledby="memoria-titulo">
     <div class="editorial-memoria__box">

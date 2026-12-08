@@ -70,7 +70,7 @@ dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
 
 ## Imagens editoriais
 
-A capa de Brasília e os ícones temáticos são ilustrações vetoriais locais. As notícias sem foto usam uma ilustração identificada, sem sugerir que seja registro fotográfico do fato. Para uma fotografia real, obtenha permissão/licença, armazene o arquivo otimizado em `public/media/noticias/` e acrescente ao frontmatter da notícia:
+O banner usa fotografias licenciadas do Wikimedia Commons, com créditos e links de licença visíveis. Os ícones temáticos são ilustrações vetoriais locais. As notícias sem foto usam uma ilustração identificada, sem sugerir que seja registro fotográfico do fato. Para uma fotografia real, obtenha permissão/licença, armazene o arquivo otimizado em `public/media/noticias/` e acrescente ao frontmatter da notícia:
 
 ```yaml
 imagem:
@@ -84,3 +84,10 @@ imagem:
 Use as dimensões reais e mantenha o crédito e as condições da licença. Não copie imagens de jornais ou use fotografias genéricas como se retratassem a notícia.
 
 Imagens locais com crédito explícito no início do Markdown também são reaproveitadas automaticamente na página inicial, sem duplicação na notícia.
+
+### Fotografias da capa
+
+- Ponte JK: [Eric Gaba (Sting)](https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).
+- Os Candangos: [José Cruz/Agência Brasil](https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg), [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/).
+
+As fotos são exibidas com recorte visual CSS e carregadas da Wikimedia Commons. A arte vetorial local permanece como fundo de reserva. Para independência de serviços externos, baixar os originais licenciados em `public/media/` e atualizar os caminhos na página inicial.
