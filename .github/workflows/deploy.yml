@@ -1,22 +1,22 @@
-name: Publicar site
+name: Publicar no Hostinger
 
+# Push e pull request só compilam o site (para avisar de erros).
+# A publicação no Hostinger é manual: Actions > Publicar no Hostinger >
+# Run workflow, escolhendo a branch (normalmente main).
 on:
   push:
-    branches: [main]
   pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,18 +26,24 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main'
-        with:
-          path: dist
 
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Enviar para o Hostinger
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SSHPASS: ${{ secrets.HOSTINGER_SFTP_PASSWORD }}
+          HOST: ${{ secrets.HOSTINGER_SFTP_SERVER }}
+          USER: ${{ secrets.HOSTINGER_SFTP_USERNAME }}
+          PORT: ${{ secrets.HOSTINGER_SFTP_PORT || '65002' }}
+          # Caminho relativo à pasta da conta no Hostinger.
+          DESTINO: domains/boasnoticiasdebrasilia.com.br/public_html/
+        run: |
+          if [ -z "$SSHPASS" ] || [ -z "$HOST" ] || [ -z "$USER" ]; then
+            echo "::error::Cadastre os segredos HOSTINGER_SFTP_SERVER, HOSTINGER_SFTP_USERNAME e HOSTINGER_SFTP_PASSWORD em Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          sudo apt-get install -y -qq sshpass > /dev/null
+          # --delete remove do servidor o que saiu do site; .well-known
+          # (certificado SSL) é preservado.
+          sshpass -e rsync -rlz --checksum --delete --exclude '.well-known/' \
+            -e "ssh -p $PORT -o StrictHostKeyChecking=accept-new" \
+            dist/ "$USER@$HOST:$DESTINO"
