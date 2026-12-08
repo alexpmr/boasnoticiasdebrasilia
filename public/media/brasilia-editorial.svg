@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+<title>Ilustração autoral inspirada na arquitetura de Brasília</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#315f9c"/><stop offset="1" stop-color="#c6e4f0"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#407ea1"/><stop offset="1" stop-color="#163d69"/></linearGradient>
+<linearGradient id="ground" x2="0" y2="1"><stop stop-color="#b9c7a0"/><stop offset="1" stop-color="#587c63"/></linearGradient>
+<pattern id="windows" width="15" height="13" patternUnits="userSpaceOnUse"><rect width="15" height="13" fill="#d6e4e5"/><rect x="3" y="2" width="9" height="8" fill="#698da2"/></pattern>
+</defs>
+<rect width="1200" height="680" fill="url(#sky)"/>
+<circle cx="955" cy="145" r="88" fill="#f7d36a"/>
+<g fill="#fff" opacity=".22"><path d="M0 135Q110 110 180 137T410 137Q270 150 0 150Z"/><path d="M470 75Q550 48 680 78T900 80L900 92H470Z"/></g>
+<path d="M0 394Q200 350 370 395T715 384T1200 375V535H0Z" fill="#91af92"/>
+<path d="M0 432Q200 408 380 431T700 426T1200 407V550H0Z" fill="url(#ground)"/>
+<path d="M0 532Q260 502 512 536T1200 493V680H0Z" fill="url(#lake)"/>
+<g stroke="#b0d4dd" stroke-width="3" opacity=".45" fill="none"><path d="M75 574h260m-120 36h280m420-64h190m-250 88h220M530 581h220M30 653h190"/></g>
+<!-- Congresso: torres e cúpulas, em interpretação gráfica -->
+<g transform="translate(360 198)">
+<path d="M-130 249H420L478 275H-190Z" fill="#d1d9d6"/>
+<rect x="-170" y="275" width="626" height="12" fill="#f7f7ee"/>
+<rect x="57" y="15" width="68" height="233" rx="2" fill="#f9f5e8"/>
+<rect x="139" y="0" width="68" height="248" rx="2" fill="#f9f5e8"/>
+<rect x="67" y="25" width="48" height="215" fill="url(#windows)"/>
+<rect x="149" y="10" width="48" height="230" fill="url(#windows)"/>
+<path d="M-147 249Q-133 177-55 177T36 249Z" fill="#fffdf3"/>
+<path d="M241 190H424Q414 252 332 252T241 190Z" fill="#fffdf3"/>
+<ellipse cx="332" cy="190" rx="91" ry="9" fill="#d6e2de"/>
+</g>
+<!-- Catedral: arcos estilizados -->
+<g transform="translate(915 360)" fill="none" stroke-linecap="round">
+<ellipse cy="96" rx="99" ry="11" fill="#466d62" stroke="none"/>
+<path d="M-84 90Q-43 34-72-82M-49 92Q-10 20-38-100M0 92Q24 15 0-112M49 92Q72 20 38-100M84 90Q111 34 72-82" stroke="#fff9e9" stroke-width="12"/>
+<path d="M-72-82Q0-42 72-82L84 90H-84Z" stroke="#b9e5ed" stroke-width="2" fill="#76b7c5" opacity=".42"/>
+<path d="M-84 90Q-43 34-72-82M-49 92Q-10 20-38-100M0 92Q24 15 0-112M49 92Q72 20 38-100M84 90Q111 34 72-82" stroke="#fff9e9" stroke-width="8"/>
+</g>
+<!-- Ipê-amarelo em primeiro plano -->
+<g transform="translate(137 350)">
+<path d="M0 207L9 90M5 160l-48-58m50 34l52-66" stroke="#4c4937" stroke-width="12" fill="none" stroke-linecap="round"/>
+<g fill="#f3c238"><circle cx="-45" cy="88" r="49"/><circle cx="8" cy="50" r="61"/><circle cx="64" cy="85" r="53"/><circle cx="0" cy="103" r="47"/><circle cx="44" cy="28" r="38"/></g>
+<g fill="#ffe39a"><circle cx="-56" cy="71" r="18"/><circle cx="-15" cy="26" r="21"/><circle cx="33" cy="68" r="22"/><circle cx="79" cy="74" r="17"/><circle cx="45" cy="19" r="13"/></g>
+</g>
+<path d="M0 570Q125 525 250 545T445 580L365 680H0Z" fill="#264e45"/>
+<path d="M1200 548Q1120 527 1030 551T890 606L950 680H1200Z" fill="#315d50"/>
+</svg>

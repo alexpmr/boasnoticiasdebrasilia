@@ -1,0 +1,790 @@
+{
+  "1-maior-indice-de-leitura-do-pais": {
+    "src": "/media/artes/1-maior-indice-de-leitura-do-pais.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "10-pacientes-atendidos-na-rede-de-saude-publica-vem-de-outros-estados": {
+    "src": "/media/artes/10-pacientes-atendidos-na-rede-de-saude-publica-vem-de-outros-estados.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "100-shoppings": {
+    "src": "/media/artes/100-shoppings.svg",
+    "alt": "Ilustração temática de comércio e empreendedorismo."
+  },
+  "101-celular-para-surdos": {
+    "src": "/media/artes/101-celular-para-surdos.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "102-o-melhor-lugar-para-se-viver-no-brasil": {
+    "src": "/media/artes/102-o-melhor-lugar-para-se-viver-no-brasil.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "103-borboletas": {
+    "src": "/media/artes/103-borboletas.svg",
+    "alt": "Ilustração temática de fauna e biodiversidade."
+  },
+  "104-brasiliense-e-o-mais-satisfeito": {
+    "src": "/media/artes/104-brasiliense-e-o-mais-satisfeito.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "105-doacao-voluntaria-de-sangue": {
+    "src": "/media/artes/105-doacao-voluntaria-de-sangue.svg",
+    "alt": "Ilustração temática de medicina e doação."
+  },
+  "106-acesso-do-brasiliense-ao-computador": {
+    "src": "/media/artes/106-acesso-do-brasiliense-ao-computador.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "107-brasilia-e-a-3a-maior-na-contribuicao-da-formacao-do-pib": {
+    "src": "/media/artes/107-brasilia-e-a-3a-maior-na-contribuicao-da-formacao-do-pib.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "108-oito-mil-escritores": {
+    "src": "/media/artes/108-oito-mil-escritores.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "109-a-forca-do-ensino-privado-em-brasilia": {
+    "src": "/media/artes/109-a-forca-do-ensino-privado-em-brasilia.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "11-criancas-internadas-recebem-aulas-nos-hospitais": {
+    "src": "/media/artes/11-criancas-internadas-recebem-aulas-nos-hospitais.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "110-mais-apoio-para-familias-de-desaparecidos": {
+    "src": "/media/artes/110-mais-apoio-para-familias-de-desaparecidos.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "111-a-capital-da-melhor-idade": {
+    "src": "/media/artes/111-a-capital-da-melhor-idade.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "112-brasilia-novo-polo-da-lutearia-nacional-instrumentos-musicais-aqui-fabricados-ganham-mercado": {
+    "src": "/media/artes/112-brasilia-novo-polo-da-lutearia-nacional-instrumentos-musicais-aqui-fabricados-ganham-mercado.svg",
+    "alt": "Ilustração temática de instrumentos e música."
+  },
+  "113-df-lidera-escolarizacao": {
+    "src": "/media/artes/113-df-lidera-escolarizacao.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "114-brasiliense-tem-a-maior-expectativa-de-vida": {
+    "src": "/media/artes/114-brasiliense-tem-a-maior-expectativa-de-vida.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "115-brasiliense-ganha-o-dobro-do-salario-pago-no-pais": {
+    "src": "/media/artes/115-brasiliense-ganha-o-dobro-do-salario-pago-no-pais.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "116-brasilia-tem-menor-numero-de-fumantes": {
+    "src": "/media/artes/116-brasilia-tem-menor-numero-de-fumantes.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "117-area-ambiental-ja-representa-93-do-df": {
+    "src": "/media/artes/117-area-ambiental-ja-representa-93-do-df.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "118-a-capital-tambem-da-educacao": {
+    "src": "/media/artes/118-a-capital-tambem-da-educacao.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "119-brasilia-e-lider-em-mao-de-obra-qualificada": {
+    "src": "/media/artes/119-brasilia-e-lider-em-mao-de-obra-qualificada.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "12-transplantes-de-rins-2": {
+    "src": "/media/artes/12-transplantes-de-rins-2.svg",
+    "alt": "Ilustração temática de medicina e doação."
+  },
+  "120-cidade-digital": {
+    "src": "/media/artes/120-cidade-digital.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "121-vales-transporte-dominam-o-mercado": {
+    "src": "/media/artes/121-vales-transporte-dominam-o-mercado.svg",
+    "alt": "Ilustração temática de transporte e mobilidade."
+  },
+  "122-aqui-mais-tempo-na-escola": {
+    "src": "/media/artes/122-aqui-mais-tempo-na-escola.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "123-produtos-organicos": {
+    "src": "/media/artes/123-produtos-organicos.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "124-bengala-de-sensor-eletronico-vai-ajudar-deficiente": {
+    "src": "/media/artes/124-bengala-de-sensor-eletronico-vai-ajudar-deficiente.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "125-brasilia-capital-dos-cinemas": {
+    "src": "/media/artes/125-brasilia-capital-dos-cinemas.svg",
+    "alt": "Ilustração temática de cinema e audiovisual."
+  },
+  "126-em-brasilia-saude-dos-idosos-esta-em-alta": {
+    "src": "/media/artes/126-em-brasilia-saude-dos-idosos-esta-em-alta.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "127-mulheres-do-df-ganham-os-melhores-salarios-do-pais": {
+    "src": "/media/artes/127-mulheres-do-df-ganham-os-melhores-salarios-do-pais.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "128-brasilia-a-capital-dos-padres": {
+    "src": "/media/artes/128-brasilia-a-capital-dos-padres.svg",
+    "alt": "Ilustração temática de religião e arquitetura."
+  },
+  "129-biocombustivel": {
+    "src": "/media/artes/129-biocombustivel.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "13-banco-de-leite": {
+    "src": "/media/artes/13-banco-de-leite.svg",
+    "alt": "Ilustração temática de leite materno e nutrição."
+  },
+  "130-capital-da-feliz-idade": {
+    "src": "/media/artes/130-capital-da-feliz-idade.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "131-brasilia-tem-o-melhor-mel-do-pais": {
+    "src": "/media/artes/131-brasilia-tem-o-melhor-mel-do-pais.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "132-df-tem-os-melhores-alunos-do-pais": {
+    "src": "/media/artes/132-df-tem-os-melhores-alunos-do-pais.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "133-antibiotico-a-base-de-frutas-para-combater-infeccoes-hospitalares": {
+    "src": "/media/artes/133-antibiotico-a-base-de-frutas-para-combater-infeccoes-hospitalares.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "134-o-melhor-pao-do-brasil": {
+    "src": "/media/artes/134-o-melhor-pao-do-brasil.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "135-capital-dos-negocios": {
+    "src": "/media/artes/135-capital-dos-negocios.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "136-super-poderosas-mulheres": {
+    "src": "/media/artes/136-super-poderosas-mulheres.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "137-caesb-e-a-melhor-em-saneamento": {
+    "src": "/media/artes/137-caesb-e-a-melhor-em-saneamento.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "138-dengue-prevencao-com-bioinseticida": {
+    "src": "/media/artes/138-dengue-prevencao-com-bioinseticida.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "139-populacao-saudavel": {
+    "src": "/media/artes/139-populacao-saudavel.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "14-leite-materno": {
+    "src": "/media/artes/14-leite-materno.svg",
+    "alt": "Ilustração temática de leite materno e nutrição."
+  },
+  "140-df-lidera-ranking-nacional-de-presenca-nas-escolas": {
+    "src": "/media/artes/140-df-lidera-ranking-nacional-de-presenca-nas-escolas.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "141-df-e-campeao-em-incentivos": {
+    "src": "/media/artes/141-df-e-campeao-em-incentivos.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "142-humor": {
+    "src": "/media/artes/142-humor.svg",
+    "alt": "Ilustração temática de arte e cultura."
+  },
+  "143-bronca-em-defesa-do-df": {
+    "src": "/media/artes/143-bronca-em-defesa-do-df.svg",
+    "alt": "Ilustração temática de arte e cultura."
+  },
+  "144-no-picadeiro-so-bicho-bem-tratado": {
+    "src": "/media/artes/144-no-picadeiro-so-bicho-bem-tratado.svg",
+    "alt": "Ilustração temática de arte e cultura."
+  },
+  "145-ponto-de-onibus-biblioteca": {
+    "src": "/media/artes/145-ponto-de-onibus-biblioteca.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "146-df-tem-maior-pib-per-capita": {
+    "src": "/media/artes/146-df-tem-maior-pib-per-capita.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "147-df-tem-os-melhores-alunos-de-matematica-medalhas-de-ouro-e-prata": {
+    "src": "/media/artes/147-df-tem-os-melhores-alunos-de-matematica-medalhas-de-ouro-e-prata.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "148-jovens-do-df-vivem-melhor": {
+    "src": "/media/artes/148-jovens-do-df-vivem-melhor.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "149-pimentao-e-a-estrela-no-df": {
+    "src": "/media/artes/149-pimentao-e-a-estrela-no-df.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "15-instituicoes-sociais": {
+    "src": "/media/artes/15-instituicoes-sociais.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "150-doacao-de-orgaos": {
+    "src": "/media/artes/150-doacao-de-orgaos.svg",
+    "alt": "Ilustração temática de medicina e doação."
+  },
+  "151-ciclovias": {
+    "src": "/media/artes/151-ciclovias.svg",
+    "alt": "Ilustração temática de esporte e lazer."
+  },
+  "152-nascentes": {
+    "src": "/media/artes/152-nascentes.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "153-para-captar-a-alma-de-brasilia": {
+    "src": "/media/artes/153-para-captar-a-alma-de-brasilia.svg",
+    "alt": "Ilustração temática de paisagem e arquitetura de Brasília."
+  },
+  "154-capital-pe-quente-loteria": {
+    "src": "/media/artes/154-capital-pe-quente-loteria.svg",
+    "alt": "Ilustração temática de loteria e sorte."
+  },
+  "155-capital-da-reabilitacao-ocular": {
+    "src": "/media/artes/155-capital-da-reabilitacao-ocular.svg",
+    "alt": "Ilustração temática de medicina e doação."
+  },
+  "156-brasilienses-sao-os-campeoes-no-estudo": {
+    "src": "/media/artes/156-brasilienses-sao-os-campeoes-no-estudo.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "157-capital-da-televisao-por-assinatura": {
+    "src": "/media/artes/157-capital-da-televisao-por-assinatura.svg",
+    "alt": "Ilustração temática de rádio e comunicação."
+  },
+  "158-tjdf-entre-os-melhores": {
+    "src": "/media/artes/158-tjdf-entre-os-melhores.svg",
+    "alt": "Ilustração temática de justiça e cidadania."
+  },
+  "159-taxi-alta-tecnologia-na-praca": {
+    "src": "/media/artes/159-taxi-alta-tecnologia-na-praca.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "16-programa-pro-familia": {
+    "src": "/media/artes/16-programa-pro-familia.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "160-lei-seca": {
+    "src": "/media/artes/160-lei-seca.svg",
+    "alt": "Ilustração temática de segurança e proteção."
+  },
+  "161-perfil-do-brasiliense": {
+    "src": "/media/artes/161-perfil-do-brasiliense.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "162-brasiliense-um-bom-viajante": {
+    "src": "/media/artes/162-brasiliense-um-bom-viajante.svg",
+    "alt": "Ilustração temática de mundo e relações internacionais."
+  },
+  "163-df-tem-maior-proporcao-de-pessoas-com-cursos-profissionalizantes-no-pais": {
+    "src": "/media/artes/163-df-tem-maior-proporcao-de-pessoas-com-cursos-profissionalizantes-no-pais.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "165-arvores-mais-bonitas-do-df-participe-eleja-e-indique-o-local": {
+    "src": "/media/artes/165-arvores-mais-bonitas-do-df-participe-eleja-e-indique-o-local.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "166-cerrado-protegido": {
+    "src": "/media/artes/166-cerrado-protegido.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "167-investimento": {
+    "src": "/media/artes/167-investimento.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "168-policia-militar-do-df": {
+    "src": "/media/artes/168-policia-militar-do-df.svg",
+    "alt": "Ilustração temática de segurança e proteção."
+  },
+  "169-luxo": {
+    "src": "/media/artes/169-luxo.svg",
+    "alt": "Ilustração temática de comércio e empreendedorismo."
+  },
+  "17-violencia-domestica": {
+    "src": "/media/artes/17-violencia-domestica.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "170-brasilia-e-pioneira-na-internet-4g": {
+    "src": "/media/artes/170-brasilia-e-pioneira-na-internet-4g.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "171-torre-de-tv-digital-a-nova-atracao-turistica-de-brasilia": {
+    "src": "/media/artes/171-torre-de-tv-digital-a-nova-atracao-turistica-de-brasilia.svg",
+    "alt": "Ilustração temática de torres e aviação."
+  },
+  "172-brasilia-territorio-da-classe-media-premium": {
+    "src": "/media/artes/172-brasilia-territorio-da-classe-media-premium.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "173-a-capital-que-descobriu-o-basquete": {
+    "src": "/media/artes/173-a-capital-que-descobriu-o-basquete.svg",
+    "alt": "Ilustração temática de esporte e lazer."
+  },
+  "174-lago-sul-a-europa-candanga": {
+    "src": "/media/artes/174-lago-sul-a-europa-candanga.svg",
+    "alt": "Ilustração temática de moradia e cidade."
+  },
+  "175-implantes-odontologicos-celulas-tronco": {
+    "src": "/media/artes/175-implantes-odontologicos-celulas-tronco.svg",
+    "alt": "Ilustração temática de medicina e doação."
+  },
+  "176-cavernas-no-df": {
+    "src": "/media/artes/176-cavernas-no-df.svg",
+    "alt": "Ilustração temática de cavernas e geologia."
+  },
+  "177-aplicativo-guia-de-brasilia": {
+    "src": "/media/artes/177-aplicativo-guia-de-brasilia.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "178-brasilia-e-uma-loucura": {
+    "src": "/media/artes/178-brasilia-e-uma-loucura.svg",
+    "alt": "Ilustração temática de paisagem e arquitetura de Brasília."
+  },
+  "179-df-exporta-software-agricola": {
+    "src": "/media/artes/179-df-exporta-software-agricola.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "18-restaurantes": {
+    "src": "/media/artes/18-restaurantes.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "180-cidades-satelites": {
+    "src": "/media/artes/180-cidades-satelites.svg",
+    "alt": "Ilustração temática de moradia e cidade."
+  },
+  "181-a-capital-da-esperanca": {
+    "src": "/media/artes/181-a-capital-da-esperanca.svg",
+    "alt": "Ilustração temática de paisagem e arquitetura de Brasília."
+  },
+  "182-citacoes": {
+    "src": "/media/artes/182-citacoes.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "183-mulheres-elas-mandam-em-casa": {
+    "src": "/media/artes/183-mulheres-elas-mandam-em-casa.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "184-perfil-dos-moradores-do-plano-piloto": {
+    "src": "/media/artes/184-perfil-dos-moradores-do-plano-piloto.svg",
+    "alt": "Ilustração temática de moradia e cidade."
+  },
+  "185-guardioes-aereos": {
+    "src": "/media/artes/185-guardioes-aereos.svg",
+    "alt": "Ilustração temática de torres e aviação."
+  },
+  "186-brasilia-a-capital-do-conhecimento-producao-cientifica-na-lideranca-do-conhecimento": {
+    "src": "/media/artes/186-brasilia-a-capital-do-conhecimento-producao-cientifica-na-lideranca-do-conhecimento.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "187-big-band-orquestras-de-dancas": {
+    "src": "/media/artes/187-big-band-orquestras-de-dancas.svg",
+    "alt": "Ilustração temática de instrumentos e música."
+  },
+  "188-site-de-referencias-para-localizar-comercios-nas-asas-sul-e-norte": {
+    "src": "/media/artes/188-site-de-referencias-para-localizar-comercios-nas-asas-sul-e-norte.svg",
+    "alt": "Ilustração temática de comércio e empreendedorismo."
+  },
+  "189-humanismo": {
+    "src": "/media/artes/189-humanismo.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "19-indice-de-policiais-por-habitante": {
+    "src": "/media/artes/19-indice-de-policiais-por-habitante.svg",
+    "alt": "Ilustração temática de segurança e proteção."
+  },
+  "190-wi-fi-gratuita": {
+    "src": "/media/artes/190-wi-fi-gratuita.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "191-condominios-do-jardim-botanico-pessoas-mais-cultas": {
+    "src": "/media/artes/191-condominios-do-jardim-botanico-pessoas-mais-cultas.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "192-maracuja-garante-mais-renda": {
+    "src": "/media/artes/192-maracuja-garante-mais-renda.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "193-sobradinho-maior-renda-per-capita": {
+    "src": "/media/artes/193-sobradinho-maior-renda-per-capita.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "194-servico-de-limpeza-urbana-slu-curiosidade": {
+    "src": "/media/artes/194-servico-de-limpeza-urbana-slu-curiosidade.svg",
+    "alt": "Ilustração temática de limpeza urbana e reciclagem."
+  },
+  "195-usina-de-ideias-de-marcio-cotrim-1o-jato-dagua-sobre-o-lago": {
+    "src": "/media/artes/195-usina-de-ideias-de-marcio-cotrim-1o-jato-dagua-sobre-o-lago.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "196-jovem-chegam-mais-cedo-a-casa-propria": {
+    "src": "/media/artes/196-jovem-chegam-mais-cedo-a-casa-propria.svg",
+    "alt": "Ilustração temática de moradia e cidade."
+  },
+  "197-df-livre-do-analfabetismo": {
+    "src": "/media/artes/197-df-livre-do-analfabetismo.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "198-joias": {
+    "src": "/media/artes/198-joias.svg",
+    "alt": "Ilustração temática de cristais e joalheria."
+  },
+  "2-canto-coral": {
+    "src": "/media/artes/2-canto-coral.svg",
+    "alt": "Ilustração temática de instrumentos e música."
+  },
+  "20-criancas-na-escola": {
+    "src": "/media/artes/20-criancas-na-escola.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "21-idh2001": {
+    "src": "/media/artes/21-idh2001.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "22-area-verde": {
+    "src": "/media/artes/22-area-verde.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "23-plantas": {
+    "src": "/media/artes/23-plantas.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "24-indice-de-estabilidade-no-emprego": {
+    "src": "/media/artes/24-indice-de-estabilidade-no-emprego.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "25-barcos": {
+    "src": "/media/artes/25-barcos.svg",
+    "alt": "Ilustração temática de barcos e Lago Paranoá."
+  },
+  "26-moradores-contam-com-alguns-confortos-da-vida-moderna": {
+    "src": "/media/artes/26-moradores-contam-com-alguns-confortos-da-vida-moderna.svg",
+    "alt": "Ilustração temática de conforto e tecnologia doméstica."
+  },
+  "27-uniao-conjugal": {
+    "src": "/media/artes/27-uniao-conjugal.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "28-renda-per-capita": {
+    "src": "/media/artes/28-renda-per-capita.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "29-radio-fm": {
+    "src": "/media/artes/29-radio-fm.svg",
+    "alt": "Ilustração temática de rádio e comunicação."
+  },
+  "3-programa-habitacional": {
+    "src": "/media/artes/3-programa-habitacional.svg",
+    "alt": "Ilustração temática de moradia e cidade."
+  },
+  "30-producao-cinematografica": {
+    "src": "/media/artes/30-producao-cinematografica.svg",
+    "alt": "Ilustração temática de cinema e audiovisual."
+  },
+  "31-drogas": {
+    "src": "/media/artes/31-drogas.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "32-hipismo-cavalos": {
+    "src": "/media/artes/32-hipismo-cavalos.svg",
+    "alt": "Ilustração temática de cavalos e hipismo."
+  },
+  "33-capital-dos-empreendedores": {
+    "src": "/media/artes/33-capital-dos-empreendedores.svg",
+    "alt": "Ilustração temática de comércio e empreendedorismo."
+  },
+  "34-cristais": {
+    "src": "/media/artes/34-cristais.svg",
+    "alt": "Ilustração temática de cristais e joalheria."
+  },
+  "35-o-brasiliense-e-civilizado": {
+    "src": "/media/artes/35-o-brasiliense-e-civilizado.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais": {
+    "src": "/media/artes/36-o-ensino-das-escolas-publicas-e-o-melhor-do-pais.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "37-a-universidade-de-brasilia-fica-em-segundo-lugar-no-provao": {
+    "src": "/media/artes/37-a-universidade-de-brasilia-fica-em-segundo-lugar-no-provao.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "38-cartorio-em-todas-as-maternidades-publicas-menor-percentual-de-criancas-sem-registro-civil": {
+    "src": "/media/artes/38-cartorio-em-todas-as-maternidades-publicas-menor-percentual-de-criancas-sem-registro-civil.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "39-diversidade-e-tolerancia-religiosa": {
+    "src": "/media/artes/39-diversidade-e-tolerancia-religiosa.svg",
+    "alt": "Ilustração temática de religião e arquitetura."
+  },
+  "4-melhor-lugar-para-a-crianca-nascer-e-crescer": {
+    "src": "/media/artes/4-melhor-lugar-para-a-crianca-nascer-e-crescer.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "40-maior-indice-de-inclusao-digital-bsb-a-cidade-mais-conectada": {
+    "src": "/media/artes/40-maior-indice-de-inclusao-digital-bsb-a-cidade-mais-conectada.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "41-idosos": {
+    "src": "/media/artes/41-idosos.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "42-salvando-o-pe-diabetico-na-rede-publica": {
+    "src": "/media/artes/42-salvando-o-pe-diabetico-na-rede-publica.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "43-jardim-botanico-o-maior-jardim-de-savana-do-mundo": {
+    "src": "/media/artes/43-jardim-botanico-o-maior-jardim-de-savana-do-mundo.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "44-parque-da-cidade-o-maior-parque-urbano-do-mundo": {
+    "src": "/media/artes/44-parque-da-cidade-o-maior-parque-urbano-do-mundo.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "45-clube-do-choro-a-primeira-escola-de-choro-do-brasil": {
+    "src": "/media/artes/45-clube-do-choro-a-primeira-escola-de-choro-do-brasil.svg",
+    "alt": "Ilustração temática de instrumentos e música."
+  },
+  "46-orgulho-de-viver-em-brasilia": {
+    "src": "/media/artes/46-orgulho-de-viver-em-brasilia.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "47-a-mais-bela-ponte-do-mundo": {
+    "src": "/media/artes/47-a-mais-bela-ponte-do-mundo.svg",
+    "alt": "Ilustração temática de Ponte JK e Lago Paranoá."
+  },
+  "48-ha-um-carro-para-cada-quatro-pessoas": {
+    "src": "/media/artes/48-ha-um-carro-para-cada-quatro-pessoas.svg",
+    "alt": "Ilustração temática de transporte e mobilidade."
+  },
+  "49-cinema-o-maior-indice-de-frequencia-de-espectadores": {
+    "src": "/media/artes/49-cinema-o-maior-indice-de-frequencia-de-espectadores.svg",
+    "alt": "Ilustração temática de cinema e audiovisual."
+  },
+  "5-empregam-mais-mulheres": {
+    "src": "/media/artes/5-empregam-mais-mulheres.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "50-aqui-o-mar-se-chama-ceu": {
+    "src": "/media/artes/50-aqui-o-mar-se-chama-ceu.svg",
+    "alt": "Ilustração temática de paisagem e arquitetura de Brasília."
+  },
+  "51-vacina-contra-gripe": {
+    "src": "/media/artes/51-vacina-contra-gripe.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "52-oitavo-pib-do-pais": {
+    "src": "/media/artes/52-oitavo-pib-do-pais.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "53-a-maior-proporcao-de-negros-em-cargos-de-chefia-e-direcao": {
+    "src": "/media/artes/53-a-maior-proporcao-de-negros-em-cargos-de-chefia-e-direcao.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "54-campo-ganha-mais-forca": {
+    "src": "/media/artes/54-campo-ganha-mais-forca.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "55-passaros-revoadas-e-inesperadas-visitas": {
+    "src": "/media/artes/55-passaros-revoadas-e-inesperadas-visitas.svg",
+    "alt": "Ilustração temática de fauna e biodiversidade."
+  },
+  "56-transito-de-primeiro-mundo": {
+    "src": "/media/artes/56-transito-de-primeiro-mundo.svg",
+    "alt": "Ilustração temática de transporte e mobilidade."
+  },
+  "57-policia-o-maior-indice-do-pais": {
+    "src": "/media/artes/57-policia-o-maior-indice-do-pais.svg",
+    "alt": "Ilustração temática de segurança e proteção."
+  },
+  "58-a-mais-alta-media-de-telefones-celulares": {
+    "src": "/media/artes/58-a-mais-alta-media-de-telefones-celulares.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "59-pablo-neruda-encanta-se-por-brasilia": {
+    "src": "/media/artes/59-pablo-neruda-encanta-se-por-brasilia.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "6-piscinas": {
+    "src": "/media/artes/6-piscinas.svg",
+    "alt": "Ilustração temática de piscina e natação."
+  },
+  "60-vertiginoso-casamento-entre-arte-e-arquitetura": {
+    "src": "/media/artes/60-vertiginoso-casamento-entre-arte-e-arquitetura.svg",
+    "alt": "Ilustração temática de arte e cultura."
+  },
+  "61-mortes-por-aids-diminuem": {
+    "src": "/media/artes/61-mortes-por-aids-diminuem.svg",
+    "alt": "Ilustração temática de prevenção e pesquisa em saúde."
+  },
+  "62-os-ricos-e-os-pobres-da-capital-sao-mais-endinheirados": {
+    "src": "/media/artes/62-os-ricos-e-os-pobres-da-capital-sao-mais-endinheirados.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "63-aguas-de-excelente-qualidade": {
+    "src": "/media/artes/63-aguas-de-excelente-qualidade.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "64-alto-consumo-de-peixes": {
+    "src": "/media/artes/64-alto-consumo-de-peixes.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "65-o-maior-consumidor-de-sucos": {
+    "src": "/media/artes/65-o-maior-consumidor-de-sucos.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "66-o-primeiro-hospital-da-america-latina-com-iso-90012000": {
+    "src": "/media/artes/66-o-primeiro-hospital-da-america-latina-com-iso-90012000.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "67-cultivo-do-trigo-tres-vezes-maior-do-que-a-media-nacional": {
+    "src": "/media/artes/67-cultivo-do-trigo-tres-vezes-maior-do-que-a-media-nacional.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "68-morangos": {
+    "src": "/media/artes/68-morangos.svg",
+    "alt": "Ilustração temática de agricultura e cultivo."
+  },
+  "69-dentes": {
+    "src": "/media/artes/69-dentes.svg",
+    "alt": "Ilustração temática de odontologia."
+  },
+  "7-garantia-de-100-de-esgoto": {
+    "src": "/media/artes/7-garantia-de-100-de-esgoto.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "70-cidade-visual": {
+    "src": "/media/artes/70-cidade-visual.svg",
+    "alt": "Ilustração temática de paisagem e arquitetura de Brasília."
+  },
+  "71-despoluicao-do-lago": {
+    "src": "/media/artes/71-despoluicao-do-lago.svg",
+    "alt": "Ilustração temática de água e saneamento."
+  },
+  "72-professores-mais-qualificados": {
+    "src": "/media/artes/72-professores-mais-qualificados.svg",
+    "alt": "Ilustração temática de escola e educação."
+  },
+  "73-a-capital-da-loteria": {
+    "src": "/media/artes/73-a-capital-da-loteria.svg",
+    "alt": "Ilustração temática de loteria e sorte."
+  },
+  "74-empresas-de-brasilia-estao-cada-vez-mais-informatizadas": {
+    "src": "/media/artes/74-empresas-de-brasilia-estao-cada-vez-mais-informatizadas.svg",
+    "alt": "Ilustração temática de tecnologia e conectividade."
+  },
+  "75-brasiliense-vive-dois-anos-a-mais": {
+    "src": "/media/artes/75-brasiliense-vive-dois-anos-a-mais.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "76-qualidade-de-vida": {
+    "src": "/media/artes/76-qualidade-de-vida.svg",
+    "alt": "Ilustração temática de qualidade de vida e longevidade."
+  },
+  "77-hospital-sarah-kibistcheck": {
+    "src": "/media/artes/77-hospital-sarah-kibistcheck.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "78-ipe": {
+    "src": "/media/artes/78-ipe.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "79-comportamento": {
+    "src": "/media/artes/79-comportamento.svg",
+    "alt": "Ilustração temática de pessoas e convivência."
+  },
+  "8-saude-publica": {
+    "src": "/media/artes/8-saude-publica.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "80-organismos-internacionais": {
+    "src": "/media/artes/80-organismos-internacionais.svg",
+    "alt": "Ilustração temática de mundo e relações internacionais."
+  },
+  "81-atividades-esportivas": {
+    "src": "/media/artes/81-atividades-esportivas.svg",
+    "alt": "Ilustração temática de esporte e lazer."
+  },
+  "82-df-investe-mais-em-saude": {
+    "src": "/media/artes/82-df-investe-mais-em-saude.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "83-energia-eletrica-ceb-a-melhor-do-pais": {
+    "src": "/media/artes/83-energia-eletrica-ceb-a-melhor-do-pais.svg",
+    "alt": "Ilustração temática de energia e sustentabilidade."
+  },
+  "84-geracao-saude": {
+    "src": "/media/artes/84-geracao-saude.svg",
+    "alt": "Ilustração temática de atividade física e saúde."
+  },
+  "85-policia-civil-a-segunda-melhor-do-mundo": {
+    "src": "/media/artes/85-policia-civil-a-segunda-melhor-do-mundo.svg",
+    "alt": "Ilustração temática de segurança e proteção."
+  },
+  "86-feira-do-livro": {
+    "src": "/media/artes/86-feira-do-livro.svg",
+    "alt": "Ilustração temática de livros e leitura."
+  },
+  "87-publicidade": {
+    "src": "/media/artes/87-publicidade.svg",
+    "alt": "Ilustração temática de publicidade e comunicação."
+  },
+  "88-tv-paga": {
+    "src": "/media/artes/88-tv-paga.svg",
+    "alt": "Ilustração temática de rádio e comunicação."
+  },
+  "89-desenvolvimento-acima-da-media-nacional": {
+    "src": "/media/artes/89-desenvolvimento-acima-da-media-nacional.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "9-menor-indice-de-mortalidade-infantil": {
+    "src": "/media/artes/9-menor-indice-de-mortalidade-infantil.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "90-medicina-de-brasilia": {
+    "src": "/media/artes/90-medicina-de-brasilia.svg",
+    "alt": "Ilustração temática de hospital e saúde pública."
+  },
+  "91-cao-guia-de-cego": {
+    "src": "/media/artes/91-cao-guia-de-cego.svg",
+    "alt": "Ilustração temática de acessibilidade e cão-guia."
+  },
+  "92-brasilia-mantem-a-maior-renda-per-capita-do-pais": {
+    "src": "/media/artes/92-brasilia-mantem-a-maior-renda-per-capita-do-pais.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "94-chocolate-brasilienses-comem-a-iguaria-quatro-vezes-mais-do-que-a-media-nacional": {
+    "src": "/media/artes/94-chocolate-brasilienses-comem-a-iguaria-quatro-vezes-mais-do-que-a-media-nacional.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "95-gravidez-precoce-no-df-e-a-menor-do-pais": {
+    "src": "/media/artes/95-gravidez-precoce-no-df-e-a-menor-do-pais.svg",
+    "alt": "Ilustração temática de infância e cuidado."
+  },
+  "96-aquecimento-solar": {
+    "src": "/media/artes/96-aquecimento-solar.svg",
+    "alt": "Ilustração temática de energia e sustentabilidade."
+  },
+  "97-consumo": {
+    "src": "/media/artes/97-consumo.svg",
+    "alt": "Ilustração temática de alimentos e gastronomia."
+  },
+  "98-investimento-por-meio-das-parcerias-publico-privadas-ppps": {
+    "src": "/media/artes/98-investimento-por-meio-das-parcerias-publico-privadas-ppps.svg",
+    "alt": "Ilustração temática de economia e indicadores."
+  },
+  "99-orquideas": {
+    "src": "/media/artes/99-orquideas.svg",
+    "alt": "Ilustração temática de árvores e cerrado."
+  },
+  "festas-juninas": {
+    "src": "/media/artes/festas-juninas.svg",
+    "alt": "Ilustração temática de festas juninas."
+  }
+}
