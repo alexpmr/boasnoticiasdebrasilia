@@ -1,8 +1,9 @@
-name: Gerar site
+name: Publicar site
 
-# Cada push compila o site para avisar de erros. Na main, o site pronto
-# (conteúdo de dist/) é gravado no branch `site`, que o Git do Hostinger
-# publica no public_html quando você clica em Deploy no hPanel.
+# Push e pull request só compilam o site, para avisar de erros.
+# Para publicar: Actions > Publicar site > Run workflow (branch main).
+# O site pronto (conteúdo de dist/) é gravado no branch `site`, que o Git
+# do Hostinger acompanha e publica no public_html (auto-deployment).
 on:
   push:
     branches-ignore: [site]
@@ -13,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: gerar-site-${{ github.ref }}
+  group: publicar-site
   cancel-in-progress: false
 
 jobs:
@@ -29,7 +30,7 @@ jobs:
       - run: npm run build
 
       - name: Gravar o site pronto no branch site
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'workflow_dispatch'
         env:
           REPO: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
@@ -49,4 +50,4 @@ jobs:
           fi
           git commit -q -m "Site gerado de ${GITHUB_SHA::7}"
           git push -q "$REPO" HEAD:site
-          echo "Branch site atualizado. Publique no hPanel > Git > Deploy."
+          echo "Branch site atualizado; o Hostinger publica em seguida."

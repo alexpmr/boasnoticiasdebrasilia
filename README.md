@@ -44,22 +44,24 @@ As categorias disponíveis estão em `src/data/categorias.ts`.
 
 ## Publicação (Hostinger)
 
-Trabalhe e faça commits à vontade: o site no ar só muda quando você publica.
+Trabalhe e faça commits à vontade: cada push só compila o site, para avisar de erros. O site
+no ar só muda quando você publica:
 
-1. A cada push na `main`, o workflow `.github/workflows/deploy.yml` gera o site e grava o
-   resultado (conteúdo de `dist/`) no branch **`site`**. Isso não publica nada. Em outros
-   branches e pull requests ele só compila, para avisar de erros.
-2. Para publicar, abra no hPanel **Sites → Gerenciar → Avançado → Git** e clique em
-   **Deploy** no repositório configurado.
+1. No GitHub, abra **Actions → Publicar site**.
+2. Clique em **Run workflow**, escolha a branch `main` e confirme.
 
-Configuração no hPanel (uma vez só, com `public_html` vazio):
+O workflow gera o site e grava o resultado (conteúdo de `dist/`) no branch **`site`**. O Git do
+Hostinger acompanha esse branch e publica no `public_html` automaticamente.
+
+Configuração no hPanel (**Sites → Gerenciar → Avançado → Git**, uma vez só, com
+`public_html` vazio):
 
 | Campo | Valor |
 | --- | --- |
 | Repositório | `alexpmr/boasnoticiasdebrasilia` |
 | Branch | `site` |
-| Diretório | `public_html` (deixe em branco, se o campo for relativo a ele) |
-| Auto-deployment | desligado (para publicar só quando quiser) |
+| Diretório | `public_html` (em branco, se o campo for relativo a ele) |
+| Auto-deployment | ligado |
 
 Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pronto.
 
