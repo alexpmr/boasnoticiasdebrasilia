@@ -1,6 +1,7 @@
 name: Publicar site
 
-# Push e pull request só compilam o site, para avisar de erros.
+# Pushes comuns e pull requests só compilam o site.
+# Publicação explícita: commit na main com mensagem iniciada por 'Publicar site: '.
 # Para publicar: Actions > Publicar site > Run workflow (branch main).
 # O site pronto (conteúdo de dist/) é gravado no branch `site`, que o Git
 # do Hostinger acompanha e publica no public_html (auto-deployment).
@@ -27,10 +28,19 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Preparar fotografias temáticas licenciadas
+        if: >-
+          github.ref == 'refs/heads/main' &&
+          (github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Publicar site: ')))
+        run: node scripts/fotos-editoriais.mjs
       - run: npm run build
 
       - name: Gravar o site pronto no branch site
-        if: github.event_name == 'workflow_dispatch'
+        if: >-
+          github.ref == 'refs/heads/main' &&
+          (github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Publicar site: ')))
         env:
           REPO: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |

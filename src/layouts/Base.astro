@@ -27,6 +27,7 @@ const path = Astro.url.pathname;
 const [, base] = semIdioma(path);
 const nav = [
   { href: rota(lang, '/'), label: t.menu.principal },
+  { href: rota(lang, '/indice/'), label: t.menu.acervo },
   { href: rota(lang, '/videos/'), label: t.menu.videos },
   { href: rota(lang, '/o-site/'), label: t.menu.site },
   { href: rota(lang, '/contato/'), label: t.menu.contato },

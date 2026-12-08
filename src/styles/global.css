@@ -760,3 +760,169 @@ h3 {
   font-size: var(--t-1);
   font-style: italic;
 }
+/* Identidade editorial — artes vetoriais locais, sem dependências externas. */
+:root { --papel: #f5f5ef; --largura: 80rem; }
+.topo { background: #173c69; }
+.topo__barra { min-height: 4.5rem; }
+.marca { white-space: normal; line-height: 1.2; }
+.marca__sol { width: 1.25em; height: 1.25em; background: radial-gradient(circle at center,#f6cd50 0 43%,transparent 45%); border: 1px solid #f6cd50; }
+.topo--capa { clip-path: none; background: linear-gradient(125deg,#142f51,#205483); border-bottom: 5px solid var(--ipe); }
+.capa--editorial { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); align-items: center; gap: clamp(1.5rem,4vw,3.5rem); padding-block: clamp(1.5rem,4vw,3rem) clamp(2rem,5vw,4rem); }
+.capa__chapeu { color: #f9d36e; text-transform: uppercase; font-size: .8rem; font-weight: 700; letter-spacing: .12em; margin: 0 0 .9rem; }
+.capa__chapeu span { display: inline-block; height: .55rem; width: .55rem; background: var(--ipe); border-radius: 50%; margin-right: .25rem; }
+.capa__titulo { font-size: clamp(2.5rem,4.8vw,4.6rem); line-height: 1.02; letter-spacing: -.035em; }
+.capa__resumo { font-size: clamp(1rem,1.6vw,1.2rem); margin: 1rem 0 1.4rem; color: #e3edf7; }
+.capa__busca { max-width: 100%; flex: none; }
+.capa__busca input { min-width: 0; }
+.capa__acervo { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .5rem; font-size: .9rem; color: #dce9f5; margin-top: 1.2rem; }
+.capa__acervo strong { color: #ffda73; font-size: 1.05rem; }
+.capa__paisagem { margin: 0; min-width: 0; }
+.capa__paisagem img { display: block; width: 100%; height: auto; border-radius: 1rem; border: 1px solid #ffffff35; }
+.capa__paisagem figcaption { font-size: .75rem; color: #dce9f5; text-align: right; margin-top: .35rem; }
+.editorial-section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .5rem 1rem; border-bottom: 2px solid #d7dfdf; padding-bottom: .85rem; margin-bottom: 1.3rem; }
+.editorial-section-head h2 { border: 0; padding: 0; margin: 0; font-size: var(--t3); }
+.editorial-section-head > a { font-size: .95rem; font-weight: 650; }
+.editorial-kicker { color: #29567c; font-size: .75rem; letter-spacing: .095em; font-weight: 750; text-transform: uppercase; margin: 0 0 .3rem; }
+.ultimas { padding-block: clamp(2rem,5vw,3.5rem) 1.25rem; }
+.ultimas__lista { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 1rem; }
+.ultimas__lista li { min-width: 0; background: white; border: 1px solid #dce4e3; border-radius: .85rem; overflow: hidden; }
+.ultimas__lista a { display: flex; flex-direction: column; max-width: none; height: 100%; padding: 0; }
+.ultimas__lista a:hover { background: #f9fcfd; }
+.ultimas__lista a:focus-visible { outline-offset: -4px; }
+.editorial-card--destaque { grid-row: span 2; }
+.editorial-card__texto { display: flex; flex: 1; flex-direction: column; align-items: start; padding: .9rem 1rem 1rem; }
+.ultimas__t { margin: .3rem 0 .4rem; font-size: 1.25rem; text-wrap: pretty; }
+.editorial-card--destaque .ultimas__t { font-size: clamp(1.5rem,2.7vw,2.25rem); }
+.ultimas__r { margin: 0 0 .8rem; font-size: .96rem; line-height: 1.45; }
+.editorial-card__ler { margin-top: auto; color: #21598a; font-weight: 700; font-size: .85rem; }
+.ultimas__todas { text-align: center; }
+.editorial-cover { margin: 0; position: relative; min-width: 0; background: #e3ebef; overflow: hidden; }
+.editorial-cover__foto, .editorial-cover__arte { width: 100%; aspect-ratio: 16/9; display: block; object-fit: cover; }
+.editorial-cover__arte { --art-a: #d4e7f0; --art-b: #9cbfd4; --art-ink: #234f70; position: relative; isolation: isolate; display: grid; place-items: center; overflow: hidden; color: var(--art-ink); background: linear-gradient(135deg,var(--art-a),var(--art-b)); }
+.editorial-cover__orbita { position: absolute; inset: -80% -28% -80% 24%; border: 2px solid #ffffff8c; border-radius: 50%; transform: rotate(-25deg); z-index: -1; }
+.editorial-cover__arte::before { content: ''; width: 65%; aspect-ratio: 1; border-radius: 50%; position: absolute; top: -65%; left: -10%; background: #ffffff40; z-index: -1; }
+.editorial-cover__arte::after { content: ''; width: 60%; aspect-ratio: 1; border-radius: 50%; position: absolute; bottom: -85%; right: -5%; background: #ffffff55; z-index: -1; }
+.editorial-icon { display: block; width: 1.5rem; height: 1.5rem; flex: none; }
+.editorial-cover__arte .editorial-icon { width: 25%; height: auto; max-width: 6rem; margin-bottom: 1.1rem; }
+.editorial-cover__selo { position: absolute; bottom: .5rem; left: .7rem; right: .7rem; font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .06em; }
+.editorial-cover__credito { position: static; padding: .2rem .7rem; color: #41566a; background: #f5f8fa; font-size: .72rem; line-height: 1.35; overflow-wrap: anywhere; }
+.editorial-card--destaque .editorial-cover__foto, .editorial-card--destaque .editorial-cover__arte { aspect-ratio: 4/3; }
+.editorial-card--destaque .editorial-cover__arte .editorial-icon { max-width: 10rem; }
+[data-categoria="saude"], [data-categoria="seguranca"] { --art-a:#f6e2dc; --art-b:#e5b8ac; --art-ink:#723a32; }
+[data-categoria="educacao"], [data-categoria="tecnologia"] { --art-a:#e4e3f8; --art-b:#bcbce6; --art-ink:#413b79; }
+[data-categoria="ecologia"], [data-categoria="agricultura"], [data-categoria="qualidade-de-vida"] { --art-a:#e0eed8; --art-b:#b4d1a7; --art-ink:#315d42; }
+[data-categoria="cultura"], [data-categoria="gastronomia"] { --art-a:#f9edce; --art-b:#e9ca80; --art-ink:#6b4a1c; }
+[data-categoria="economia"], [data-categoria="cidadania"] { --art-a:#d5efea; --art-b:#9ecfc5; --art-ink:#245951; }
+[data-categoria="urbanismo"], [data-categoria="esporte"] { --art-a:#dce9f6; --art-b:#a9c6e5; --art-ink:#234f77; }
+.categorias { padding-block: 2rem 1.5rem; }
+.categorias__lista { columns: auto; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .75rem; }
+.categorias__lista li { min-width: 0; border: 1px solid #dce4e3; border-radius: .7rem; background: #fff; }
+.categorias__lista a { display: flex; align-items: center; height: 100%; padding: .85rem; gap: .65rem; font-family: var(--sans); font-size: 1rem; color: var(--tinta); line-height: 1.2; }
+.categorias__icone, .lista__icone { display: grid; place-items: center; background: var(--art-a,#d4e7f0); color: var(--art-ink,#234f70); flex: none; border-radius: .55rem; width: 2.7rem; height: 2.7rem; }
+.categorias__descricao { min-width: 0; flex: 1; }
+.categorias__total { display: block; margin-top: .3rem; }
+.categorias__seta { color: #35678a; }
+.editorial-memoria { padding-block: 1.5rem 3.5rem; }
+.editorial-memoria__box { background: #e5eef0; border-left: 5px solid var(--ipe); border-radius: .8rem; padding: clamp(1rem,4vw,2.25rem); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.editorial-memoria__box > div { flex: 1 1 20rem; }
+.editorial-memoria__box h2 { margin: .3rem 0; font-size: var(--t2); }
+.editorial-memoria__box p:last-child { margin: .5rem 0 0; }
+.noticia__capa { max-width: 52rem; margin: 1.5rem 0 0; border-radius: .8rem; overflow: hidden; }
+.noticia__capa .editorial-cover__arte, .noticia__capa .editorial-cover__foto { aspect-ratio: 2.5/1; }
+.noticia__capa .editorial-cover__arte .editorial-icon { max-width: 5.5rem; }
+.lista a { display: flex; gap: .7rem; align-items: center; }
+.lista__icone { width: 2.1rem; height: 2.1rem; }
+.lista__icone .editorial-icon { width: 1.2rem; height: 1.2rem; }
+@media (max-width: 64rem) {
+  .categorias__lista { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .ultimas__lista { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .editorial-card--destaque { grid-row: auto; grid-column: span 2; }
+  .editorial-card--destaque .editorial-cover__arte, .editorial-card--destaque .editorial-cover__foto { aspect-ratio: 2.5/1; }
+}
+@media (max-width: 44rem) {
+  .capa--editorial { grid-template-columns: minmax(0,1fr); }
+  .capa__busca { flex-wrap: nowrap; }
+  .capa__busca input { flex: 1 1 0; }
+  .topo nav ul { gap: .25rem 1rem; }
+  .categorias__lista { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .categorias__lista a { padding: .6rem; gap: .5rem; }
+  .categorias__seta { display: none; }
+  .categorias__icone { width: 2.15rem; height: 2.15rem; }
+  .ultimas__lista { grid-template-columns: minmax(0,1fr); }
+  .editorial-card--destaque { grid-column: auto; }
+  .editorial-card--destaque .editorial-cover__arte, .editorial-card--destaque .editorial-cover__foto { aspect-ratio: 16/9; }
+  .noticia__capa .editorial-cover__arte, .noticia__capa .editorial-cover__foto { aspect-ratio: 16/9; }
+}
+@media (max-width: 23rem) { .categorias__lista { grid-template-columns: 1fr; } }
+
+.texto img { display: block; border-radius: .7rem; width: auto; max-width: 100%; height: auto; }
+.texto img + em { display: block; color: var(--tinta-suave); font-size: .85rem; margin-top: .35rem; }
+
+/* Capa fotográfica compacta e hierarquia de categorias. */
+.capa--editorial { grid-template-columns: minmax(0,1fr) minmax(0,1.28fr); gap: clamp(1rem,3vw,2.25rem); padding-block: .8rem 1.35rem; }
+.capa__titulo { font-size: clamp(2.15rem,3.6vw,3.35rem); }
+.capa__chapeu { margin-bottom: .5rem; }
+.capa__resumo { margin: .65rem 0 .85rem; font-size: 1rem; }
+.capa__acervo { margin-top: .65rem; }
+.capa__fotos { display: grid; grid-template-columns: 1.35fr 1fr; gap: .35rem; aspect-ratio: 2.45 / 1; border-radius: .8rem; overflow: hidden; background: #315d79 url('/media/brasilia-editorial.svg') center/cover no-repeat; }
+.capa__foto { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.capa__foto img { width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; }
+.capa__foto--ponte img { object-position: 62% 48%; }
+.capa__foto--candangos img { object-position: 61% 42%; }
+.capa__foto > span { position: absolute; bottom: .5rem; left: .5rem; padding: .1rem .45rem; border-radius: .25rem; background: #142f51e8; color: white; font-size: .72rem; font-weight: 650; }
+.capa__paisagem--fotos figcaption { line-height: 1.35; font-size: .68rem; }
+.capa__paisagem--fotos figcaption a { color: #e3edf7; }
+.categorias { padding-block: 1.5rem .75rem; }
+.categorias__lista a { align-items: flex-start; }
+.categorias__nome { display: block; }
+.categorias__icone { width: 2rem; height: 2rem; }
+.categorias__icone .editorial-icon { width: 1.2rem; height: 1.2rem; }
+.categorias__seta { align-self: center; }
+.ultimas { padding-block: 1.5rem 1.25rem; }
+.titulo-com-icone { display: flex; align-items: flex-start; gap: .45em; }
+.titulo-com-icone__marca { display: inline-grid; place-items: center; color: var(--art-ink,#234f70); background: var(--art-a,#d4e7f0); border-radius: .3em; width: 1.35em; height: 1.35em; flex: none; }
+.titulo-com-icone__marca .editorial-icon { width: .9em; height: .9em; }
+.filtro .editorial-icon { width: 1em; height: 1em; }
+@media (max-width: 44rem) {
+  .capa--editorial { grid-template-columns: minmax(0,1fr); padding-block: .65rem 1rem; gap: .9rem; }
+  .capa__fotos { aspect-ratio: 2.35 / 1; }
+  .capa__paisagem--fotos figcaption { text-align: left; }
+}
+
+/* Capas do acervo e datas de publicação */
+.lista__miniatura { display:grid;place-items:center;flex:none;width:6rem;aspect-ratio:16/9;background:#e2ebef;border-radius:.4rem;overflow:hidden;color:#29567c; }
+.lista__miniatura img { width:100%;height:100%;object-fit:cover; }
+.lista a .lista__icone { width:1.6rem;height:1.6rem; }
+.lista a .lista__icone .editorial-icon { width:1rem;height:1rem; }
+.noticia__capa .editorial-cover__foto { aspect-ratio:16/9; }
+.ultimas__d,.noticia__data { color:var(--tinta-suave);font-size:.85rem; }
+.ultimas__d { margin-bottom:.5rem; }
+.noticia__data { max-width:var(--leitura);margin-top:1.5rem; }
+@media(max-width:44rem){.lista__miniatura{width:4.5rem}.lista a{gap:.45rem}}
+
+/* Faixa panorâmica: texto e busca sobre montagem de monumentos. */
+.topo--capa { position: relative; isolation:isolate; overflow: visible; }
+.capa--panoramica { display:block; position:relative; isolation:isolate; max-width:none; padding:0; min-height:0; }
+.capa--panoramica .capa__texto { position:relative; z-index:2; max-width:var(--largura); margin:0 auto; padding:.9rem var(--margem) 1rem; }
+.capa--panoramica .capa__chapeu { margin:0 0 .25rem; font-size:.72rem; }
+.capa--panoramica .capa__titulo { font-size:clamp(1.85rem,3.1vw,2.85rem); text-shadow:0 2px 10px #10243d; max-width:34rem; }
+.capa--panoramica .capa__resumo { margin:.35rem 0 .55rem; font-size:.96rem; max-width:36rem; line-height:1.3; }
+.capa--panoramica .capa__busca { max-width:29rem; gap:.45rem; }
+.capa--panoramica .capa__busca input, .capa--panoramica .botao { min-height:2.2rem; padding-block:.25rem; }
+.capa--panoramica .capa__acervo { margin:.35rem 0 0; font-size:.8rem; }
+.capa--panoramica .capa__acervo strong { font-size:.88rem; }
+.capa__panorama { position:absolute; inset:0; z-index:0; display:grid; grid-template-columns:1.2fr .75fr 1.1fr; background:#315d79 url('/media/brasilia-editorial.svg') center 43%/cover no-repeat; overflow:hidden; }
+.capa__panorama::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,#142f51 2%,#142f51ee 27%,#142f51a8 47%,#142f5126 82%); }
+.capa__painel { position:relative; overflow:hidden; min-width:0; }
+.capa__painel img { width:100%;height:100%;object-fit:cover;display:block; }
+.capa__painel--congresso { background:url('/media/brasilia-editorial.svg') center 40%/cover no-repeat; }
+.capa__painel--congresso img {object-position:center 47%}
+.capa__painel--candangos img {object-position:50% 38%}
+.capa__painel--ponte img {object-position:60% 48%}
+.capa__creditos {position:absolute;bottom:.4rem;right:var(--margem);z-index:4; font-size:.69rem;color:#fff;}
+.capa__creditos summary {cursor:pointer; background:#142f51e8;padding:.15rem .4rem;border-radius:.3rem;}
+.capa__creditos > div {position:absolute;right:0;bottom:1.65rem;width:min(24rem,85vw);background:#142f51;color:#fff;padding:.7rem;border:1px solid #ffffff60;border-radius:.4rem;}
+.capa__creditos p{margin:.2rem 0}.capa__creditos a{color:#fff}
+.editorial-cover__credito a {color:#29567c;}
+@media(min-width:64rem){.capa--panoramica .capa__texto{padding-block:.75rem .8rem}.capa--panoramica .capa__resumo{max-width:40rem}}
+@media(max-width:44rem){.capa--panoramica .capa__texto{padding-block:.85rem 1.8rem}.capa__panorama{grid-template-columns:1fr 1fr}.capa__painel--congresso{display:none}.capa__panorama::after{background:linear-gradient(90deg,#142f51f0,#142f51a6)}.capa__creditos{bottom:.35rem}.capa--panoramica .capa__titulo{font-size:2rem}}

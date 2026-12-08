@@ -67,8 +67,8 @@ português até a tradução ser adicionada.
 
 ## Publicação (Hostinger)
 
-Trabalhe e faça commits à vontade: cada push só compila o site, para avisar de erros. O site
-no ar só muda quando você publica:
+Trabalhe e faça commits à vontade: pushes comuns só compilam o site, para avisar de erros. O site
+no ar só muda quando você publica. Alternativamente, um commit explícito na `main` cuja mensagem comece com `Publicar site: ` também aciona a publicação após build bem-sucedido.
 
 1. No GitHub, abra **Actions → Publicar site**.
 2. Clique em **Run workflow**, escolha a branch `main` e confirme.
@@ -90,3 +90,35 @@ Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pron
 
 `public/.htaccess` configura o servidor: página 404, HTTPS sem `www`, redirecionamentos 301
 dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
+
+## Imagens editoriais
+
+O banner usa fotografias licenciadas do Wikimedia Commons, com créditos e links de licença visíveis. Os ícones temáticos são ilustrações vetoriais locais. As notícias sem foto usam uma ilustração identificada, sem sugerir que seja registro fotográfico do fato. Para uma fotografia real, obtenha permissão/licença, armazene o arquivo otimizado em `public/media/noticias/` e acrescente ao frontmatter da notícia:
+
+```yaml
+imagem:
+  src: /media/noticias/exemplo.webp
+  alt: "Descrição objetiva do conteúdo da foto"
+  credito: "Nome do fotógrafo / fonte e licença"
+  largura: 1200
+  altura: 675
+```
+
+Use as dimensões reais e mantenha o crédito e as condições da licença. Não copie imagens de jornais ou use fotografias genéricas como se retratassem a notícia.
+
+Imagens locais com crédito explícito no início do Markdown também são reaproveitadas automaticamente na página inicial, sem duplicação na notícia.
+
+### Fotografias da capa
+
+- Ponte JK: [Eric Gaba (Sting)](https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).
+- Os Candangos: [José Cruz/Agência Brasil](https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg), [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/).
+
+As fotos são exibidas com recorte visual CSS e carregadas da Wikimedia Commons. A arte vetorial local permanece como fundo de reserva. Para independência de serviços externos, baixar os originais licenciados em `public/media/` e atualizar os caminhos na página inicial.
+
+### Acervo ilustrado
+
+O manifesto `src/data/artes.json` associa cada matéria histórica à sua capa local em `public/media/artes/`. São 197 composições vetoriais editoriais com motivos escolhidos por assunto, não fotografias nem recriações documentais. As imagens já creditadas em Markdown ou frontmatter têm prioridade. As miniaturas do índice usam lazy loading. As artes não alteram o texto nem as datas das matérias.
+
+### Fotografias temáticas do acervo
+
+`src/data/temas-fotograficos.json` contém uma consulta editorial específica por slug. Na publicação explícita, `node scripts/fotos-editoriais.mjs` consulta Wikimedia Commons, aceita apenas fotografias com metadados de licença permitida, crédito e origem, armazena arquivos locais e gera o manifesto de fotos. Fotos temáticas são identificadas como ilustrativas; não comprovam o evento da matéria. Quando não há foto elegível ou a rede falha, permanece a arte vetorial. A seleção automatizada ainda exige revisão humana de adequação antes de tratar imagens como documentais. Os arquivos gerados são publicados no branch `site`.

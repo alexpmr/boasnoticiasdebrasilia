@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { noticiasEm, resumo } from '../data/noticias';
+import IconeCategoria from '../components/IconeCategoria.astro';
+import CapaNoticia from '../components/CapaNoticia.astro';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
+import { dataHora, noticiasEm, resumo } from '../data/noticias';
 import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
 
 interface Props {
@@ -8,10 +12,10 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = textos[lang];
+const monumentos = fotos.hero as Record<string, FotoTematica>;
 
 const noticias = await noticiasEm(lang);
 const ultimas = noticias.slice(0, 5);
-
 const porCategoria = Object.keys(t.nomesCategorias)
   .map((slug) => ({
     slug,
@@ -23,26 +27,108 @@ const porCategoria = Object.keys(t.nomesCategorias)
 ---
 
 <Base lang={lang} capa>
-  <div class="capa" slot="capa">
+  <div class="capa capa--editorial capa--panoramica" slot="capa">
     <div class="capa__texto">
+      <p class="capa__chapeu"><span></span> {t.capaChapeu}</p>
       <h1 class="capa__titulo">{t.capaTitulo}</h1>
       <p class="capa__resumo">{t.capaResumo}</p>
+      <form class="capa__busca" action={rota(lang, '/indice/')} method="get" role="search">
+        <label class="visualmente-oculto" for="q">{t.buscarNasNoticias}</label>
+        <input id="q" name="q" type="search" placeholder={t.buscarColetanea} />
+        <button class="botao" type="submit">{t.buscar}</button>
+      </form>
+      <div class="capa__acervo">
+        <strong>{noticias.length}</strong> {t.noAcervo} <span aria-hidden="true">·</span>
+        <strong>{porCategoria.length}</strong> {t.categoriasMin}
+      </div>
     </div>
-    <form class="capa__busca" action={rota(lang, '/indice/')} method="get" role="search">
-      <label class="visualmente-oculto" for="q">{t.buscarNasNoticias}</label>
-      <input id="q" name="q" type="search" placeholder={t.buscarNasNoticias} />
-      <button class="botao" type="submit">{t.buscar}</button>
-    </form>
+    <div class="capa__panorama" aria-hidden="true">
+      <div class="capa__painel capa__painel--congresso">
+        {
+          monumentos.congresso && (
+            <img
+              src={monumentos.congresso.src}
+              alt=""
+              width={monumentos.congresso.largura}
+              height={monumentos.congresso.altura}
+              fetchpriority="high"
+            />
+          )
+        }
+      </div>
+      <div class="capa__painel capa__painel--candangos">
+        <img
+          src={monumentos.candangos?.src ?? 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Os_Candangos.jpg'}
+          alt=""
+          width={monumentos.candangos?.largura ?? 2464}
+          height={monumentos.candangos?.altura ?? 1632}
+        />
+      </div>
+      <div class="capa__painel capa__painel--ponte">
+        <img
+          src={monumentos.ponte?.src ?? 'https://upload.wikimedia.org/wikipedia/commons/2/27/Brasilia_JK_bridge_1.jpg'}
+          alt=""
+          width={monumentos.ponte?.largura ?? 1000}
+          height={monumentos.ponte?.altura ?? 750}
+        />
+      </div>
+    </div>
+    <details class="capa__creditos">
+      <summary>{t.creditosImagens}</summary>
+      <div>
+        {
+          Object.values(monumentos).map((foto) => (
+            <p>
+              <a href={foto.fonte}>
+                {foto.alt} — {foto.credito}
+              </a>{' '}
+              · <a href={foto.licencaUrl}>{foto.licenca}</a>
+            </p>
+          ))
+        }
+        {
+          !monumentos.ponte && (
+            <p>
+              <a href="https://commons.wikimedia.org/wiki/File:Brasilia_JK_bridge_1.jpg">Ponte JK — Eric Gaba (Sting)</a> ·{' '}
+              <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>
+            </p>
+          )
+        }
+        {
+          !monumentos.candangos && (
+            <p>
+              <a href="https://commons.wikimedia.org/wiki/File:Os_Candangos.jpg">Os Candangos — José Cruz/Agência Brasil</a> ·{' '}
+              <a href="https://creativecommons.org/licenses/by/3.0/br/">CC BY 3.0 BR</a>
+            </p>
+          )
+        }
+        <p>{t.montagem}</p>
+      </div>
+    </details>
   </div>
 
   <section class="categorias miolo" aria-labelledby="categorias-titulo">
-    <h2 id="categorias-titulo">{t.categorias}</h2>
+    <div class="editorial-section-head">
+      <div>
+        <p class="editorial-kicker">{t.descubra}</p>
+        <h2 id="categorias-titulo">{t.categorias}</h2>
+      </div>
+    </div>
     <ul class="categorias__lista">
       {
         porCategoria.map((c) => (
           <li>
             <a href={rota(lang, `/category/${c.slug}/`)}>
-              {c.nome} <span class="categorias__total">({c.total})</span>
+              <span class="categorias__icone" data-categoria={c.slug}>
+                <IconeCategoria categoria={c.slug} />
+              </span>
+              <span class="categorias__descricao">
+                <span class="categorias__nome">{c.nome}</span>
+                <span class="categorias__total">{t.nNoticias(c.total)}</span>
+              </span>
+              <span class="categorias__seta" aria-hidden="true">
+                →
+              </span>
             </a>
           </li>
         ))
@@ -51,21 +137,59 @@ const porCategoria = Object.keys(t.nomesCategorias)
   </section>
 
   <section class="ultimas miolo" aria-labelledby="ultimas-titulo">
-    <h2 id="ultimas-titulo">{t.ultimas}</h2>
+    <div class="editorial-section-head">
+      <div>
+        <p class="editorial-kicker">{t.daColetanea}</p>
+        <h2 id="ultimas-titulo">{t.ultimas}</h2>
+      </div>
+      <a href={rota(lang, '/indice/')}>
+        {t.explorarAcervo} <span aria-hidden="true">→</span>
+      </a>
+    </div>
     <ul class="ultimas__lista">
       {
-        ultimas.map((n) => (
-          <li>
+        ultimas.map((n, i) => (
+          <li class:list={['editorial-card', { 'editorial-card--destaque': i === 0 }]}>
             <a href={rota(lang, `/${n.id}/`)}>
-              <strong class="ultimas__t">{n.titulo}</strong>
-              <span class="ultimas__r">{resumo(n.body, 150)}</span>
+              <CapaNoticia noticia={n.original} destaque={i === 0} lang={lang} />
+              <div class="editorial-card__texto">
+                <span class="editorial-kicker">
+                  {n.categorias[0] ? nomeCategoriaEm(lang, n.categorias[0]) : 'Brasília'}
+                </span>
+                <h3 class="ultimas__t titulo-com-icone">
+                  <span class="titulo-com-icone__marca" data-categoria={n.categorias[0]}>
+                    <IconeCategoria categoria={n.categorias[0]} />
+                  </span>
+                  <span>{n.titulo}</span>
+                </h3>
+                <span class="ultimas__r">{resumo(n.body, i === 0 ? 220 : 110)}</span>
+                <time class="ultimas__d" datetime={n.publicado.toISOString()}>
+                  {dataHora(n.publicado, lang)}
+                </time>
+                <span class="editorial-card__ler">
+                  {t.lerNoticia} <span aria-hidden="true">→</span>
+                </span>
+              </div>
             </a>
           </li>
         ))
       }
     </ul>
     <p class="ultimas__todas">
-      <a href={rota(lang, '/indice/')}>{t.verTodas(noticias.length)}</a>
+      <a class="botao" href={rota(lang, '/indice/')}>
+        {t.verTodas(noticias.length)}
+      </a>
     </p>
+  </section>
+
+  <section class="editorial-memoria miolo" aria-labelledby="memoria-titulo">
+    <div class="editorial-memoria__box">
+      <div>
+        <p class="editorial-kicker">{t.memoriaChapeu}</p>
+        <h2 id="memoria-titulo">{t.memoriaTitulo}</h2>
+        <p>{t.memoriaTexto}</p>
+      </div>
+      <a class="botao" href={rota(lang, '/o-site/')}>{t.sobreColetanea}</a>
+    </div>
   </section>
 </Base>

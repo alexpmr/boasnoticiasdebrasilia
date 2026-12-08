@@ -1,0 +1,54 @@
+---
+import IconeCategoria from './IconeCategoria.astro';
+import type { CollectionEntry } from 'astro:content';
+import { nomeCategoriaEm, textos, type Idioma } from '../i18n';
+import { imagemDoMarkdown } from '../data/imagens';
+import artes from '../data/artes.json';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
+interface Props {
+  noticia: CollectionEntry<'noticias'>;
+  destaque?: boolean;
+  artigo?: boolean;
+  lang?: Idioma;
+}
+const { noticia, destaque = false, artigo = false, lang = 'pt' } = Astro.props;
+const t = textos[lang];
+const categoria = noticia.data.categorias[0] ?? 'geral';
+const imagem = noticia.data.imagem;
+const existente = imagemDoMarkdown(noticia.body);
+const foto = (fotos.noticias as Record<string, FotoTematica>)[noticia.id];
+const arte = (artes as Record<string, { src: string; alt: string }>)[noticia.id];
+---
+<figure class="editorial-cover">
+  {imagem ? (
+    <>
+      <img class="editorial-cover__foto" src={imagem.src} alt={imagem.alt} width={imagem.largura} height={imagem.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">{imagem.tipo === 'ilustracao' ? t.ilustracao : t.foto}: {imagem.credito}</figcaption>
+    </>
+  ) : existente ? (
+    <>
+      <img class="editorial-cover__foto" src={existente.src} alt={existente.alt} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">{/^ilustra/i.test(existente.tipo) ? t.ilustracao : t.foto}: {existente.credito}</figcaption>
+    </>
+  ) : foto ? (
+    <>
+      <img class="editorial-cover__foto" src={foto.src} alt={foto.alt} width={foto.largura} height={foto.altura} loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">{t.fotoIlustrativa} {artigo ? <><a href={foto.fonte}>{foto.credito}</a> · <a href={foto.licencaUrl}>{foto.licenca}</a></> : `${foto.credito} · ${foto.licenca}`} · {t.enquadramento}</figcaption>
+    </>
+  ) : arte ? (
+    <>
+      <img class="editorial-cover__foto" src={arte.src} alt={arte.alt} width="960" height="540" loading={destaque ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption class="editorial-cover__credito">{t.ilustracaoEditorial}</figcaption>
+    </>
+  ) : (
+    <>
+    <div class="editorial-cover__arte" data-categoria={categoria}>
+      <div class="editorial-cover__orbita" aria-hidden="true"></div>
+      <IconeCategoria categoria={categoria} />
+      <span class="editorial-cover__selo">{categoria === 'geral' ? 'Brasília' : nomeCategoriaEm(lang, categoria)}</span>
+    </div>
+    <figcaption class="editorial-cover__credito editorial-cover__credito--arte">{t.ilustracaoTematica}</figcaption>
+    </>
+  )}
+</figure>

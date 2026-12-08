@@ -1,7 +1,10 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { noticiasEm, resumo } from '../data/noticias';
+import CapaNoticia from '../components/CapaNoticia.astro';
+import IconeCategoria from '../components/IconeCategoria.astro';
+import { imagemDoMarkdown } from '../data/imagens';
+import { dataHora, noticiasEm, resumo } from '../data/noticias';
 import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
 
 interface Props {
@@ -23,13 +26,19 @@ const nomePrincipal = principal ? nomeCategoriaEm(lang, principal) : '';
 <Base lang={lang} title={noticia.titulo} description={resumo(noticia.body, 160)}>
   <article class="noticia miolo">
     <header class="noticia__cabeca">
-      <h1 class="noticia__titulo">{noticia.titulo}</h1>
+      <h1 class="noticia__titulo titulo-com-icone">
+        <span class="titulo-com-icone__marca" data-categoria={principal}>
+          <IconeCategoria categoria={principal} />
+        </span>
+        <span>{noticia.titulo}</span>
+      </h1>
       {
         noticia.categorias.length > 0 && (
           <ul class="noticia__cats" aria-label={t.categorias}>
             {noticia.categorias.map((c) => (
               <li>
                 <a class="filtro" href={rota(lang, `/category/${c}/`)}>
+                  <IconeCategoria categoria={c} />
                   {nomeCategoriaEm(lang, c)}
                 </a>
               </li>
@@ -38,6 +47,14 @@ const nomePrincipal = principal ? nomeCategoriaEm(lang, principal) : '';
         )
       }
     </header>
+
+    {
+      !imagemDoMarkdown(noticia.original.body) && (
+        <div class="noticia__capa">
+          <CapaNoticia noticia={noticia.original} destaque artigo lang={lang} />
+        </div>
+      )
+    }
 
     <div class="texto">
       <Content />
@@ -53,6 +70,10 @@ const nomePrincipal = principal ? nomeCategoriaEm(lang, principal) : '';
         )
       }
     </div>
+
+    <p class="noticia__data">
+      {t.publicadoEm} <time datetime={noticia.publicado.toISOString()}>{dataHora(noticia.publicado, lang)}</time>
+    </p>
 
     {
       relacionadas.length > 0 && (

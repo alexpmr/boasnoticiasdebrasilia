@@ -1,5 +1,10 @@
 ---
 import type { Noticia } from '../data/noticias';
+import IconeCategoria from './IconeCategoria.astro';
+import artes from '../data/artes.json';
+import fotos from '../data/fotos-tematicas.json';
+import type { FotoTematica } from '../data/fotos';
+import { imagemDoMarkdown } from '../data/imagens';
 import { nomeCategoriaEm, rota, textos, type Idioma } from '../i18n';
 
 interface Props {
@@ -25,6 +30,12 @@ const filtros = Object.keys(t.nomesCategorias)
   .map((slug) => [slug, nomeCategoriaEm(lang, slug)] as const)
   .sort((a, b) => a[1].localeCompare(b[1], lang));
 // Textos da busca para o script do navegador.
+// Miniatura: foto própria, imagem do texto, foto temática ou ilustração.
+const miniatura = (n: Noticia) =>
+  n.original.data.imagem?.src ??
+  imagemDoMarkdown(n.original.body)?.src ??
+  (fotos.noticias as Record<string, FotoTematica>)[n.id]?.src ??
+  (artes as Record<string, { src: string }>)[n.id]?.src;
 const textosBusca = {
   um: t.encontradas(1),
   varios: t.encontradas(2).replace('2', '{n}'),
@@ -39,7 +50,16 @@ const textosBusca = {
 >
   <div class="indice__cabeca">
     <div>
-      <h1 id="indice-titulo">{titulo}</h1>
+      <h1 id="indice-titulo" class="titulo-com-icone">
+        {
+          categoria && (
+            <span class="titulo-com-icone__marca" data-categoria={categoria}>
+              <IconeCategoria categoria={categoria} />
+            </span>
+          )
+        }
+        <span>{titulo}</span>
+      </h1>
       {sub && <p class="pagina__sub">{sub}</p>}
     </div>
     <div class="busca" role="search">
@@ -59,6 +79,7 @@ const textosBusca = {
         filtros.map(([slug, nome]) => (
           <li>
             <a class="filtro" href={rota(lang, `/category/${slug}/`)} aria-current={categoria === slug ? 'page' : undefined}>
+              <IconeCategoria categoria={slug} />
               {nome} <small>{contagem.get(slug)}</small>
             </a>
           </li>
@@ -74,7 +95,17 @@ const textosBusca = {
       noticias.map((n) => (
         <li data-id={n.id}>
           <a href={rota(lang, `/${n.id}/`)}>
-            {n.titulo}
+            <span class="lista__miniatura" aria-hidden="true">
+              {miniatura(n) ? (
+                <img src={miniatura(n)} alt="" width="96" height="54" loading="lazy" decoding="async" />
+              ) : (
+                <IconeCategoria categoria={n.categorias[0]} />
+              )}
+            </span>
+            <span class="lista__icone" data-categoria={n.categorias[0]}>
+              <IconeCategoria categoria={n.categorias[0]} />
+            </span>
+            <span class="lista__t">{n.titulo}</span>
           </a>
         </li>
       ))
