@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração: microscópio cirúrgico de oftalmologia apontado para um grande olho estilizado, em sala de hospital</title>
+  <rect width="1200" height="675" fill="#dce5ee"/>
+  <rect y="540" width="1200" height="135" fill="#f6f8f7"/>
+  <rect x="80" y="70" width="260" height="170" rx="16" fill="#f6f8f7"/>
+  <path d="M190 110 h40 v40 h40 v40 h-40 v40 h-40 v-40 h-40 v-40 h40Z" fill="#1e4fa0" transform="translate(0 -20) scale(1 0.9)"/>
+  <g fill="#14223f">
+    <rect x="300" y="520" width="200" height="30" rx="10"/>
+    <rect x="385" y="250" width="30" height="275" rx="10"/>
+    <rect x="385" y="235" width="300" height="34" rx="14"/>
+    <rect x="640" y="250" width="70" height="120" rx="18"/>
+  </g>
+  <rect x="650" y="300" width="50" height="40" rx="8" fill="#1e4fa0"/>
+  <path d="M675 370 L640 470 H710Z" fill="#f2c12e" opacity=".45"/>
+  <g transform="translate(900 380)">
+    <ellipse rx="210" ry="120" fill="#f6f8f7" stroke="#14223f" stroke-width="10"/>
+    <circle r="88" fill="#1e4fa0"/>
+    <circle r="40" fill="#14223f"/>
+    <circle cx="26" cy="-28" r="16" fill="#f6f8f7"/>
+  </g>
+  <g fill="#f2c12e"><circle cx="1100" cy="120" r="10"/><circle cx="1050" cy="190" r="6"/><circle cx="1130" cy="220" r="7"/></g>
+</svg>
