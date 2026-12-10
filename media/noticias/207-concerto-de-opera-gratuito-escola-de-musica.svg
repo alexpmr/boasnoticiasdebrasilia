@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração: palco de teatro com cortinas abertas, partitura e notas musicais sob a luz de holofotes</title>
+  <rect width="1200" height="675" fill="#173f82"/>
+  <path d="M0 0 H1200 V70 H0Z" fill="#14223f"/>
+  <path d="M0 70 H260 C230 250 240 420 200 600 H0Z" fill="#1e4fa0"/>
+  <path d="M1200 70 H940 C970 250 960 420 1000 600 H1200Z" fill="#1e4fa0"/>
+  <path d="M600 70 L820 560 H380Z" fill="#f2c12e" opacity=".2"/>
+  <path d="M0 560 H1200 V675 H0Z" fill="#14223f"/>
+  <rect x="0" y="548" width="1200" height="14" fill="#f2c12e"/>
+  <g transform="translate(600 360)">
+    <rect x="-170" y="-110" width="340" height="200" rx="12" fill="#f6f8f7"/>
+    <g stroke="#14223f" stroke-width="4"><path d="M-140 -60 H140 M-140 -35 H140 M-140 -10 H140 M-140 15 H140 M-140 40 H140"/></g>
+    <g fill="#1e4fa0"><ellipse cx="-90" cy="15" rx="14" ry="10"/><ellipse cx="-20" cy="-10" rx="14" ry="10"/><ellipse cx="50" cy="-35" rx="14" ry="10"/><ellipse cx="110" cy="-10" rx="14" ry="10"/></g>
+    <g stroke="#1e4fa0" stroke-width="5"><path d="M-77 15 V-45 M-7 -10 V-70 M63 -35 V-95 M123 -10 V-70"/></g>
+  </g>
+  <g fill="#f2c12e">
+    <circle cx="330" cy="200" r="16"/><rect x="342" y="130" width="6" height="72"/>
+    <circle cx="880" cy="170" r="16"/><rect x="892" y="100" width="6" height="72"/><path d="M898 100 q30 10 26 40 q-6 -20 -26 -18Z"/>
+  </g>
+  <g fill="#dce5ee" opacity=".8"><circle cx="300" cy="640" r="22"/><circle cx="420" cy="645" r="22"/><circle cx="540" cy="640" r="22"/><circle cx="660" cy="645" r="22"/><circle cx="780" cy="640" r="22"/><circle cx="900" cy="645" r="22"/></g>
+</svg>
