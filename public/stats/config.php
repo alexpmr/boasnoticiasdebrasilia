@@ -8,4 +8,5 @@ return [
     'cor'         => '#f2c12e',                       // cor de destaque: ipê-amarelo do site (barra do topo, período escolhido)
     'cor_borda'   => '#d6a412',                       // tom mais escuro do ipê-amarelo
     'cor_link'    => '#1e4fa0',                       // azul dos links do site (contraste 7,8:1 sobre branco)
+    'icone'       => '/favicon.svg',                   // ícone da aba do painel (caminho no site; '' = nenhum)
 ];
