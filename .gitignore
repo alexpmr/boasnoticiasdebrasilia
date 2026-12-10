@@ -2,3 +2,7 @@ node_modules/
 dist/
 .astro/
 .DS_Store
+
+# dados das estatísticas (quando não dá para guardar fora do public_html)
+/public/stats/dados/*
+!/public/stats/dados/.htaccess
