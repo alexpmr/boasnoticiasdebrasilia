@@ -91,6 +91,26 @@ Não aponte o Hostinger para a `main`: ela tem o código-fonte, não o site pron
 `public/.htaccess` configura o servidor: página 404, HTTPS sem `www`, redirecionamentos 301
 dos endereços antigos do WordPress, cache e bloqueio da pasta `.git`.
 
+## Estatísticas de acesso (/stats/)
+
+Painel **público** (sem senha, só leitura) em
+[boasnoticiasdebrasilia.com.br/stats/](https://boasnoticiasdebrasilia.com.br/stats/), feito em PHP + SQLite,
+sem cookies. É o pacote reutilizável do Mountain Bike Brasília, em `public/stats/` (o Astro copia a pasta como
+está para `dist/stats/`, inclusive os `.htaccess`).
+
+- **Coleta**: `public/stats/beacon.js`, incluído em todas as páginas pelo layout `src/layouts/Base.astro`, envia
+  para `stats/hit.php` cada página aberta (caminho, título, origem, largura da tela, idioma) e, ao sair, o tempo em
+  que ela ficou visível. Robôs e navegadores automatizados são descartados.
+- **Dados**: ficam em `../bndb-stats/`, ao lado do `public_html` (ou, se não der, em `stats/dados/`, bloqueada por
+  `.htaccess` e fora do Git). O IP é guardado sem o último número e nunca é exibido. A base de localização
+  (DB-IP, gratuita) é baixada sozinha uma vez por mês.
+- **Configuração**: só `public/stats/config.php` é próprio deste site (nome, domínio, pasta de dados, cores). Os
+  demais arquivos do pacote não devem ser alterados aqui.
+- **Não contar o próprio navegador**: abra `/stats/`, vá em "Sobre estes dados" e clique em "Não contar os
+  acessos deste navegador" (repita em cada navegador/aparelho seu).
+- `/stats/` fica fora dos buscadores (`robots.txt` e cabeçalho `X-Robots-Tag`). Precisa de PHP com `pdo_sqlite`
+  e `.htaccess`, como a Hostinger compartilhada; não funciona no `npm run dev` nem no `npm run preview`.
+
 ## Imagens editoriais
 
 O banner usa fotografias licenciadas do Wikimedia Commons, com créditos e links de licença visíveis. Os ícones temáticos são ilustrações vetoriais locais. As notícias sem foto usam uma ilustração identificada, sem sugerir que seja registro fotográfico do fato. Para uma fotografia real, obtenha permissão/licença, armazene o arquivo otimizado em `public/media/noticias/` e acrescente ao frontmatter da notícia:
