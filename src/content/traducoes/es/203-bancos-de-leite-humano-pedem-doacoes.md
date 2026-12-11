@@ -1,8 +1,8 @@
 ---
 titulo: "Los bancos de leche del DF piden donaciones en las fiestas de fin de año"
 ---
-![Ilustración de un frasco de leche materna con un corazón, entre gotas de leche](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Profesional guarda frascos de leche materna donada en un congelador del banco de leche del HRT](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.jpg)
+_Foto: Sandro Araújo/Agência Saúde-DF_
 
 Los bancos de leche humana del Distrito Federal hacen un llamado a las madres que amamantan: en las fiestas y vacaciones de fin de año, las donaciones suelen caer entre un 10% y un 25%. En 2025, el promedio de julio a octubre fue de casi 1.900 litros y bajó a poco más de 1.700 litros en noviembre y diciembre.
 

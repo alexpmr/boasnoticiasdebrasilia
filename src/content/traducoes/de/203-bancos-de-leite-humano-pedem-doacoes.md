@@ -1,8 +1,8 @@
 ---
 titulo: "Muttermilchbanken im DF bitten über die Feiertage um Spenden"
 ---
-![Illustration einer Muttermilchflasche mit einem Herz zwischen Milchtropfen](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Mitarbeiterin legt Flaschen mit gespendeter Muttermilch in einen Gefrierschrank der Milchbank des HRT](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.jpg)
+_Foto: Sandro Araújo/Agência Saúde-DF_
 
 Die Muttermilchbanken des Bundesdistrikts rufen stillende Mütter zum Spenden auf: Über die Feiertage und Ferien zum Jahresende gehen die Spenden meist um 10 bis 25 % zurück. 2025 lag der Durchschnitt von Juli bis Oktober bei fast 1.900 Litern und sank im November und Dezember auf gut 1.700 Liter.
 

@@ -1,8 +1,8 @@
 ---
 titulo: "Die Musikschule Brasília lädt am Samstag zu einem kostenlosen Opernkonzert ein"
 ---
-![Illustration einer Theaterbühne mit offenem Vorhang, Notenblatt und Musiknoten im Scheinwerferlicht](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Das Ensemble des Opernkonzerts steht in einer Reihe](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.jpg)
+_Foto: Juliana Uepa/Divulgação_
 
 Rund 20 junge Opernsängerinnen und -sänger, die in diesem Jahr die Ausbildung des Projekts Ópera Estúdio Brasil abgeschlossen haben, treten an diesem Samstag (12.12.) um 14 Uhr im Teatro Maestro Levino de Alcântara der Musikschule Brasília (SGAS 602) auf. Der Eintritt ist frei, die Karten werden im Foyer des Theaters ausgegeben, und die Vorstellung ist für alle Altersgruppen geeignet.
 

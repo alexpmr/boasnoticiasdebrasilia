@@ -1,8 +1,8 @@
 ---
 titulo: "Brasília School of Music hosts a free opera concert this Saturday"
 ---
-![Illustration of a theater stage with open curtains, sheet music and musical notes under spotlights](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.svg)
-_Ilustração: Boas Notícias de Brasília_
+![The opera concert cast poses in a row](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.jpg)
+_Foto: Juliana Uepa/Divulgação_
 
 About 20 young opera singers who completed the Ópera Estúdio Brasil training program this year will perform this Saturday (12/12) at 2 p.m. at the Maestro Levino de Alcântara Theater, at the Brasília School of Music (SGAS 602). Admission is free, with tickets handed out in the theater foyer, and the show is suitable for all ages.
 

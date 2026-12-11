@@ -1,8 +1,8 @@
 ---
 titulo: "São Sebastião recibe la 1.ª Feria de Agricultura Urbana del DF este fin de semana"
 ---
-![Ilustración de una huerta urbana con canteros de verduras, girasoles, regadera y cesta de alimentos bajo el cielo azul](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Feriantes venden verduras y alimentos orgánicos en puestos de una feria de agricultura urbana](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.jpg)
+_Foto: Divulgação/CNAU_
 
 El Instituto Horta Girassol, en Morro Azul, São Sebastião, señalado como la mayor huerta urbana del Distrito Federal, acoge del viernes (11/12) al domingo (13/12) la primera edición de la Feria de Agricultura Urbana del Distrito Federal, etapa del Circuito Nacional de Ferias de Agricultura Urbana. La entrada es gratuita: el viernes, de 14 h a 18 h, y el sábado y el domingo, de 8 h a 18 h.
 

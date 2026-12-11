@@ -1,8 +1,8 @@
 ---
 titulo: "DF human milk banks ask for donations over the year-end holidays"
 ---
-![Illustration of a breast milk bottle with a heart, among milk drops](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Staff member stores bottles of donated breast milk in a freezer at the HRT milk bank](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.jpg)
+_Foto: Sandro Araújo/Agência Saúde-DF_
 
 The human milk banks of the Federal District are calling on breastfeeding mothers: during the year-end holidays and vacations, donations usually drop by 10% to 25%. In 2025, the average from July to October was almost 1,900 liters and fell to just over 1,700 liters in November and December.
 

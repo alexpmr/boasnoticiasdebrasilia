@@ -1,8 +1,8 @@
 ---
 titulo: "Calendario scolastico 2027: le lezioni nella rete pubblica iniziano il 15 febbraio"
 ---
-![Illustrazione di un calendario con un giorno cerchiato, tra uno zaino e una pila di libri con matita](/media/noticias/205-calendario-escolar-2027.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Studente davanti a un computer che mostra il calendario scolastico annuale](/media/noticias/205-calendario-escolar-2027.jpg)
+_Foto: Lidianne Marques/SEEDF_
 
 La Segreteria dell'Istruzione del DF ha definito il calendario 2027. Nella rete pubblica le lezioni vanno dal 15 febbraio al 22 dicembre, con 200 giorni di scuola: il primo semestre finisce il 9 luglio e il secondo inizia il 28 luglio. I Centri Interscolastici di Lingue seguono le stesse date.
 

@@ -4,8 +4,8 @@ titulo: "Bancos de leite do DF pedem doações nas festas de fim de ano"
 categorias: [saude, cidadania]
 publicado: 2026-12-09T06:49:00-03:00
 ---
-![Ilustração de um frasco de leite materno com um coração, entre gotas de leite](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Profissional guarda frascos de leite materno doado em freezer do banco de leite do HRT](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.jpg)
+_Foto: Sandro Araújo/Agência Saúde-DF_
 
 Os bancos de leite humano do Distrito Federal fazem um chamado às mães que amamentam: nas festas e férias de fim de ano, as doações costumam cair de 10% a 25%. Em 2025, a média de julho a outubro foi de quase 1,9 mil litros e recuou para pouco mais de 1,7 mil litros em novembro e dezembro.
 

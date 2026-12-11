@@ -1,8 +1,8 @@
 ---
 titulo: "2027 school calendar: public school classes start on February 15"
 ---
-![Illustration of a calendar with a marked day, between a backpack and a stack of books with a pencil](/media/noticias/205-calendario-escolar-2027.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Student in front of a computer showing the annual school calendar](/media/noticias/205-calendario-escolar-2027.jpg)
+_Foto: Lidianne Marques/SEEDF_
 
 The DF Department of Education has set the 2027 calendar. In public schools, classes run from February 15 to December 22, with 200 school days: the first semester ends on July 9 and the second begins on July 28. The Interschool Language Centers follow the same dates.
 

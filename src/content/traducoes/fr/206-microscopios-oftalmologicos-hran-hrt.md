@@ -1,8 +1,8 @@
 ---
 titulo: "Les hôpitaux d'Asa Norte et de Taguatinga reçoivent de nouveaux microscopes pour la chirurgie des yeux"
 ---
-![Illustration d'un microscope chirurgical pointé vers un grand œil, dans une salle d'hôpital](/media/noticias/206-microscopios-oftalmologicos-hran-hrt.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Équipe médicale opérant un patient avec le nouveau microscope ophtalmologique](/media/noticias/206-microscopios-oftalmologicos-hran-hrt.jpg)
+_Foto: Matheus Oliveira/Agência Saúde-DF_
 
 L'Hôpital régional d'Asa Norte (Hran) et l'Hôpital régional de Taguatinga (HRT) ont reçu deux nouveaux microscopes ophtalmologiques, achetés par le Secrétariat à la Santé du DF pour 1,39 million de reais. Ces appareils remplacent des équipements anciens et agrandissent l'image de l'œil 17 fois plus que d'autres modèles, ce qui permet d'opérer des structures de moins d'un millimètre.
 

@@ -4,8 +4,8 @@ titulo: "Escola de Música de Brasília recebe concerto de ópera gratuito neste
 categorias: [cultura]
 publicado: 2026-12-10T06:48:00-03:00
 ---
-![Ilustração de um palco de teatro com cortinas abertas, partitura e notas musicais sob holofotes](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Elenco do concerto de ópera posa em fila](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.jpg)
+_Foto: Juliana Uepa/Divulgação_
 
 Cerca de 20 jovens cantores líricos que concluíram neste ano a formação do projeto Ópera Estúdio Brasil se apresentam neste sábado (12/12), às 14h, no Teatro Maestro Levino de Alcântara, na Escola de Música de Brasília (SGAS 602). A entrada é gratuita, com ingressos distribuídos no foyer do teatro, e a classificação é livre.
 

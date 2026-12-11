@@ -1,8 +1,8 @@
 ---
 titulo: "São Sebastião hosts the 1st Urban Agriculture Fair of the Federal District this weekend"
 ---
-![Illustration of an urban vegetable garden with beds of greens, sunflowers, a watering can and a basket of food under a blue sky](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Vendors sell vegetables and organic food at urban farming fair stalls](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.jpg)
+_Foto: Divulgação/CNAU_
 
 Instituto Horta Girassol, in Morro Azul, São Sebastião, described as the largest urban vegetable garden in the Federal District, hosts the first Urban Agriculture Fair of the Federal District from Friday (12/11) to Sunday (12/13), as part of the National Circuit of Urban Agriculture Fairs. Admission is free: on Friday from 2 p.m. to 6 p.m., and on Saturday and Sunday from 8 a.m. to 6 p.m.
 

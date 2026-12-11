@@ -1,8 +1,8 @@
 ---
 titulo: "Le vendite del commercio nel DF crescono sopra la media nazionale"
 ---
-![Illustrazione di una borsa della spesa accanto a un grafico a barre in crescita](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Clienti con borse della spesa in un corridoio di un centro commerciale](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 Le vendite al dettaglio nel Distretto Federale sono aumentate dello 0,6% a ottobre rispetto a settembre, sei volte l'aumento registrato nel paese nello stesso mese (0,1%), secondo l'Indagine Mensile sul Commercio dell'IBGE diffusa questo martedì (8/12).
 

@@ -1,8 +1,8 @@
 ---
 titulo: "Retail sales in the DF grow above the national average"
 ---
-![Illustration of a shopping bag next to a rising bar chart](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Shoppers with bags walk along a mall corridor](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 Retail sales in the Federal District rose 0.6% in October compared with September, six times the increase recorded in the country in the same month (0.1%), according to the IBGE Monthly Retail Survey released this Tuesday (8/12).
 

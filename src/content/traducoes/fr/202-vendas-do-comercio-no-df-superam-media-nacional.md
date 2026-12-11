@@ -1,8 +1,8 @@
 ---
 titulo: "Les ventes du commerce dans le DF progressent plus vite que la moyenne nationale"
 ---
-![Illustration d'un sac de courses à côté d'un graphique en barres en hausse](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Des clients avec des sacs de courses dans une allée de centre commercial](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 Les ventes au détail dans le District fédéral ont augmenté de 0,6 % en octobre par rapport à septembre, soit six fois la hausse enregistrée dans le pays le même mois (0,1 %), selon l'Enquête mensuelle sur le commerce de l'IBGE publiée ce mardi (8/12).
 

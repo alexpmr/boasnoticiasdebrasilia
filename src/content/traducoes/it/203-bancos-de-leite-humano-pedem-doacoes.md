@@ -1,8 +1,8 @@
 ---
 titulo: "Le banche del latte del DF chiedono donazioni durante le feste di fine anno"
 ---
-![Illustrazione di un flacone di latte materno con un cuore, tra gocce di latte](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Operatrice ripone flaconi di latte materno donato nel congelatore della banca del latte dell’HRT](/media/noticias/203-bancos-de-leite-humano-pedem-doacoes.jpg)
+_Foto: Sandro Araújo/Agência Saúde-DF_
 
 Le banche del latte umano del Distretto Federale lanciano un appello alle mamme che allattano: durante le feste e le vacanze di fine anno le donazioni calano di solito dal 10% al 25%. Nel 2025 la media da luglio a ottobre è stata di quasi 1.900 litri ed è scesa a poco più di 1.700 litri a novembre e dicembre.
 

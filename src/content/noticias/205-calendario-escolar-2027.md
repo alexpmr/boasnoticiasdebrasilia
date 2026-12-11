@@ -4,8 +4,8 @@ titulo: "Calendário escolar de 2027: aulas na rede pública começam em 15 de f
 categorias: [educacao]
 publicado: 2026-12-09T06:49:00-03:00
 ---
-![Ilustração de um calendário com um dia marcado, entre uma mochila e uma pilha de livros com lápis](/media/noticias/205-calendario-escolar-2027.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Estudante diante de computador que mostra o calendário escolar anual](/media/noticias/205-calendario-escolar-2027.jpg)
+_Foto: Lidianne Marques/SEEDF_
 
 A Secretaria de Educação do DF já definiu o calendário de 2027. Na rede pública, as aulas vão de 15 de fevereiro a 22 de dezembro, com 200 dias letivos: o primeiro semestre termina em 9 de julho e o segundo começa em 28 de julho. Os Centros Interescolares de Línguas seguem as mesmas datas.
 

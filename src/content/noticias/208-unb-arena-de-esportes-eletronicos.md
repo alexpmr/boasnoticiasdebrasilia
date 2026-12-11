@@ -4,8 +4,8 @@ titulo: "UnB inaugura arena de esportes eletrônicos no campus Darcy Ribeiro"
 categorias: [esporte, educacao]
 publicado: 2026-12-10T06:48:00-03:00
 ---
-![Ilustração de uma arena de esportes eletrônicos com fileira de computadores, cadeiras e uma coruja no telão](/media/noticias/208-unb-arena-de-esportes-eletronicos.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Estudantes, professores e convidados posam na inauguração da arena de esportes eletrônicos da UnB](/media/noticias/208-unb-arena-de-esportes-eletronicos.jpg)
+_Foto: Raquel Aviani/Secom UnB_
 
 A Universidade de Brasília inaugurou, na segunda-feira (7/12), a Toca da Coruja, sua Arena Institucional de Esportes Eletrônicos. O espaço de cerca de 100 m² fica no subsolo do ICC Norte, no campus Darcy Ribeiro, em uma área das antigas instalações da UnBTV que estava fechada desde 2019 e foi reformada, com piso, forro, pintura, banheiros e redes elétrica e de dados novos.
 

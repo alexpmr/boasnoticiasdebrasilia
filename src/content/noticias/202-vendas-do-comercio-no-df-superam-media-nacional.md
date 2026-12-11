@@ -4,8 +4,8 @@ titulo: "Vendas do comércio no DF crescem acima da média nacional"
 categorias: [economia]
 publicado: 2026-12-08T17:55:00-03:00
 ---
-![Ilustração de uma sacola de compras ao lado de um gráfico de barras em alta](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Clientes com sacolas de compras circulam por corredor de shopping](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 As vendas do varejo no Distrito Federal subiram 0,6% em outubro na comparação com setembro, seis vezes a alta registrada no país no mesmo mês (0,1%), segundo a Pesquisa Mensal de Comércio do IBGE divulgada nesta terça-feira (8/12).
 

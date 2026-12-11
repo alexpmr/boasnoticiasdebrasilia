@@ -1,8 +1,8 @@
 ---
 titulo: "L'UnB inaugure une arène d'e-sport sur le campus Darcy Ribeiro"
 ---
-![Illustration d'une arène d'e-sport avec une rangée d'ordinateurs, des chaises et une chouette sur l'écran géant](/media/noticias/208-unb-arena-de-esportes-eletronicos.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Étudiants, enseignants et invités posent à l’inauguration de l’arène d’e-sport de l’UnB](/media/noticias/208-unb-arena-de-esportes-eletronicos.jpg)
+_Foto: Raquel Aviani/Secom UnB_
 
 L'Université de Brasília a inauguré lundi (7/12) la Toca da Coruja (le Repaire de la chouette), son arène institutionnelle d'e-sport. L'espace d'environ 100 m² se trouve au sous-sol de l'ICC Norte, sur le campus Darcy Ribeiro, dans une partie des anciens locaux de l'UnBTV fermée depuis 2019 et rénovée : sol, faux plafond, peinture, sanitaires et réseaux électrique et informatique neufs.
 

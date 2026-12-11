@@ -1,8 +1,8 @@
 ---
 titulo: "La Scuola di Musica di Brasília ospita un concerto d'opera gratuito questo sabato"
 ---
-![Illustrazione di un palcoscenico con il sipario aperto, uno spartito e note musicali sotto i riflettori](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Il cast del concerto d’opera posa in fila](/media/noticias/207-concerto-de-opera-gratuito-escola-de-musica.jpg)
+_Foto: Juliana Uepa/Divulgação_
 
 Circa 20 giovani cantanti lirici che quest'anno hanno concluso la formazione del progetto Ópera Estúdio Brasil si esibiscono questo sabato (12/12), alle 14, al Teatro Maestro Levino de Alcântara, nella Scuola di Musica di Brasília (SGAS 602). L'ingresso è gratuito, con biglietti distribuiti nel foyer del teatro, e lo spettacolo è adatto a tutti.
 

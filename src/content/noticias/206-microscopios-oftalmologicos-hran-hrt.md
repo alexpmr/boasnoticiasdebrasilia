@@ -4,8 +4,8 @@ titulo: "Hospitais da Asa Norte e de Taguatinga ganham microscópios novos para 
 categorias: [saude]
 publicado: 2026-12-10T06:48:00-03:00
 ---
-![Ilustração de um microscópio cirúrgico apontado para um grande olho, em sala de hospital](/media/noticias/206-microscopios-oftalmologicos-hran-hrt.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Equipe médica opera paciente com o novo microscópio oftalmológico](/media/noticias/206-microscopios-oftalmologicos-hran-hrt.jpg)
+_Foto: Matheus Oliveira/Agência Saúde-DF_
 
 O Hospital Regional da Asa Norte (Hran) e o Hospital Regional de Taguatinga (HRT) receberam dois microscópios oftalmológicos novos, comprados pela Secretaria de Saúde do DF por R$ 1,39 milhão. Os aparelhos substituem equipamentos antigos e ampliam a imagem do olho 17 vezes mais que outros modelos, o que permite operar estruturas menores que 1 milímetro.
 

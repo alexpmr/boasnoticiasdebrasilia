@@ -1,8 +1,8 @@
 ---
 titulo: "Las ventas del comercio en el DF crecen por encima del promedio nacional"
 ---
-![Ilustración de una bolsa de compras junto a un gráfico de barras en alza](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Clientes con bolsas de compras recorren un pasillo de centro comercial](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 Las ventas minoristas en el Distrito Federal subieron 0,6% en octubre en comparación con septiembre, seis veces el aumento registrado en el país en el mismo mes (0,1%), según la Encuesta Mensual de Comercio del IBGE divulgada este martes (8/12).
 

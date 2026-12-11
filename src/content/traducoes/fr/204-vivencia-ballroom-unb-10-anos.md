@@ -1,8 +1,8 @@
 ---
 titulo: "Vivência Ballroom UnB fête ses 10 ans avec un bal gratuit sur le campus"
 ---
-![Illustration d'une scène avec des projecteurs, un podium et un éventail ouvert sous un ciel nocturne](/media/noticias/204-vivencia-ballroom-unb-10-anos.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Performance lors d’un bal de Vivência Ballroom UnB, public autour de la piste](/media/noticias/204-vivencia-ballroom-unb-10-anos.jpg)
+_Foto: Webert da Cruz (Posithiva Ball, 2018)_
 
 Le projet Vivência Ballroom UnB fête ses dix ans avec The Great Ball ce jeudi (10/12), de 19 h à 22 h, sur la Praça Chico Mendes du campus Darcy Ribeiro. L'entrée est gratuite, sur inscription via Sympla, et le bal proposera des interprètes en langue des signes, des supports en braille et des espaces accessibles.
 

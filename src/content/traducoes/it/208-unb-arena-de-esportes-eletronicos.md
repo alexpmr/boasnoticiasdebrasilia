@@ -1,8 +1,8 @@
 ---
 titulo: "L'UnB inaugura un'arena di sport elettronici nel campus Darcy Ribeiro"
 ---
-![Illustrazione di un'arena di sport elettronici con una fila di computer, sedie e una civetta sul maxischermo](/media/noticias/208-unb-arena-de-esportes-eletronicos.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Studenti, docenti e ospiti posano all’inaugurazione dell’arena di e-sport dell’UnB](/media/noticias/208-unb-arena-de-esportes-eletronicos.jpg)
+_Foto: Raquel Aviani/Secom UnB_
 
 L'Università di Brasília ha inaugurato lunedì (7/12) la Toca da Coruja (la Tana della civetta), la sua Arena istituzionale di sport elettronici. Lo spazio di circa 100 m² si trova nel seminterrato dell'ICC Norte, nel campus Darcy Ribeiro, in un'area dei vecchi locali della UnBTV chiusa dal 2019 e ristrutturata con pavimento, controsoffitto, tinteggiatura, bagni e reti elettrica e dati nuovi.
 

@@ -1,8 +1,8 @@
 ---
 titulo: "Schulkalender 2027: Unterricht an öffentlichen Schulen beginnt am 15. Februar"
 ---
-![Illustration eines Kalenders mit markiertem Tag zwischen einem Rucksack und einem Bücherstapel mit Bleistift](/media/noticias/205-calendario-escolar-2027.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Schüler vor einem Computer mit dem Schuljahreskalender](/media/noticias/205-calendario-escolar-2027.jpg)
+_Foto: Lidianne Marques/SEEDF_
 
 Das Bildungssekretariat des DF hat den Kalender für 2027 festgelegt. An öffentlichen Schulen läuft der Unterricht vom 15. Februar bis 22. Dezember mit 200 Schultagen: Das erste Halbjahr endet am 9. Juli, das zweite beginnt am 28. Juli. Die schulübergreifenden Sprachzentren folgen denselben Terminen.
 

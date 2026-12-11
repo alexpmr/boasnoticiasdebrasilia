@@ -4,8 +4,8 @@ titulo: "São Sebastião recebe a 1ª Feira de Agricultura Urbana do DF neste fi
 categorias: [agricultura, ecologia]
 publicado: 2026-12-11T06:51:00-03:00
 ---
-![Ilustração de uma horta urbana com canteiros de verduras, girassóis, regador e cesta de alimentos sob o céu azul](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Feirantes vendem verduras e alimentos orgânicos em barracas de feira de agricultura urbana](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.jpg)
+_Foto: Divulgação/CNAU_
 
 O Instituto Horta Girassol, no Morro Azul, em São Sebastião, apontado como a maior horta urbana do DF, sedia de sexta (11/12) a domingo (13/12) a primeira edição da Feira de Agricultura Urbana do Distrito Federal, etapa do Circuito Nacional de Feiras da Agricultura Urbana. A entrada é gratuita: na sexta, das 14h às 18h, e no sábado e no domingo, das 8h às 18h.
 

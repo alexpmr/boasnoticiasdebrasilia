@@ -1,8 +1,8 @@
 ---
 titulo: "São Sebastião richtet an diesem Wochenende die 1. Messe für urbane Landwirtschaft im Bundesdistrikt aus"
 ---
-![Illustration eines städtischen Gemüsegartens mit Beeten, Sonnenblumen, Gießkanne und einem Korb mit Lebensmitteln unter blauem Himmel](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Händler verkaufen Gemüse und Bio-Lebensmittel an Ständen eines Marktes für urbane Landwirtschaft](/media/noticias/209-feira-de-agricultura-urbana-sao-sebastiao.jpg)
+_Foto: Divulgação/CNAU_
 
 Das Instituto Horta Girassol in Morro Azul, São Sebastião, das als größter städtischer Gemüsegarten des Bundesdistrikts gilt, richtet von Freitag (11.12.) bis Sonntag (13.12.) die erste Messe für urbane Landwirtschaft des Bundesdistrikts aus, eine Station des nationalen Messekreislaufs für urbane Landwirtschaft. Der Eintritt ist frei: am Freitag von 14 bis 18 Uhr, am Samstag und Sonntag von 8 bis 18 Uhr.
 

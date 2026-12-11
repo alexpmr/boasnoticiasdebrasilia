@@ -1,8 +1,8 @@
 ---
 titulo: "Einzelhandelsumsätze im DF wachsen über dem Landesdurchschnitt"
 ---
-![Illustration einer Einkaufstasche neben einem steigenden Balkendiagramm](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Kundinnen und Kunden mit Einkaufstüten in einem Einkaufszentrum](/media/noticias/202-vendas-do-comercio-no-df-superam-media-nacional.jpg)
+_Foto: Matheus Oliveira/CB/D.A.Press_
 
 Die Einzelhandelsumsätze im Distrito Federal stiegen im Oktober gegenüber September um 0,6 %, das Sechsfache des im selben Monat im Land verzeichneten Anstiegs (0,1 %), laut der Monatlichen Handelserhebung des IBGE, die an diesem Dienstag (8/12) veröffentlicht wurde.
 

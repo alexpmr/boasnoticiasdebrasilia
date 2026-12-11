@@ -4,8 +4,8 @@ titulo: "Vivência Ballroom UnB faz 10 anos com baile gratuito no campus"
 categorias: [cultura]
 publicado: 2026-12-09T06:49:00-03:00
 ---
-![Ilustração de um palco com holofotes, passarela e um leque aberto, sob um céu noturno](/media/noticias/204-vivencia-ballroom-unb-10-anos.svg)
-_Ilustração: Boas Notícias de Brasília_
+![Performance em baile da Vivência Ballroom UnB, com público ao redor da pista](/media/noticias/204-vivencia-ballroom-unb-10-anos.jpg)
+_Foto: Webert da Cruz (Posithiva Ball, 2018)_
 
 O projeto Vivência Ballroom UnB completa dez anos e comemora com o The Great Ball, nesta quinta-feira (10/12), das 19h às 22h, na Praça Chico Mendes, no campus Darcy Ribeiro. A entrada é gratuita, com inscrição pelo Sympla, e o baile terá intérpretes de Libras, materiais em braile e espaços acessíveis.
 
