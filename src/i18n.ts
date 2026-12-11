@@ -31,6 +31,7 @@ type Textos = {
   categorias: string;
   ultimas: string;
   verTodas: (n: number) => string;
+  maisNoticias: (n: number) => string;
   rodapeSobre: string;
   rodapeEnvie: string;
   sobreColetanea: string;
@@ -107,6 +108,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Categorias',
     ultimas: 'Últimas notícias',
     verTodas: (n) => `Ver todas as ${n} notícias`,
+    maisNoticias: (n) => (n === 1 ? 'Mais 1 notícia, voltando no tempo' : `Mais ${n} notícias, voltando no tempo`),
     rodapeSobre:
       'Boas notícias e curiosidades sobre Brasília divulgadas pelos jornais da cidade, sem conotação política. Selecionadas por Charles Rodrigues.',
     rodapeEnvie: 'Conhece outra boa notícia? Envie, citando a fonte, para',
@@ -198,6 +200,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Categories',
     ultimas: 'Latest news',
     verTodas: (n) => `See all ${n} stories`,
+    maisNoticias: (n) => (n === 1 ? '1 more story, going back in time' : `${n} more stories, going back in time`),
     rodapeSobre:
       'Good news and curiosities about Brasília published by the city’s newspapers, with no political slant. Selected by Charles Rodrigues.',
     rodapeEnvie: 'Know another piece of good news? Send it, citing the source, to',
@@ -289,6 +292,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Categorías',
     ultimas: 'Últimas noticias',
     verTodas: (n) => `Ver las ${n} noticias`,
+    maisNoticias: (n) => (n === 1 ? '1 noticia más, retrocediendo en el tiempo' : `${n} noticias más, retrocediendo en el tiempo`),
     rodapeSobre:
       'Buenas noticias y curiosidades sobre Brasilia publicadas por los periódicos de la ciudad, sin connotación política. Seleccionadas por Charles Rodrigues.',
     rodapeEnvie: '¿Conoce otra buena noticia? Envíela, citando la fuente, a',
@@ -380,6 +384,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Catégories',
     ultimas: 'Dernières nouvelles',
     verTodas: (n) => `Voir les ${n} nouvelles`,
+    maisNoticias: (n) => (n === 1 ? '1 nouvelle de plus, en remontant le temps' : `${n} nouvelles de plus, en remontant le temps`),
     rodapeSobre:
       'Bonnes nouvelles et curiosités sur Brasília publiées par les journaux de la ville, sans connotation politique. Sélectionnées par Charles Rodrigues.',
     rodapeEnvie: 'Vous connaissez une autre bonne nouvelle ? Envoyez-la, en citant la source, à',
@@ -471,6 +476,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Categorie',
     ultimas: 'Ultime notizie',
     verTodas: (n) => `Vedi tutte le ${n} notizie`,
+    maisNoticias: (n) => (n === 1 ? 'Ancora 1 notizia, tornando indietro nel tempo' : `Altre ${n} notizie, tornando indietro nel tempo`),
     rodapeSobre:
       'Buone notizie e curiosità su Brasília pubblicate dai giornali della città, senza connotazione politica. Selezionate da Charles Rodrigues.',
     rodapeEnvie: 'Conosci un’altra buona notizia? Inviala, citando la fonte, a',
@@ -562,6 +568,7 @@ export const textos: Record<Idioma, Textos> = {
     categorias: 'Kategorien',
     ultimas: 'Neueste Nachrichten',
     verTodas: (n) => `Alle ${n} Nachrichten ansehen`,
+    maisNoticias: (n) => (n === 1 ? '1 weitere Nachricht, zurück in der Zeit' : `${n} weitere Nachrichten, zurück in der Zeit`),
     rodapeSobre:
       'Gute Nachrichten und Kuriositäten über Brasília aus den Zeitungen der Stadt, ohne politische Färbung. Ausgewählt von Charles Rodrigues.',
     rodapeEnvie: 'Kennen Sie eine weitere gute Nachricht? Senden Sie sie mit Quellenangabe an',

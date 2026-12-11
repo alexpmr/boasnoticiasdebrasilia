@@ -15,7 +15,9 @@ const t = textos[lang];
 const monumentos = fotos.hero as Record<string, FotoTematica>;
 
 const noticias = await noticiasEm(lang);
-const ultimas = noticias.slice(0, 5);
+// As 5 primeiras aparecem; as demais vêm de 6 em 6 pelo botão “Mais notícias”.
+const INICIAIS = 5;
+const LOTE = 6;
 const porCategoria = Object.keys(t.nomesCategorias)
   .map((slug) => ({
     slug,
@@ -148,8 +150,8 @@ const porCategoria = Object.keys(t.nomesCategorias)
     </div>
     <ul class="ultimas__lista">
       {
-        ultimas.map((n, i) => (
-          <li class:list={['editorial-card', { 'editorial-card--destaque': i === 0 }]}>
+        noticias.map((n, i) => (
+          <li class:list={['editorial-card', { 'editorial-card--destaque': i === 0 }]} hidden={i >= INICIAIS}>
             <a href={rota(lang, `/${n.id}/`)}>
               <CapaNoticia noticia={n.original} destaque={i === 0} lang={lang} />
               <div class="editorial-card__texto">
@@ -176,8 +178,16 @@ const porCategoria = Object.keys(t.nomesCategorias)
       }
     </ul>
     <p class="ultimas__todas">
-      <a class="botao" href={rota(lang, '/indice/')}>
-        {t.verTodas(noticias.length)}
+      {/* Sem JavaScript, o botão leva ao acervo completo. */}
+      <a
+        class="botao"
+        id="mais-noticias"
+        href={rota(lang, '/indice/')}
+        data-lote={LOTE}
+        data-um={t.maisNoticias(1)}
+        data-varios={t.maisNoticias(2).replace('2', '{n}')}
+      >
+        {t.maisNoticias(Math.min(LOTE, noticias.length - INICIAIS))}
       </a>
     </p>
   </section>
@@ -193,3 +203,24 @@ const porCategoria = Object.keys(t.nomesCategorias)
     </div>
   </section>
 </Base>
+
+<script>
+  const botao = document.querySelector<HTMLAnchorElement>('#mais-noticias');
+  if (botao) {
+    const lote = Number(botao.dataset.lote);
+    const ocultas = () => [...document.querySelectorAll<HTMLLIElement>('.ultimas__lista > li[hidden]')];
+    const rotulo = () => {
+      const n = Math.min(lote, ocultas().length);
+      botao.textContent = n === 1 ? botao.dataset.um! : botao.dataset.varios!.replace('{n}', String(n));
+      botao.parentElement!.hidden = n === 0;
+    };
+    botao.addEventListener('click', (e) => {
+      e.preventDefault();
+      const novas = ocultas().slice(0, lote);
+      novas.forEach((li) => (li.hidden = false));
+      novas[0]?.querySelector('a')?.focus({ preventScroll: true });
+      rotulo();
+    });
+    rotulo();
+  }
+</script>
