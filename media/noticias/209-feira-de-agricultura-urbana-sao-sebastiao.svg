@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t">
+<title id="t">Horta urbana com canteiros de verduras, girassóis, regador e cestas de alimentos sob o céu azul</title>
+<defs>
+<g id="v"><ellipse cx="0" cy="0" rx="22" ry="14"/><ellipse cx="-14" cy="-10" rx="12" ry="18"/><ellipse cx="14" cy="-10" rx="12" ry="18"/></g>
+<g id="g"><rect x="-4" y="0" width="8" height="140" fill="#2e8b57"/><ellipse cx="-22" cy="70" rx="20" ry="9" fill="#3aa36a"/>
+<g fill="#f2c12e"><circle r="34"/></g><circle r="16" fill="#14223f"/></g>
+</defs>
+<rect width="1200" height="675" fill="#1e4fa0"/>
+<circle cx="980" cy="140" r="70" fill="#f2c12e"/>
+<path d="M0 300 Q300 250 600 290 T1200 280 V675 H0Z" fill="#173f82"/>
+<rect x="0" y="360" width="1200" height="315" fill="#dce5ee"/>
+<g fill="#14223f">
+<rect x="60" y="430" width="440" height="70" rx="10"/><rect x="60" y="540" width="440" height="70" rx="10"/>
+<rect x="700" y="430" width="440" height="70" rx="10"/><rect x="700" y="540" width="440" height="70" rx="10"/>
+</g>
+<g fill="#3aa36a">
+<use href="#v" x="110" y="430"/><use href="#v" x="190" y="430"/><use href="#v" x="270" y="430"/><use href="#v" x="350" y="430"/><use href="#v" x="430" y="430"/>
+<use href="#v" x="110" y="540"/><use href="#v" x="190" y="540"/><use href="#v" x="270" y="540"/><use href="#v" x="350" y="540"/><use href="#v" x="430" y="540"/>
+<use href="#v" x="750" y="540"/><use href="#v" x="830" y="540"/><use href="#v" x="910" y="540"/><use href="#v" x="990" y="540"/><use href="#v" x="1070" y="540"/>
+</g>
+<use href="#g" x="760" y="290"/><use href="#g" x="860" y="270"/><use href="#g" x="960" y="295"/><use href="#g" x="1060" y="275"/>
+<g transform="translate(560 470)">
+<path d="M-60 0 H60 L45 90 H-45Z" fill="#f2c12e"/><path d="M-60 0 H60" stroke="#14223f" stroke-width="6"/>
+<circle cx="-30" cy="-12" r="18" fill="#d9534f"/><circle cx="5" cy="-16" r="20" fill="#e98b2a"/><ellipse cx="35" cy="-12" rx="16" ry="22" fill="#3aa36a"/>
+</g>
+<g transform="translate(620 330)" fill="#f6f8f7"><rect x="0" y="0" width="70" height="60" rx="8"/><path d="M70 15 L120 -15 L126 -6 L76 28Z"/><path d="M15 0 Q35 -40 55 0" fill="none" stroke="#f6f8f7" stroke-width="8"/></g>
+<g fill="#f6f8f7" opacity=".9"><ellipse cx="200" cy="120" rx="80" ry="22"/><ellipse cx="250" cy="105" rx="50" ry="24"/><ellipse cx="520" cy="170" rx="70" ry="18"/></g>
+</svg>
