@@ -20,10 +20,18 @@ const relacionadas = principal
   ? noticias.filter((n) => n.id !== id && n.categorias.includes(principal)).slice(0, 4)
   : [];
 const { Content } = await render(noticia.entrada);
+// Pré-visualização ao compartilhar: a foto da própria notícia (JPG/PNG/WebP local), se houver.
+const propria = noticia.original.data.imagem;
+const doTexto = imagemDoMarkdown(noticia.original.body);
+const imagemOg = propria
+  ? { src: propria.src, alt: propria.alt, largura: propria.largura, altura: propria.altura }
+  : doTexto && /\.(jpe?g|png|webp)$/i.test(doTexto.src)
+    ? { src: doTexto.src, alt: doTexto.alt }
+    : undefined;
 const nomePrincipal = principal ? nomeCategoriaEm(lang, principal) : '';
 ---
 
-<Base lang={lang} title={noticia.titulo} description={resumo(noticia.body, 160)}>
+<Base lang={lang} title={noticia.titulo} description={resumo(noticia.body, 160)} imagem={imagemOg}>
   <article class="noticia miolo">
     <header class="noticia__cabeca">
       <h1 class="noticia__titulo titulo-com-icone">
