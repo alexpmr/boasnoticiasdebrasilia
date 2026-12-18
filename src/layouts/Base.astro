@@ -21,7 +21,7 @@ interface Props {
 
 const { lang = 'pt', title, description, capa = false, traduzivel = true, imagem } = Astro.props;
 // Sem imagem própria, usa a imagem do site no idioma (gerada por scripts/imagem-compartilhamento.cjs).
-const og = imagem ?? { src: `/og/${lang}.jpg`, largura: 1200, altura: 630 };
+const og = imagem ?? { src: `/og/${lang}.jpg?v=2`, largura: 1200, altura: 630 };
 const ogUrl = new URL(og.src, Astro.site);
 const t = textos[lang];
 const NOME = NOMES_SITE[lang];
